@@ -14,7 +14,7 @@ blockquote { margin: 12px 0; padding: 8px 14px; border: 1px solid var(--line); b
 .wrong { color: var(--accent); font-weight: 700; }
 @media (max-width: 640px) { .uses li { grid-template-columns: 5.2em minmax(0, 1fr); } .uses li > :last-child { grid-column: 1 / -1; } figure svg { min-width: 640px; } }
 </style>
-<main><nav id="nav"></nav><div id="body"><p>読み込み中…</p></div>
+<main><nav id="nav"></nav><div id="body"><p>読み込み中…</p><p>文章だけで読むとき: <a href="guides/piano.md">ピアノ</a> <a href="guides/plucked.md">ギター・ベース</a> <a href="guides/bowed.md">バイオリン属</a> <a href="guides/woodwind.md">木管楽器</a> <a href="guides/brass.md">金管楽器</a> <a href="guides/drums.md">太鼓</a> <a href="guides/cymbals.md">シンバル</a> <a href="guides/voice.md">歌声</a>。AI エージェントは <a href="AGENTS.md">AGENTS.md</a> から。</p></div>
 <p class="dim" style="margin-top:32px">「使える」は、その特許自体の権利が満了・失効しているか、登録されなかったという意味です。組み合わせ方によっては、別の特許に当たることがあります。「注意」は、素直な作り方が条件に近づきうるという意味で、侵害するという判断ではありません。どちらも法的助言ではありません。製品に使う前に、請求項の原文と各国の状態を専門家と確かめてください。</p></main>
 <script type="module">
 // guides/<楽器>.md を読んで描く。特許の状態と日付は patents/*.md から取る。
@@ -49,7 +49,7 @@ function render(md, byId) {
     if (block.startsWith('> ')) { out.push(el('blockquote', '', el('p', '', ...inline(block.replace(/^> ?/gm, ''))))); continue; }
     list = null;
     for (const line of block.trim().split('\n')) {
-      const h = /^(#+) (.*)/.exec(line), u = /^- (使える|注意) \[([^\]]+)\]\([^)]+\): (.*)/.exec(line), li = /^(-|\d+\.) (.*)/.exec(line);
+      const h = /^(#+) (.*)/.exec(line), u = /^- (使える|注意) \[([^\]]+)\]\([^)]+\)(?: 〔[^〕]*〕)?: (.*)/.exec(line), li = /^(-|\d+\.) (.*)/.exec(line);
       if (h) { out.push(el(`h${h[1].length}`, '', h[2])); list = null; }
       else if (u) { if (!list) out.push(list = el('ul', 'uses')); list.append(use(u[1], u[2], u[3], byId)); }
       else if (li) { if (!list) out.push(list = el(li[1] === '-' ? 'ul' : 'ol')); list.append(el('li', '', ...inline(li[2]))); }

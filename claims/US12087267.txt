@@ -1,0 +1,38 @@
+US12087267B2 — claims
+Source: https://patents.google.com/patent/US12087267B2/en (machine-readable text; it may contain recognition errors. The PDF in pdf/ is authoritative.)
+
+1. A method comprising: receiving a source signal; and applying artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters having respective mode frequencies, the processing includes: processing the source signal in frequency subbands defined by a bank of filters, at least one of the filters having a stop band that overlaps with a portion of a passband of another one of the filters, and with each frequency in an audio band appearing in either a single pass band, or a pair of transition bands, wherein the plurality of mode filters are assigned to the frequency subbands using their respective mode frequencies.
+
+2. The method of claim 1, further comprising: forming downsampled subband signals; and processing the downsampled subband signals with an associated down sampled mode filter.
+
+3. The method of claim 1, further comprising: forming downsampled subbands through a process that includes heterodyning by a heterodyning frequency, low-pass filtering, and downsampling by a downsampling factor.
+
+4. The method of claim 3, wherein the mode frequencies are adjusted according to the heterodyning frequency and downsampling factor.
+
+5. The method of claim 1, wherein the mode filters have respective mode gains, and wherein the mode gains are adjusted according to characteristics of filters used to split the signal into subbands.
+
+6. The method of claim 5, wherein the adjustments accommodate pass band ripple.
+
+7. The method of claim 1, wherein the mode frequencies are used to design subband frequency ranges and associated downsampling factors.
+
+8. The method of claim 7, wherein the downsampling factors and subband frequency ranges are configured to accommodate increased bandwidth from pitch processing.
+
+9. The method of claim 1, wherein processing further includes: initially processing distortion products or frequency shifted components in one subband; and adding the distortion products or frequency shifted components into other subbands at a same downsampling factor.
+
+10. The method of claim 1, wherein each of the filters in the bank of filters has a respective pass band, transition band and stop band corresponding to a respective one of the frequency subbands, and wherein the mode filters operate on the source signal after processing by the bank of filters.
+
+11. A method comprising: receiving a source signal; and applying artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters having respective mode frequencies, wherein the mode filters are assigned to subbands using their respective mode frequencies, and wherein a feature of one or more of the plurality of mode filters has been optimized to minimize an aspect of a residual error of the artificial reverberation that remains in the processed source signal after an amount of time.
+
+12. The method of claim 11, wherein the feature is mode filter amplitude.
+
+13. The method of claim 11, wherein the feature is mode filter phase.
+
+14. The method of claim 11, wherein the aspect is an overall or weighted residual square error.
+
+15. The method of claim 11, wherein the processing includes splitting the source signal into a parallel combination of a plurality of frequency subbands defined by a respective plurality of non-overlapping pass bands and one or more pairs of transition bands between pass bands, and with each frequency in the audio band substantially appearing in either a single one of the pass bands or a pair of transition bands.
+
+16. A system for implementing an approximation to a desired filter comprising a modal processor; and a convolutional reverberator combined in parallel with the modal processor, wherein the modal processor comprises one or more mode filters combined in parallel and having respective mode frequencies and decay times, and wherein the convolutional reverberator comprises a first filter having an impulse response with a length that is shorter than at least one of the decay times.
+
+17. The system of claim 16, wherein the modal processor is configured to filter its input to form a subband having a set of the one or more mode filters selected according to their respective mode frequencies.
+
+18. The system of claim 17, wherein the modal processor is further configured to process the subband at a lower sampling rate than the sampling rate for the system input.

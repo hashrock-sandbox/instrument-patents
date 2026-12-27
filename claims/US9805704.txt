@@ -1,0 +1,24 @@
+US9805704B1 — claims
+Source: https://patents.google.com/patent/US9805704B1/en (machine-readable text; it may contain recognition errors. The PDF in pdf/ is authoritative.)
+
+1. A method implemented by a computer, comprising: receiving a source signal; applying, by the computer, artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters, wherein the plurality of mode filters have been designed in accordance with desired properties of one of a room and a resonating object; and summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal, wherein the plurality of mode filters have been designed by measuring an impulse response of the room and selecting a plurality of mode frequencies using the measured impulse response, wherein the plurality of mode filters respectively correspond to the plurality of selected mode frequencies, and wherein the plurality of mode frequencies have been selected by comparing a measured amplitude of each of the plurality of mode frequencies with a threshold.
+
+2. A method according to claim 1, wherein the plurality of mode filters have been designed in further accordance with source and listener positions.
+
+3. A method according to claim 1, wherein each of the plurality of mode filters comprises a first-order filter.
+
+4. A method according to claim 3, wherein the first-order filter is specified by a mode frequency parameter, a damping parameter and a complex amplitude, and wherein one or more of the mode frequency parameter, the damping parameter and the complex amplitude have been determined in accordance with the desired properties of the one of the room and the resonating object.
+
+5. A method according to claim 1, wherein the desired properties include a measured direct path response associated with the room.
+
+6. A method according to claim 1, wherein the desired properties include a measured early reflection response associated with the room.
+
+7. A method implemented by a computer, comprising: receiving desired properties of one of a room and a resonating object; determining, by the computer, parameters for an artificial reverberator in accordance with the desired properties, wherein the artificial reverberator includes a plurality of mode filters for processing an input signal in parallel, wherein determining the parameters for the artificial reverberator includes measuring an impulse response of the room and selecting a plurality of mode frequencies using the measured impulse response, wherein the plurality of mode filters respectively correspond to the plurality of selected mode frequencies, and wherein the plurality of mode frequencies have been selected by comparing a measured amplitude of each of the plurality of mode frequencies with a threshold.
+
+8. A method according to claim 7, wherein each of the plurality of mode filters comprises a first-order filter.
+
+9. A method according to claim 8, wherein the first-order filter is specified by a mode frequency parameter, a damping parameter and a complex amplitude, and wherein one or more of the mode frequency parameter, the damping parameter and the complex amplitude have been determined in accordance with the desired properties of the one of the room and the resonating object.
+
+10. A method according to claim 7, wherein the desired properties include a measured direct path response associated with the room.
+
+11. A method according to claim 7, wherein the desired properties include a measured early reflection response associated with the room.

@@ -1,0 +1,20 @@
+US11488574B2 — claims
+Source: https://patents.google.com/patent/US11488574B2/en (machine-readable text; it may contain recognition errors. The PDF in pdf/ is authoritative.)
+
+1. A method comprising: receiving a source signal; and applying artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters having respective mode frequencies, wherein each mode filter of the plurality of mode filters is assigned to a single subband or a pair of subbands according to its respective mode frequency, and wherein a feature of one or more of the plurality of mode filters has been optimized to minimize an aspect of a residual error of the artificial reverberation that remains in the processed source signal after an amount of time.
+
+2. The method of claim 1, wherein the feature is mode filter amplitude.
+
+3. The method of claim 1, wherein the feature is mode filter phase.
+
+4. The method of claim 1, wherein the aspect is an overall or weighted residual square error.
+
+5. The method of claim 1, wherein the processing includes splitting the source signal in into a parallel combination of a plurality of frequency subbands defined by a respective plurality of non-overlapping pass bands and one or more pairs of transition bands between pass bands, and with each frequency in the audio band substantially appearing in either a single one of the pass bands or a pair of transition bands.
+
+6. A system for implementing an approximation to a desired filter comprising a modal processor; and a convolutional reverberator combined in parallel with the modal processor, wherein the modal processor comprises the parallel combination of a plurality of mode filters having respective mode frequencies and decay times, and wherein the convolutional reverberator comprises a first filter having an impulse response with a length that is shorter than at least one of the decay times.
+
+7. The system of claim 6, wherein the modal processor includes splitting its input into a parallel combination of at least two subbands having respective, distinct sets of mode filters selected according to their mode frequencies.
+
+8. The system of claim 6, wherein the convolutional reverberator includes splitting its input into a parallel combination of at least two subbands, and having respective subband filter impulse response lengths, and wherein the first filter impulse response length is the shortest of the subband impulse response lengths.
+
+9. The system of claim 6, wherein a subband of an input is formed, and processed using the parallel combination of the modal processor and the convolutional reverberator.

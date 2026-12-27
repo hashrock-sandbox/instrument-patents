@@ -1,0 +1,40 @@
+US11049482B1 — claims
+Source: https://patents.google.com/patent/US11049482B1/en (machine-readable text; it may contain recognition errors. The PDF in pdf/ is authoritative.)
+
+1. A method implemented by a computer, comprising: receiving a source signal; applying, by the computer, artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters, wherein the plurality of mode filters have respective amplitudes that have been adapted in accordance with a change between first and second source positions associated with the source signal, and wherein adapting the respective amplitudes includes performing a fit using mode amplitudes obtained from a plurality of different measured impulse responses from a corresponding plurality of source positions, the fit being performed in accordance with the change between the first and second source positions; and summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal.
+
+2. The method of claim 1, wherein each of the plurality of mode filters comprises a first-order filter.
+
+3. The method of claim 2, wherein the first-order filter is specified by a mode frequency parameter, a damping parameter and a complex amplitude.
+
+4. The method of claim 1, wherein changes in the source position affect a gain of the mode filters.
+
+5. The method of claim 1, wherein the plurality of mode filters have been designed in further accordance with a listener position associated with the source signal.
+
+6. The method of claim 5, wherein changes in the listener position affect a gain of the mode filters.
+
+7. The method of claim 1, wherein at least one of the mode filters comprises a phasor filter.
+
+8. The method of claim 1, wherein at least one of the mode filters comprises a first-order filter with a complex pole.
+
+9. The method of claim 1, wherein at least one of the mode filters comprises a second-order resonant filter.
+
+10. The method of claim 1, wherein at least one of the mode filters comprises a biquad filter.
+
+11. The method of claim 1, wherein at least one of the mode filters comprises the operation of multiplication by a sinusoid.
+
+12. The method of claim 1, further comprising: receiving desired properties of one of a room and a resonating object; further determining parameters for the plurality of mode filters in accordance with the desired properties.
+
+13. The method of claim 12, wherein the desired properties are specified by a measured impulse response for the one of the room and the resonating object.
+
+14. A method implemented by a computer, comprising: configuring parameters of a plurality of mode filters in accordance with desired properties of one of a room and a resonating object, wherein configuring includes obtaining a measured impulse response of the one of the room and the resonating objects and determining the parameters using the obtained measured impulse response; receiving a source signal; applying, by the computer, artificial reverberation to the source signal by processing the source signal in parallel using the plurality of mode filters; and summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal.
+
+15. The method of claim 14, wherein at least one of the mode filters comprises a phasor filter.
+
+16. The method of claim 14, wherein at least one of the mode filters comprises a first-order filter with a complex pole.
+
+17. The method of claim 14, wherein at least one of the mode filters comprises a second-order resonant filter.
+
+18. The method of claim 14, wherein at least one of the mode filters comprises a biquad filter.
+
+19. The method of claim 14, wherein at least one of the mode filters comprises the operation of multiplication by a sinusoid.

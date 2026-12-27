@@ -1,0 +1,2293 @@
+[
+ {
+  "id": "EP1043710B1",
+  "title": "Method for simulating a non-linear acoustic wave propagation, in particular through a resonator",
+  "country": "EP",
+  "owner": "France Telecom",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2020-04-04",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1999-04-08",
+  "filed": "2000-04-04",
+  "granted": "2005-02-02",
+  "instruments": [
+   "金管"
+  ],
+  "methods": [
+   "管の中の非線形な伝わり方"
+  ],
+  "summary": "patents/EP1043710.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/EP1043710B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "EP1493144B1",
+  "title": "Generating percussive sounds in embedded devices",
+  "country": "EP",
+  "owner": "Motorola, Inc.",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2022-10-23",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2001-10-26",
+  "filed": "2002-10-23",
+  "granted": "2010-06-23",
+  "instruments": [
+   "打楽器",
+   "シンバル"
+  ],
+  "methods": [
+   "FM+雑音"
+  ],
+  "summary": "patents/EP1493144.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/EP1493144B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "EP3012832B1",
+  "title": "Method and system for synthetic modeling of a sound signal",
+  "country": "EP",
+  "owner": "Universität Potsdam",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2023-05-03",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2014-10-21",
+  "filed": "2014-10-21",
+  "granted": "2019-03-06",
+  "instruments": [
+   "シンバル",
+   "打楽器"
+  ],
+  "methods": [
+   "非線形力学モデルの推定",
+   "シンバル"
+  ],
+  "summary": "patents/EP3012832.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/EP3012832B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP2008139651A",
+  "title": "音声合成装置、音声合成方法およびプログラム",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": false,
+  "status": "拒絶査定（登録の記録なし）",
+  "end_date": "2011-03-08",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2006-12-04",
+  "filed": "2006-12-04",
+  "granted": "2008-06-19",
+  "instruments": [
+   "声"
+  ],
+  "methods": [
+   "声帯モデル+流量に応じたノイズ"
+  ],
+  "summary": "patents/JP2008139651.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP2008139651A/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP2023140426A",
+  "title": "楽音信号合成方法、楽音信号合成装置およびプログラム",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": false,
+  "status": "拒絶査定（登録の記録なし）",
+  "end_date": "2026-01-20",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2022-03-23",
+  "filed": "2022-03-23",
+  "granted": "2023-10-05",
+  "instruments": [
+   "金管",
+   "木管"
+  ],
+  "methods": [
+   "空気と管の固有値解析",
+   "リードと唇"
+  ],
+  "summary": "patents/JP2023140426.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP2023140426A/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP2782836B2",
+  "title": "楽音合成装置",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2009-09-21",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1989-09-21",
+  "filed": "1989-09-21",
+  "granted": "1998-08-06",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノの弦と響板"
+  ],
+  "summary": "patents/JP2782836.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP2782836B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP5605192B2",
+  "title": "楽音信号合成方法、プログラムおよび楽音信号合成装置",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2020-09-05",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2010-12-02",
+  "filed": "2010-12-02",
+  "granted": "2014-09-05",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノ",
+   "閉ループの弦+モーダルな本体"
+  ],
+  "summary": "patents/JP5605192.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP5605192B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP5664185B2",
+  "title": "楽音信号合成方法、プログラムおよび楽音信号合成装置",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2030-12-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2010-12-02",
+  "filed": "2010-12-02",
+  "granted": "2014-12-19",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノ",
+   "打鍵の雑音+モーダルな本体"
+  ],
+  "summary": "patents/JP5664185.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP5664185B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP5821230B2",
+  "title": "楽音信号生成装置",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2031-03-28",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2011-03-28",
+  "filed": "2011-03-28",
+  "granted": "2015-10-16",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦の共鳴",
+   "ダンパーペダル"
+  ],
+  "summary": "patents/JP5821230.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP5821230B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP6806120B2",
+  "title": "電子楽器、楽音発生方法及びプログラム",
+  "country": "JP",
+  "owner": "カシオ計算機株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2038-10-04",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2018-10-04",
+  "filed": "2018-10-04",
+  "granted": "2020-12-08",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "励振データ+閉ループ"
+  ],
+  "summary": "patents/JP6806120.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP6806120B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP6819309B2",
+  "title": "共鳴信号生成装置、電子音楽装置、共鳴信号生成方法及びプログラム",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2037-01-18",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2017-01-18",
+  "filed": "2017-01-18",
+  "granted": "2021-01-06",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦の共鳴(発音部分以外の弦)"
+  ],
+  "summary": "patents/JP6819309.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP6819309B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP6930112B2",
+  "title": "共鳴信号生成装置、電子音楽装置、共鳴信号生成方法及びプログラム",
+  "country": "JP",
+  "owner": "ヤマハ株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2037-01-18",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2017-01-18",
+  "filed": "2017-01-18",
+  "granted": "2021-08-16",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "同じ音高の2つのループ",
+   "2段階の減衰"
+  ],
+  "summary": "patents/JP6930112.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP6930112B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP7167892B2",
+  "title": "電子楽器、楽音発生方法及びプログラム",
+  "country": "JP",
+  "owner": "カシオ計算機株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2039-09-24",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2019-09-24",
+  "filed": "2019-09-24",
+  "granted": "2022-10-31",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦どうしの共鳴",
+   "閉ループの結合"
+  ],
+  "summary": "patents/JP7167892.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP7167892B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP7230870B2",
+  "title": "電子楽器、電子鍵盤楽器、楽音発生方法およびプログラム",
+  "country": "JP",
+  "owner": "カシオ計算機株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2040-03-17",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2020-03-17",
+  "filed": "2020-03-17",
+  "granted": "2023-02-20",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "倍音+打撃音の分離合成",
+   "ペダル"
+  ],
+  "summary": "patents/JP7230870.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP7230870B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "JP7331746B2",
+  "title": "電子鍵盤楽器、楽音発生方法及びプログラム",
+  "country": "JP",
+  "owner": "カシオ計算機株式会社",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2040-03-17",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2020-03-17",
+  "filed": "2020-03-17",
+  "granted": "2023-08-15",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦の共鳴(低音の開放弦)",
+   "発音の割り当て"
+  ],
+  "summary": "patents/JP7331746.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/JP7331746B2/ja",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US10170094B2",
+  "title": "Musical sound generating device, control method for same, storage medium, and electronic musical instrument",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2037-09-06",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2016-09-28",
+  "filed": "2017-09-06",
+  "granted": "2019-01-01",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "マウスピースの反射係数"
+  ],
+  "summary": "patents/US10170094.md",
+  "claims": "claims/US10170094.txt",
+  "pdf": "pdf/US10170094.pdf",
+  "source": "https://patents.google.com/patent/US10170094B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US10347222B2",
+  "title": "Musical sound generation method for electronic wind instrument",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2037-09-29",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2016-09-21",
+  "filed": "2017-07-10",
+  "granted": "2019-07-09",
+  "instruments": [
+   "木管",
+   "金管"
+  ],
+  "methods": [
+   "息の圧力の前処理"
+  ],
+  "summary": "patents/US10347222.md",
+  "claims": "claims/US10347222.txt",
+  "pdf": "pdf/US10347222.pdf",
+  "source": "https://patents.google.com/patent/US10347222B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US10482855B2",
+  "title": "Hi-hat cymbal sound generation apparatus, hi-hat cymbal sound generation method, and recording medium",
+  "country": "US",
+  "owner": "Korg Inc.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2038-11-20",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2017-11-22",
+  "filed": "2018-11-20",
+  "granted": "2019-11-19",
+  "instruments": [
+   "シンバル"
+  ],
+  "methods": [
+   "ハイハットの開閉"
+  ],
+  "summary": "patents/US10482855.md",
+  "claims": "claims/US10482855.txt",
+  "pdf": "pdf/US10482855.pdf",
+  "source": "https://patents.google.com/patent/US10482855B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US10818278B2",
+  "title": "Resonance signal generating method, resonance signal generating device, electronic musical apparatus and non-transitory computer readable medium",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2038-01-12",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2017-01-18",
+  "filed": "2018-01-12",
+  "granted": "2020-10-27",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦の共鳴(発音部分以外の弦)"
+  ],
+  "summary": "patents/US10818278.md",
+  "claims": "claims/US10818278.txt",
+  "pdf": "pdf/US10818278.pdf",
+  "source": "https://patents.google.com/patent/US10818278B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US10978034B2",
+  "title": "Electronic wind instrument, musical sound generation device, musical sound generation method and storage medium storing program",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2040-05-12",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2019-05-24",
+  "filed": "2020-05-12",
+  "granted": "2021-04-13",
+  "instruments": [
+   "木管",
+   "金管"
+  ],
+  "methods": [
+   "息の音と楽音の始め方"
+  ],
+  "summary": "patents/US10978034.md",
+  "claims": "claims/US10978034.txt",
+  "pdf": "pdf/US10978034.pdf",
+  "source": "https://patents.google.com/patent/US10978034B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11049482B1",
+  "title": "Method and system for artificial reverberation using modal decomposition",
+  "country": "US",
+  "owner": "Jonathan S. Abel(個人)",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2034-12-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2013-12-02",
+  "filed": "2019-04-15",
+  "granted": "2021-06-29",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "モーダル残響",
+   "共振器の並列"
+  ],
+  "summary": "patents/US11049482.md",
+  "claims": "claims/US11049482.txt",
+  "pdf": "pdf/US11049482.pdf",
+  "source": "https://patents.google.com/patent/US11049482B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11087733B1",
+  "title": "Method and system for designing a modal filter for a desired reverberation",
+  "country": "US",
+  "owner": "Jonathan S. Abel(個人)",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2034-12-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2013-12-02",
+  "filed": "2019-08-30",
+  "granted": "2021-08-10",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "モードの推定"
+  ],
+  "summary": "patents/US11087733.md",
+  "claims": "claims/US11087733.txt",
+  "pdf": "pdf/US11087733.pdf",
+  "source": "https://patents.google.com/patent/US11087733B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11094307B2",
+  "title": "Electronic musical instrument and method of causing electronic musical instrument to perform processing",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2039-10-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2018-10-04",
+  "filed": "2019-10-02",
+  "granted": "2021-08-17",
+  "instruments": [
+   "鍵盤",
+   "撥弦"
+  ],
+  "methods": [
+   "励振データ+閉ループ"
+  ],
+  "summary": "patents/US11094307.md",
+  "claims": "claims/US11094307.txt",
+  "pdf": "pdf/US11094307.pdf",
+  "source": "https://patents.google.com/patent/US11094307B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11127387B2",
+  "title": "Sound source for electronic percussion instrument and sound production control method thereof",
+  "country": "US",
+  "owner": "Roland Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2038-09-21",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2016-09-21",
+  "filed": "2017-07-20",
+  "granted": "2021-09-21",
+  "instruments": [
+   "打楽器"
+  ],
+  "methods": [
+   "正弦波+残差",
+   "叩き方による補間"
+  ],
+  "summary": "patents/US11127387.md",
+  "claims": "claims/US11127387.txt",
+  "pdf": "pdf/US11127387.pdf",
+  "source": "https://patents.google.com/patent/US11127387B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11295715B2",
+  "title": "Techniques for controlling the expressive behavior of virtual instruments and related systems and methods",
+  "country": "US",
+  "owner": "Symphonova, Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2038-12-19",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2017-09-25",
+  "filed": "2018-09-25",
+  "granted": "2022-04-05",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "録音からの表情の抽出"
+  ],
+  "summary": "patents/US11295715.md",
+  "claims": "claims/US11295715.txt",
+  "pdf": "pdf/US11295715.pdf",
+  "source": "https://patents.google.com/patent/US11295715B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11488574B2",
+  "title": "Method and system for implementing a modal processor",
+  "country": "US",
+  "owner": "Jonathan S. Abel(個人)",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2034-12-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2013-12-02",
+  "filed": "2020-11-02",
+  "granted": "2022-11-01",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "モーダル残響",
+   "畳み込みとの並列"
+  ],
+  "summary": "patents/US11488574.md",
+  "claims": "claims/US11488574.txt",
+  "pdf": "pdf/US11488574.pdf",
+  "source": "https://patents.google.com/patent/US11488574B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11562723B2",
+  "title": "Electronic musical instrument, method of generating musical sound, and storage medium",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2041-04-08",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2019-09-24",
+  "filed": "2020-09-15",
+  "granted": "2023-01-24",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦どうしの共鳴",
+   "閉ループの結合"
+  ],
+  "summary": "patents/US11562723.md",
+  "claims": "claims/US11562723.txt",
+  "pdf": "pdf/US11562723.pdf",
+  "source": "https://patents.google.com/patent/US11562723B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11615774B2",
+  "title": "Generation system of synthesized sound in music instruments",
+  "country": "US",
+  "owner": "Viscount International S.p.A.、Università Politecnica delle Marche(公報の出願人)",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2040-04-18",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2018-08-13",
+  "filed": "2019-07-18",
+  "granted": "2023-03-28",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "物理モデルのパラメーター推定"
+  ],
+  "summary": "patents/US11615774.md",
+  "claims": "claims/US11615774.txt",
+  "pdf": "pdf/US11615774.pdf",
+  "source": "https://patents.google.com/patent/US11615774B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11749239B2",
+  "title": "Electronic wind instrument, electronic wind instrument controlling method and storage medium which stores program therein",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2041-12-09",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2019-09-20",
+  "filed": "2020-08-27",
+  "granted": "2023-09-05",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "タンギングの音量制御"
+  ],
+  "summary": "patents/US11749239.md",
+  "claims": "claims/US11749239.txt",
+  "pdf": "pdf/US11749239.pdf",
+  "source": "https://patents.google.com/patent/US11749239B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11881196B2",
+  "title": "Electronic keyboard musical instrument and method of generating musical sound",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2042-04-08",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2020-03-17",
+  "filed": "2021-03-04",
+  "granted": "2024-01-23",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦の共鳴(低音の開放弦)"
+  ],
+  "summary": "patents/US11881196.md",
+  "claims": "claims/US11881196.txt",
+  "pdf": "pdf/US11881196.pdf",
+  "source": "https://patents.google.com/patent/US11881196B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US11893968B2",
+  "title": "Electronic musical instrument, electronic keyboard musical instrument, and method of generating musical sound",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2042-01-06",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2020-03-17",
+  "filed": "2021-03-04",
+  "granted": "2024-02-06",
+  "instruments": [
+   "鍵盤",
+   "撥弦"
+  ],
+  "methods": [
+   "倍音+打撃音の分離合成"
+  ],
+  "summary": "patents/US11893968.md",
+  "claims": "claims/US11893968.txt",
+  "pdf": "pdf/US11893968.pdf",
+  "source": "https://patents.google.com/patent/US11893968B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US12087267B2",
+  "title": "Method and system for implementing a modal processor",
+  "country": "US",
+  "owner": "Jonathan S. Abel(個人)",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2034-12-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2013-12-02",
+  "filed": "2022-11-01",
+  "granted": "2024-09-10",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "モーダル残響",
+   "帯域分割"
+  ],
+  "summary": "patents/US12087267.md",
+  "claims": "claims/US12087267.txt",
+  "pdf": "pdf/US12087267.pdf",
+  "source": "https://patents.google.com/patent/US12087267B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US12175956B2",
+  "title": "Musical sound signal generation device, musical sound signal generation method, and non-transitory computer-readable recording medium",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2043-07-07",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2021-09-21",
+  "filed": "2022-09-14",
+  "granted": "2024-12-24",
+  "instruments": [
+   "共通",
+   "撥弦"
+  ],
+  "methods": [
+   "端数の遅延の切り替え",
+   "音高の変化"
+  ],
+  "summary": "patents/US12175956.md",
+  "claims": "claims/US12175956.txt",
+  "pdf": "pdf/US12175956.pdf",
+  "source": "https://patents.google.com/patent/US12175956B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US12755723B2",
+  "title": "Signal generation method, signal generation system, electronic musical instrument, and recording medium",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2045-07-24",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2021-12-09",
+  "filed": "2022-12-08",
+  "granted": "2026-10-06",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "鍵の深さによる音のつなぎ"
+  ],
+  "summary": "patents/US12755723.md",
+  "claims": "claims/US12755723.txt",
+  "pdf": "pdf/US12755723.pdf",
+  "source": "https://patents.google.com/patent/US12755723B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US4622877A",
+  "title": "Independently controlled wavetable-modification instrument and method for generating musical sound",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2005-06-11",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1985-06-11",
+  "filed": "1985-06-11",
+  "granted": "1986-11-18",
+  "instruments": [
+   "撥弦",
+   "打楽器"
+  ],
+  "methods": [
+   "Karplus-Strong"
+  ],
+  "summary": "patents/US4622877.md",
+  "claims": null,
+  "pdf": "pdf/US4622877.pdf",
+  "source": "https://patents.google.com/patent/US4622877A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US4649783A",
+  "title": "Wavetable-modification instrument and method for generating musical sound",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2004-03-17",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1983-02-02",
+  "filed": "1984-05-24",
+  "granted": "1987-03-17",
+  "instruments": [
+   "撥弦",
+   "打楽器"
+  ],
+  "methods": [
+   "Karplus-Strong"
+  ],
+  "summary": "patents/US4649783.md",
+  "claims": null,
+  "pdf": "pdf/US4649783.pdf",
+  "source": "https://patents.google.com/patent/US4649783A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US4984276A",
+  "title": "Digital signal processing using waveguide networks",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2008-01-08",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1986-05-02",
+  "filed": "1989-09-27",
+  "granted": "1991-01-08",
+  "instruments": [
+   "共通",
+   "擦弦",
+   "木管"
+  ],
+  "methods": [
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US4984276.md",
+  "claims": null,
+  "pdf": "pdf/US4984276.pdf",
+  "source": "https://patents.google.com/patent/US4984276A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5029509A",
+  "title": "Musical synthesizer combining deterministic and stochastic waveforms",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2009-05-10",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1989-05-10",
+  "filed": "1989-11-03",
+  "granted": "1991-07-09",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "正弦波+ノイズ分解"
+  ],
+  "summary": "patents/US5029509.md",
+  "claims": null,
+  "pdf": "pdf/US5029509.pdf",
+  "source": "https://patents.google.com/patent/US5029509A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5157218A",
+  "title": "Musical tone signal forming apparatus",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2010-07-26",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1989-07-27",
+  "filed": "1990-07-26",
+  "granted": "1992-10-20",
+  "instruments": [
+   "擦弦"
+  ],
+  "methods": [
+   "擦弦",
+   "ウェーブガイド",
+   "非線形励振"
+  ],
+  "summary": "patents/US5157218.md",
+  "claims": null,
+  "pdf": "pdf/US5157218.pdf",
+  "source": "https://patents.google.com/patent/US5157218A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5167179A",
+  "title": "Electronic musical instrument for simulating a stringed instrument",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2004-12-01",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1990-08-10",
+  "filed": "1991-08-08",
+  "granted": "1992-12-01",
+  "instruments": [
+   "擦弦"
+  ],
+  "methods": [
+   "弦と指の位置の割り当て"
+  ],
+  "summary": "patents/US5167179.md",
+  "claims": null,
+  "pdf": "pdf/US5167179.pdf",
+  "source": "https://patents.google.com/patent/US5167179A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5212334A",
+  "title": "Digital signal processing using closed waveguide networks",
+  "country": "US",
+  "owner": "Yamaha Corp",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2010-05-18",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1986-05-02",
+  "filed": "1990-08-16",
+  "granted": "1993-05-18",
+  "instruments": [
+   "擦弦",
+   "木管",
+   "金管"
+  ],
+  "methods": [
+   "ウェーブガイド",
+   "非線形励振"
+  ],
+  "summary": "patents/US5212334.md",
+  "claims": null,
+  "pdf": null,
+  "source": "https://patents.google.com/patent/US5212334A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5223657A",
+  "title": "Musical tone generating device with simulation of harmonics technique of a stringed instrument",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2011-02-21",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1990-02-22",
+  "filed": "1991-02-21",
+  "granted": "1993-06-29",
+  "instruments": [
+   "撥弦",
+   "擦弦"
+  ],
+  "methods": [
+   "ハーモニクス",
+   "閉ループ"
+  ],
+  "summary": "patents/US5223657.md",
+  "claims": null,
+  "pdf": "pdf/US5223657.pdf",
+  "source": "https://patents.google.com/patent/US5223657A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5272275A",
+  "title": "Brass instrument type tone synthesizer",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2012-04-07",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1991-04-10",
+  "filed": "1992-04-07",
+  "granted": "1993-12-21",
+  "instruments": [
+   "金管"
+  ],
+  "methods": [
+   "唇の共振回路",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5272275.md",
+  "claims": null,
+  "pdf": "pdf/US5272275.pdf",
+  "source": "https://patents.google.com/patent/US5272275A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5315058A",
+  "title": "Electronic musical instrument having artificial string sound source with bowing effect",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2012-03-23",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1991-03-26",
+  "filed": "1992-03-23",
+  "granted": "1994-05-24",
+  "instruments": [
+   "擦弦"
+  ],
+  "methods": [
+   "弓の動きの補間",
+   "物理モデルの制御"
+  ],
+  "summary": "patents/US5315058.md",
+  "claims": null,
+  "pdf": "pdf/US5315058.pdf",
+  "source": "https://patents.google.com/patent/US5315058A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5331111A",
+  "title": "Sound model generator and synthesizer with graphical programming engine",
+  "country": "US",
+  "owner": "Korg Inc.",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2012-10-27",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1992-10-27",
+  "filed": "1992-10-27",
+  "granted": "1994-07-19",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "音源モデルの開発環境(導波路を含む)"
+  ],
+  "summary": "patents/US5331111.md",
+  "claims": null,
+  "pdf": "pdf/US5331111.pdf",
+  "source": "https://patents.google.com/patent/US5331111A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5352849A",
+  "title": "Musical tone synthesizing apparatus simulating interaction between plural strings",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2011-10-04",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1990-06-01",
+  "filed": "1991-05-31",
+  "granted": "1994-10-04",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "複数弦の結合",
+   "ハンマー"
+  ],
+  "summary": "patents/US5352849.md",
+  "claims": null,
+  "pdf": "pdf/US5352849.pdf",
+  "source": "https://patents.google.com/patent/US5352849A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5367120A",
+  "title": "Musical tone signal forming device for a stringed musical instrument",
+  "country": "US",
+  "owner": "Roland Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2012-08-05",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1991-10-01",
+  "filed": "1992-08-05",
+  "granted": "1994-11-22",
+  "instruments": [
+   "撥弦"
+  ],
+  "methods": [
+   "ピックアップ位置"
+  ],
+  "summary": "patents/US5367120.md",
+  "claims": null,
+  "pdf": "pdf/US5367120.pdf",
+  "source": "https://patents.google.com/patent/US5367120A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5371317A",
+  "title": "Musical tone synthesizing apparatus with sound hole simulation",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2011-12-06",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1989-04-20",
+  "filed": "1990-04-19",
+  "granted": "1994-12-06",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "音孔",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5371317.md",
+  "claims": null,
+  "pdf": "pdf/US5371317.pdf",
+  "source": "https://patents.google.com/patent/US5371317A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5401897A",
+  "title": "Sound synthesis process",
+  "country": "US",
+  "owner": "France Telecom",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2012-07-24",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1991-07-26",
+  "filed": "1992-07-24",
+  "granted": "1995-03-28",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "逆FFT合成",
+   "正弦波+ノイズ"
+  ],
+  "summary": "patents/US5401897.md",
+  "claims": null,
+  "pdf": "pdf/US5401897.pdf",
+  "source": "https://patents.google.com/patent/US5401897A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5438156A",
+  "title": "Wind type tone synthesizer adapted for simulating a conical resonance tube",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2012-08-01",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1991-05-09",
+  "filed": "1992-05-05",
+  "granted": "1995-08-01",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "円すい管",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5438156.md",
+  "claims": null,
+  "pdf": "pdf/US5438156.pdf",
+  "source": "https://patents.google.com/patent/US5438156A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5448008A",
+  "title": "Musical-tone control apparatus with means for inputting a bowing velocity signal",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2007-09-05",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1989-12-22",
+  "filed": "1994-12-05",
+  "granted": "1995-09-05",
+  "instruments": [
+   "擦弦"
+  ],
+  "methods": [
+   "弓の操作",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5448008.md",
+  "claims": null,
+  "pdf": "pdf/US5448008.pdf",
+  "source": "https://patents.google.com/patent/US5448008A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5448010A",
+  "title": "Digital signal processing using closed waveguide networks",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2012-09-05",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1986-05-02",
+  "filed": "1993-03-22",
+  "granted": "1995-09-05",
+  "instruments": [
+   "共通",
+   "木管",
+   "擦弦"
+  ],
+  "methods": [
+   "ウェーブガイド",
+   "非線形励振"
+  ],
+  "summary": "patents/US5448010.md",
+  "claims": null,
+  "pdf": "pdf/US5448010.pdf",
+  "source": "https://patents.google.com/patent/US5448010A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5459280A",
+  "title": "Musical tone synthesizing apparatus",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2013-05-27",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1992-06-03",
+  "filed": "1993-05-27",
+  "granted": "1995-10-17",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "口の中とタンギング",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5459280.md",
+  "claims": null,
+  "pdf": "pdf/US5459280.pdf",
+  "source": "https://patents.google.com/patent/US5459280A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5466884A",
+  "title": "Music synthesizer system and method for simulating response of resonant digital waveguide struck by felt covered hammer",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2007-11-14",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1994-05-10",
+  "filed": "1994-05-10",
+  "granted": "1995-11-14",
+  "instruments": [
+   "鍵盤",
+   "打楽器"
+  ],
+  "methods": [
+   "ハンマー",
+   "ウェーブガイド",
+   "膜"
+  ],
+  "summary": "patents/US5466884.md",
+  "claims": null,
+  "pdf": "pdf/US5466884.pdf",
+  "source": "https://patents.google.com/patent/US5466884A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5468906A",
+  "title": "Sound synthesis model incorporating sympathetic vibrations of strings",
+  "country": "US",
+  "owner": "Media Vision, Inc.",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2013-09-02",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1993-09-02",
+  "filed": "1993-09-02",
+  "granted": "1995-11-21",
+  "instruments": [
+   "鍵盤",
+   "撥弦"
+  ],
+  "methods": [
+   "弦の共鳴"
+  ],
+  "summary": "patents/US5468906.md",
+  "claims": null,
+  "pdf": "pdf/US5468906.pdf",
+  "source": "https://patents.google.com/patent/US5468906A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5471007A",
+  "title": "Multidimensional digital waveguide signal synthesis system and method",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2007-11-28",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1993-05-04",
+  "filed": "1993-05-04",
+  "granted": "1995-11-28",
+  "instruments": [
+   "打楽器",
+   "シンバル"
+  ],
+  "methods": [
+   "2次元のウェーブガイドの網"
+  ],
+  "summary": "patents/US5471007.md",
+  "claims": null,
+  "pdf": "pdf/US5471007.pdf",
+  "source": "https://patents.google.com/patent/US5471007A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5500486A",
+  "title": "Physical model musical tone synthesis system employing filtered delay loop",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2013-07-13",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1993-07-13",
+  "filed": "1993-07-13",
+  "granted": "1996-03-19",
+  "instruments": [
+   "撥弦",
+   "鍵盤"
+  ],
+  "methods": [
+   "commuted synthesis",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5500486.md",
+  "claims": null,
+  "pdf": "pdf/US5500486.pdf",
+  "source": "https://patents.google.com/patent/US5500486A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5508473A",
+  "title": "Music synthesizer and method for simulating period synchronous noise associated with air flows in wind instruments",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2008-04-16",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1994-05-10",
+  "filed": "1994-05-10",
+  "granted": "1996-04-16",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "息の雑音",
+   "非線形励振"
+  ],
+  "summary": "patents/US5508473.md",
+  "claims": null,
+  "pdf": "pdf/US5508473.pdf",
+  "source": "https://patents.google.com/patent/US5508473A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5521328A",
+  "title": "Electronic musical instrument for simulating wind instrument musical tones",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2013-08-18",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1992-08-21",
+  "filed": "1993-08-18",
+  "granted": "1996-05-28",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "空気の流れの遅れ",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5521328.md",
+  "claims": null,
+  "pdf": "pdf/US5521328.pdf",
+  "source": "https://patents.google.com/patent/US5521328A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5528726A",
+  "title": "Digital waveguide speech synthesis system and method",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2008-06-18",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1992-01-27",
+  "filed": "1995-05-08",
+  "granted": "1996-06-18",
+  "instruments": [
+   "声"
+  ],
+  "methods": [
+   "声道モデル"
+  ],
+  "summary": "patents/US5528726.md",
+  "claims": null,
+  "pdf": "pdf/US5528726.pdf",
+  "source": "https://patents.google.com/patent/US5528726A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5543580A",
+  "title": "Tone synthesizer",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2013-08-06",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1990-10-30",
+  "filed": "1993-12-10",
+  "granted": "1996-08-06",
+  "instruments": [
+   "金管"
+  ],
+  "methods": [
+   "唇の状態の検出",
+   "ウェーブガイド"
+  ],
+  "summary": "patents/US5543580.md",
+  "claims": null,
+  "pdf": "pdf/US5543580.pdf",
+  "source": "https://patents.google.com/patent/US5543580A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5587548A",
+  "title": "Musical tone synthesis system having shortened excitation table",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2013-12-24",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1993-07-13",
+  "filed": "1994-09-01",
+  "granted": "1996-12-24",
+  "instruments": [
+   "撥弦",
+   "擦弦"
+  ],
+  "methods": [
+   "commuted synthesis",
+   "胴の共振"
+  ],
+  "summary": "patents/US5587548.md",
+  "claims": null,
+  "pdf": "pdf/US5587548.pdf",
+  "source": "https://patents.google.com/patent/US5587548A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5703313A",
+  "title": "Passive nonlinear filter for digital musical sound synthesizer and method",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2014-12-30",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1994-05-10",
+  "filed": "1994-05-10",
+  "granted": "1997-12-30",
+  "instruments": [
+   "シンバル",
+   "打楽器"
+  ],
+  "methods": [
+   "シンバル・ゴング",
+   "非線形"
+  ],
+  "summary": "patents/US5703313.md",
+  "claims": null,
+  "pdf": "pdf/US5703313.pdf",
+  "source": "https://patents.google.com/patent/US5703313A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5748513A",
+  "title": "Method for inharmonic tone generation using a coupled mode digital filter",
+  "country": "US",
+  "owner": "Stanford University",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2010-05-05",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1996-08-16",
+  "filed": "1996-08-16",
+  "granted": "1998-05-05",
+  "instruments": [
+   "打楽器"
+  ],
+  "methods": [
+   "モーダル",
+   "打楽器"
+  ],
+  "summary": "patents/US5748513.md",
+  "claims": null,
+  "pdf": "pdf/US5748513.pdf",
+  "source": "https://patents.google.com/patent/US5748513A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5777255A",
+  "title": "Efficient synthesis of musical tones having nonlinear excitations",
+  "country": "US",
+  "owner": "Stanford University",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2010-07-07",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1995-05-10",
+  "filed": "1997-05-02",
+  "granted": "1998-07-07",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "commuted synthesis(ピアノ)",
+   "ハンマー"
+  ],
+  "summary": "patents/US5777255.md",
+  "claims": null,
+  "pdf": "pdf/US5777255.pdf",
+  "source": "https://patents.google.com/patent/US5777255A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US5886276A",
+  "title": "System and method for multiresolution scalable audio signal encoding",
+  "country": "US",
+  "owner": "The Board of Trustees of the Leland Stanford Junior University",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2003-03-23",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1997-01-16",
+  "filed": "1998-01-16",
+  "granted": "1999-03-23",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "正弦波+過渡+ノイズ分解"
+  ],
+  "summary": "patents/US5886276.md",
+  "claims": null,
+  "pdf": "pdf/US5886276.pdf",
+  "source": "https://patents.google.com/patent/US5886276A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US6011213A",
+  "title": "Synthesis of sounds played on plucked string instruments, using computers and synthesizers",
+  "country": "US",
+  "owner": "Sony Corporation、Sony Electronics Inc.",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2012-01-04",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1997-09-24",
+  "filed": "1997-09-24",
+  "granted": "2000-01-04",
+  "instruments": [
+   "撥弦"
+  ],
+  "methods": [
+   "弾く音と止める音",
+   "縦振動"
+  ],
+  "summary": "patents/US6011213.md",
+  "claims": null,
+  "pdf": "pdf/US6011213.pdf",
+  "source": "https://patents.google.com/patent/US6011213A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US6111181A",
+  "title": "Synthesis of percussion musical instrument sounds",
+  "country": "US",
+  "owner": "Texas Instruments Inc.",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2018-05-04",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1997-05-05",
+  "filed": "1998-05-04",
+  "granted": "2000-08-29",
+  "instruments": [
+   "打楽器"
+  ],
+  "methods": [
+   "モーダル",
+   "打楽器の分析合成"
+  ],
+  "summary": "patents/US6111181.md",
+  "claims": null,
+  "pdf": "pdf/US6111181.pdf",
+  "source": "https://patents.google.com/patent/US6111181A/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US6175073B1",
+  "title": "Tone synthesizing device and method based on physical model tone generator",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2019-07-19",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "1998-07-27",
+  "filed": "1999-07-19",
+  "granted": "2001-01-16",
+  "instruments": [
+   "擦弦"
+  ],
+  "methods": [
+   "擦弦",
+   "非線形励振(ヤマハ物理モデル)"
+  ],
+  "summary": "patents/US6175073.md",
+  "claims": null,
+  "pdf": "pdf/US6175073.pdf",
+  "source": "https://patents.google.com/patent/US6175073B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US6284965B1",
+  "title": "Physical model musical tone synthesis system employing truncated recursive filters",
+  "country": "US",
+  "owner": "Staccato Systems, Inc.",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2019-05-19",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "1998-05-19",
+  "filed": "1999-05-19",
+  "granted": "2001-09-04",
+  "instruments": [
+   "金管",
+   "木管"
+  ],
+  "methods": [
+   "朝顔と円すい管の反射",
+   "打ち切った再帰フィルター"
+  ],
+  "summary": "patents/US6284965.md",
+  "claims": null,
+  "pdf": "pdf/US6284965.pdf",
+  "source": "https://patents.google.com/patent/US6284965B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US6787690B1",
+  "title": "Stringed instrument with embedded DSP modeling",
+  "country": "US",
+  "owner": "Line 6",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2022-07-16",
+  "end_date_basis": "出願日などから計算した推定",
+  "priority_date": "2002-07-16",
+  "filed": "2002-07-16",
+  "granted": "2004-09-07",
+  "instruments": [
+   "撥弦"
+  ],
+  "methods": [
+   "ピックアップのモデル"
+  ],
+  "summary": "patents/US6787690.md",
+  "claims": null,
+  "pdf": "pdf/US6787690.pdf",
+  "source": "https://patents.google.com/patent/US6787690B1/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US6881892B2",
+  "title": "Method of configurating acoustic correction filter for stringed instrument",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2017-04-19",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2002-02-19",
+  "filed": "2003-02-18",
+  "granted": "2005-04-19",
+  "instruments": [
+   "擦弦"
+  ],
+  "methods": [
+   "胴の響きの補正フィルター"
+  ],
+  "summary": "patents/US6881892.md",
+  "claims": null,
+  "pdf": "pdf/US6881892.pdf",
+  "source": "https://patents.google.com/patent/US6881892B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US6946595B2",
+  "title": "Performance data processing and tone signal synthesizing methods and apparatus",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2024-04-01",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2002-08-08",
+  "filed": "2003-08-07",
+  "granted": "2005-09-20",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "合奏のばらつき"
+  ],
+  "summary": "patents/US6946595.md",
+  "claims": null,
+  "pdf": "pdf/US6946595.pdf",
+  "source": "https://patents.google.com/patent/US6946595B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7420113B2",
+  "title": "Rendition style determination apparatus and method",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "満了",
+  "end_date": "2026-05-08",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2004-11-01",
+  "filed": "2005-10-27",
+  "granted": "2008-09-02",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "奏法の自動判断"
+  ],
+  "summary": "patents/US7420113.md",
+  "claims": null,
+  "pdf": "pdf/US7420113.pdf",
+  "source": "https://patents.google.com/patent/US7420113B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7470852B2",
+  "title": "Tone generator control apparatus and program for electronic wind instrument",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2020-12-30",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2005-07-25",
+  "filed": "2006-07-20",
+  "granted": "2008-12-30",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "息による音域の切り替え"
+  ],
+  "summary": "patents/US7470852.md",
+  "claims": null,
+  "pdf": "pdf/US7470852.pdf",
+  "source": "https://patents.google.com/patent/US7470852B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7557288B2",
+  "title": "Tone synthesis apparatus and method",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2021-07-07",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2006-01-10",
+  "filed": "2007-01-09",
+  "granted": "2009-07-07",
+  "instruments": [
+   "共通",
+   "木管",
+   "金管",
+   "擦弦"
+  ],
+  "methods": [
+   "レガートのつなぎ"
+  ],
+  "summary": "patents/US7557288.md",
+  "claims": null,
+  "pdf": "pdf/US7557288.pdf",
+  "source": "https://patents.google.com/patent/US7557288B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7750229B2",
+  "title": "Sound synthesis by combining a slowly varying underlying spectrum, pitch and loudness with quicker varying spectral, pitch and loudness fluctuations",
+  "country": "US",
+  "owner": "Eric Lindemann(個人)",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2014-07-06",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2005-12-16",
+  "filed": "2006-12-12",
+  "granted": "2010-07-06",
+  "instruments": [
+   "共通",
+   "擦弦",
+   "木管",
+   "金管"
+  ],
+  "methods": [
+   "ゆっくりした変化の計算+録音の断片"
+  ],
+  "summary": "patents/US7750229.md",
+  "claims": null,
+  "pdf": "pdf/US7750229.pdf",
+  "source": "https://patents.google.com/patent/US7750229B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7872190B2",
+  "title": "Tone synthesis apparatus and method",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2023-01-18",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2008-01-10",
+  "filed": "2009-01-09",
+  "granted": "2011-01-18",
+  "instruments": [
+   "木管"
+  ],
+  "methods": [
+   "リードと唇の連成振動"
+  ],
+  "summary": "patents/US7872190.md",
+  "claims": null,
+  "pdf": "pdf/US7872190.pdf",
+  "source": "https://patents.google.com/patent/US7872190B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7902450B2",
+  "title": "Method and system for providing pressure-controlled transitions",
+  "country": "US",
+  "owner": "Lippold Haken ほか(個人)",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2028-12-22",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2006-01-17",
+  "filed": "2007-01-13",
+  "granted": "2011-03-08",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "2本の指による音高の変化"
+  ],
+  "summary": "patents/US7902450.md",
+  "claims": "claims/US7902450.txt",
+  "pdf": "pdf/US7902450.pdf",
+  "source": "https://patents.google.com/patent/US7902450B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7915515B2",
+  "title": "Device for producing signals representative of sounds of a keyboard and stringed instrument",
+  "country": "US",
+  "owner": "Modartt",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2027-10-20",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2006-07-28",
+  "filed": "2007-07-13",
+  "granted": "2011-03-29",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノ",
+   "部分音合成(前計算+実時間)"
+  ],
+  "summary": "patents/US7915515.md",
+  "claims": "claims/US7915515.txt",
+  "pdf": "pdf/US7915515.pdf",
+  "source": "https://patents.google.com/patent/US7915515B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US7935881B2",
+  "title": "User controls for synthetic drum sound generator that convolves recorded drum sounds with drum stick impact sensor output",
+  "country": "US",
+  "owner": "Massachusetts Institute of Technology",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2023-05-03",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2005-08-03",
+  "filed": "2007-10-10",
+  "granted": "2011-05-03",
+  "instruments": [
+   "打楽器"
+  ],
+  "methods": [
+   "打楽器",
+   "畳み込み"
+  ],
+  "summary": "patents/US7935881.md",
+  "claims": null,
+  "pdf": "pdf/US7935881.pdf",
+  "source": "https://patents.google.com/patent/US7935881B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US8115092B2",
+  "title": "Method for synthesizing tone signal and tone signal generating system",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2030-06-06",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2009-06-03",
+  "filed": "2010-05-27",
+  "granted": "2012-02-14",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノ",
+   "モーダル弦+本体+放射"
+  ],
+  "summary": "patents/US8115092.md",
+  "claims": "claims/US8115092.txt",
+  "pdf": "pdf/US8115092.pdf",
+  "source": "https://patents.google.com/patent/US8115092B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US8530736B2",
+  "title": "Musical tone signal synthesis method, program and musical tone signal synthesis apparatus",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2031-12-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2010-12-02",
+  "filed": "2011-12-02",
+  "granted": "2013-09-10",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノ",
+   "閉ループの弦+モーダルな本体"
+  ],
+  "summary": "patents/US8530736.md",
+  "claims": "claims/US8530736.txt",
+  "pdf": "pdf/US8530736.pdf",
+  "source": "https://patents.google.com/patent/US8530736B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US8688438B2",
+  "title": "Generating speech and voice from extracted signal attributes using a speech-locked loop (SLL)",
+  "country": "US",
+  "owner": "Massachusetts Institute of Technology",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2022-04-01",
+  "end_date_basis": "官報の表示を確認した(年金未納の失効一覧)",
+  "priority_date": "2007-08-15",
+  "filed": "2008-08-15",
+  "granted": "2014-04-01",
+  "instruments": [
+   "声"
+  ],
+  "methods": [
+   "声道・声帯モデル"
+  ],
+  "summary": "patents/US8688438.md",
+  "claims": null,
+  "pdf": "pdf/US8688438.pdf",
+  "source": "https://patents.google.com/patent/US8688438B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US8729376B2",
+  "title": "Musical sound synthesizing apparatus",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2032-07-10",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2011-03-24",
+  "filed": "2012-03-23",
+  "granted": "2014-05-20",
+  "instruments": [
+   "鍵盤",
+   "撥弦"
+  ],
+  "methods": [
+   "commuted synthesis の発展"
+  ],
+  "summary": "patents/US8729376.md",
+  "claims": "claims/US8729376.txt",
+  "pdf": "pdf/US8729376.pdf",
+  "source": "https://patents.google.com/patent/US8729376B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US8754316B2",
+  "title": "Musical sound signal generation apparatus",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2032-04-17",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2011-03-28",
+  "filed": "2012-03-28",
+  "granted": "2014-06-17",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "弦の共鳴",
+   "ダンパーペダル"
+  ],
+  "summary": "patents/US8754316.md",
+  "claims": "claims/US8754316.txt",
+  "pdf": "pdf/US8754316.pdf",
+  "source": "https://patents.google.com/patent/US8754316B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US8895831B2",
+  "title": "Method for synthesizing tone signal and tone signal generating system",
+  "country": "US",
+  "owner": "Yamaha Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2030-10-07",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2009-06-03",
+  "filed": "2011-12-08",
+  "granted": "2014-11-25",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノ",
+   "ダンパーとソフトペダル"
+  ],
+  "summary": "patents/US8895831.md",
+  "claims": "claims/US8895831.txt",
+  "pdf": "pdf/US8895831.pdf",
+  "source": "https://patents.google.com/patent/US8895831B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US9047853B2",
+  "title": "Electronic stringed instrument, musical sound generation method and storage medium",
+  "country": "US",
+  "owner": "Casio Computer Co., Ltd.",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2034-01-22",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2013-01-24",
+  "filed": "2014-01-22",
+  "granted": "2015-06-02",
+  "instruments": [
+   "撥弦"
+  ],
+  "methods": [
+   "押さえ方による音の混合"
+  ],
+  "summary": "patents/US9047853.md",
+  "claims": "claims/US9047853.txt",
+  "pdf": "pdf/US9047853.pdf",
+  "source": "https://patents.google.com/patent/US9047853B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US9214145B2",
+  "title": "Electronic musical instrument to generate musical tones to imitate a stringed instrument",
+  "country": "US",
+  "owner": "Roland Corporation",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2032-12-09",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2011-03-11",
+  "filed": "2012-02-23",
+  "granted": "2015-12-15",
+  "instruments": [
+   "撥弦",
+   "擦弦"
+  ],
+  "methods": [
+   "同じ弦の判定",
+   "奏法の自動付与"
+  ],
+  "summary": "patents/US9214145.md",
+  "claims": "claims/US9214145.txt",
+  "pdf": "pdf/US9214145.pdf",
+  "source": "https://patents.google.com/patent/US9214145B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US9293126B2",
+  "title": "System to reproduce the sound of a stringed instrument",
+  "country": "US",
+  "owner": "Viscount International S.p.A.",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2020-03-22",
+  "end_date_basis": "官報の表示を確認した(年金未納の失効一覧)",
+  "priority_date": "2012-03-13",
+  "filed": "2013-03-11",
+  "granted": "2016-03-22",
+  "instruments": [
+   "鍵盤"
+  ],
+  "methods": [
+   "ピアノ",
+   "共振器の並列"
+  ],
+  "summary": "patents/US9293126.md",
+  "claims": null,
+  "pdf": "pdf/US9293126.pdf",
+  "source": "https://patents.google.com/patent/US9293126B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US9401684B2",
+  "title": "Methods, systems, and computer readable media for synthesizing sounds using estimated material parameters",
+  "country": "US",
+  "owner": "The University of North Carolina at Chapel Hill",
+  "may_be_in_force": false,
+  "status": "年金未納で失効",
+  "end_date": "2024-07-26",
+  "end_date_basis": "官報の表示を確認した(年金未納の失効一覧)",
+  "priority_date": "2012-05-31",
+  "filed": "2013-05-31",
+  "granted": "2016-07-26",
+  "instruments": [
+   "打楽器"
+  ],
+  "methods": [
+   "モーダル+残差"
+  ],
+  "summary": "patents/US9401684.md",
+  "claims": null,
+  "pdf": "pdf/US9401684.pdf",
+  "source": "https://patents.google.com/patent/US9401684B2/en",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "US9805704B1",
+  "title": "Method and system for artificial reverberation using modal decomposition",
+  "country": "US",
+  "owner": "Jonathan S. Abel(公報の出願人)",
+  "may_be_in_force": true,
+  "status": "存続中の可能性",
+  "end_date": "2034-12-02",
+  "end_date_basis": "表示を確認した",
+  "priority_date": "2013-12-02",
+  "filed": "2014-12-02",
+  "granted": "2017-10-31",
+  "instruments": [
+   "共通"
+  ],
+  "methods": [
+   "モーダル残響",
+   "共振器の並列"
+  ],
+  "summary": "patents/US9805704.md",
+  "claims": "claims/US9805704.txt",
+  "pdf": "pdf/US9805704.pdf",
+  "source": "https://patents.google.com/patent/US9805704B1/en",
+  "checked": "2026-12-27"
+ }
+]
