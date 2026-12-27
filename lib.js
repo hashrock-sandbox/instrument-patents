@@ -9,15 +9,18 @@ export const iso = (d) => d.toISOString().slice(0, 10);
 export const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*|`/g, '').trim();
 export const get = async (path) => { const r = await fetch(path); if (!r.ok) throw Error(`${path}: ${r.status}`); return r.text(); };
 
-function parse(file, md, metrics) {
-  const cell = {}; for (const m of md.split('\n## ')[0].matchAll(/^\| *([^|]+?) *\| *(.*?) *\|\s*$/gm)) cell[m[1].replace(/\(.*/, '')] = m[2];
+// 一覧に要る分だけを patents.json から作る。要約の本文は、行を開いたときに detail() で読む
+function item(p, metrics) {
+  const basis = p.end_date_basis ?? '';
+  return { file: p.summary, id: p.id, owner: p.owner || '不明', what: p.methods.join('、'), state: p.status, kinds: p.instruments, field: p.field,
+    start: day(p.filed) ?? day(p.priority_date), grant: day(p.granted), end: day(p.end_date), live: p.may_be_in_force, pending: p.pending, m: metrics[p.id], // 審査中は、存続中でも失効でもない
+    basis: /推定/.test(basis) ? '推定' : /官報/.test(basis) ? '官報' : /表示/.test(basis) ? '表示' : '不明' };
+}
+export async function detail(p) {
+  const md = await get(p.file), cell = {}; for (const m of md.split('\n## ')[0].matchAll(/^\| *([^|]+?) *\| *(.*?) *\|\s*$/gm)) cell[m[1].replace(/\(.*/, '')] = m[2];
   const part = (name) => new RegExp(`^## ${name}[^\\n]*\\n+([^#][^]*?)(?=\\n## |$(?![^]))`, 'm').exec(md)?.[1].trim();
-  const start = day(cell['出願日']) ?? day(cell['優先日']), state = cell['状態'] ?? '不明';
-  let end = /^不明/.test(cell['満了・失効日'] ?? '不明') ? null : day(cell['満了・失効日']);
-  const live = state.startsWith('存続'), pending = state.startsWith('審査中'); // 審査中は、存続中でも失効でもない
-  return { file, id: cell['番号'] ?? file, title: cell['名称'], owner: cell['権利者'] ?? '不明', what: cell['関係する方式'] ?? '', cell, state, kinds: (cell['楽器'] ?? '').split('、').filter(Boolean), start, field: cell['分野'] ?? '', grant: /^登録の記録なし/.test(cell['登録日'] ?? '') ? null : day(cell['登録日']), end, live, pending, m: metrics[cell['番号']],
-    basis: /推定/.test(cell['根拠の種類']) ? '推定' : /官報/.test(cell['根拠の種類']) ? '官報' : /表示/.test(cell['根拠の種類']) ? '表示' : '不明',
-    about: part('何をどう解くか') ?? part('主要な独立請求項の要点')?.replace(/^これは要約で.*$/m, '') ?? '', flow: part('信号の流れ') ?? '', claims: part('独立請求項の要約') ?? '', links: [...(part('出典') ?? '').matchAll(/^- ([^:\n]+): <([^>]+)>/gm)].map((m) => [m[1], m[2]]) };
+  return { cell, title: cell['名称'], about: part('何をどう解くか') ?? part('主要な独立請求項の要点')?.replace(/^これは要約で.*$/m, '') ?? '', flow: part('信号の流れ') ?? '', claims: part('独立請求項の要約') ?? '',
+    links: [...(part('出典') ?? '').matchAll(/^- ([^:\n]+): <([^>]+)>/gm)].map((m) => [m[1], m[2]]) };
 }
 export const remain = (p) => {
   if (p.pending) return ['審査中', '未登録・期限は未定'];
@@ -28,16 +31,12 @@ export const remain = (p) => {
 };
 
 export async function load() {
-  const readme = await get('README.md'), metrics = JSON.parse(await get('metrics.json').catch(() => '{}'));
-  const files = [...new Set([...readme.matchAll(/\]\((patents\/[^)]+\.md)\)/g)].map((m) => m[1]))];
-  // 一度に全部頼むと簡易サーバーが接続を断るので、8件ずつ
-  const got = [];
-  for (let i = 0; i < files.length; i += 8) got.push(...await Promise.allSettled(files.slice(i, i + 8).map(async (f) => parse(f, await get(f), metrics))));
-  const bad = files.filter((_, i) => got[i].status === 'rejected' || !got[i].value.start);
-  const list = got.filter((g) => g.value?.start).map((g) => g.value);
+  const [patents, metrics] = await Promise.all([get('patents.json').then(JSON.parse), get('metrics.json').then(JSON.parse).catch(() => ({}))]);
+  const list = patents.map((p) => item(p, metrics));
   rate(list);
-  return { list, bad };
+  return list;
 }
+export const issue = (title) => `https://github.com/hashrock-sandbox/instrument-patents/issues/new${title ? `?title=${encodeURIComponent(title)}` : ''}`;
 
 // 要約の Markdown のうち、段落・箇条書き・小見出しだけを扱う
 export function text(md) {

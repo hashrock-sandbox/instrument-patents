@@ -42,6 +42,10 @@ def state(p):
         return f"存続中の可能性、{p['end_date'][:7]}まで"
     return p['status'] if '登録の記録なし' in p['status'] else f"{p['status']}、{p['end_date'][:7]}"
 
+index = (root / 'README.md').read_text().split('\n## 索引\n')[1].split('\n## ')[0]
+errors += [f'README.md の索引に {k} がない' for k, p in items.items() if f"]({p['summary']})" not in index]
+errors += [f'{k}: 出願日も優先日もない' for k, p in items.items() if not p['filed'] and not p['priority_date']]
+
 for path in (root / 'guides').glob('*.md'):
     def line(m):
         p = items.get(m[2])

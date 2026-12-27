@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>物理モデル音源の特許 — 失効までの年表</title><link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="lib.js"><link rel="preload" href="patents.json" as="fetch" crossorigin><link rel="preload" href="metrics.json" as="fetch" crossorigin>
 <style>
 :root { --live: light-dark(#1f6f78, #5cc4cf); --past: light-dark(#8a8981, #7d838b); --now: light-dark(#b8431f, #ff8a5c); --name: 300px; --end: 128px; }
 main { max-width: 1160px; }
@@ -37,6 +38,7 @@ figure { margin: 10px 0 14px; overflow-x: auto; } figure svg { display: block; h
 <p class="dim">行を押すと概要が開きます。法的助言ではありません。日付の多くは出願日などからの推定で、年金未納で早く終わることも、延びることもあります。調べ方は<a href="README.md">調査の README</a> にあります。</p>
 <p>楽器から調べる: <span id="guides"></span></p>
 <p>手元の音源を AI に見比べさせる: <a href="AGENTS.md">AGENTS.md</a>（手順）・<a href="checklist.md">checklist.md</a>（コードの特徴から引く表）</p>
+<p>間違いの指摘や改善の要望は、<a href="https://github.com/hashrock-sandbox/instrument-patents/issues/new">GitHub の Issue</a> へどうぞ。Issue は公開されるので、特定の音源や製品と特許の比較は書かないでください。</p>
 <div class="row"><label for="kind">楽器</label><select id="kind"><option value="">すべて</option></select>
 <label for="field">分野</label><select id="field"><option value="">すべて</option></select>
 <label for="land">国・地域</label><select id="land"><option value="">すべて</option><option value="US">米国</option><option value="JP">日本</option><option value="EP">欧州</option></select>
@@ -54,12 +56,12 @@ figure { margin: 10px 0 14px; overflow-x: auto; } figure svg { display: block; h
 <div id="tip" hidden></div>
 </main>
 <script type="module">
-// README.md の索引と patents/*.md を読んで描く。日付や要約を直すときは、そちらを直す。
-import { $, el, YEAR, short, iso, remain, load, text, diagram, GUIDES } from './lib.js';
+// 一覧は patents.json、要約は行を開いたときに patents/*.md を読む。日付や要約は patents/*.md を直し、tools/build.py を実行する。
+import { $, el, YEAR, short, iso, remain, load, detail, issue, text, diagram, GUIDES } from './lib.js';
 const now = new Date();
 // 公開ページでは .md が文字だけで出るので、GitHub の表示へ送る
 const page = (p) => location.hostname.endsWith('.github.io') ? `https://github.com/hashrock-sandbox/instrument-patents/blob/main/${p.file}` : p.file;
-const { list, bad } = await load().catch((e) => { $('chart').textContent = `読み込めませんでした（${e.message}）。python3 -m http.server などで配信して開いてください。`; throw e; });
+const list = await load().catch((e) => { $('chart').textContent = `読み込めませんでした（${e.message}）。python3 -m http.server などで配信して開いてください。`; throw e; });
 const guessEnd = (p) => p.end ?? new Date(Math.min(now, +p.start + 20 * YEAR));
 const y0 = Math.min(...list.map((p) => p.start.getFullYear())) - 1, y1 = Math.max(now.getFullYear(), ...list.map((p) => guessEnd(p).getFullYear())) + 1;
 const at = (d) => (d - Date.UTC(y0)) / (Date.UTC(y1) - Date.UTC(y0)) * 100;
@@ -76,22 +78,31 @@ function track(p) {
   seg('bar', from, guessEnd(p));
   return t;
 }
+function fill(p, more, v) {
+  const dl = el('dl');
+  for (const k of ['分野', '楽器', '優先日', '出願日', '登録日', '満了・失効日', '状態', '根拠の種類', '権利者', '発明者']) if (v.cell[k]) dl.append(el('div', '', el('dt', '', k), el('dd', '', v.cell[k])));
+  if (p.rank) dl.append(el('div', '', el('dt', '', '重要度'), el('dd', '', `${p.rank}（${p.place}位、${p.score}点）`)), el('div', '', el('dt', '', '被引用'), el('dd', '', `${p.m.cited}件、年${p.perYear.toFixed(1)}件`)), el('div', '', el('dt', '', '出願した国・地域'), el('dd', '', `${p.m.countries}`)));
+  const links = el('p', 'row'), link = (t, h) => { const x = el('a', '', t); x.href = h; links.append(x); };
+  link('要約の全文', page(p)); for (const [t, h] of v.links) link(t, /\.md$/.test(h) ? page({ file: `patents/${h}` }) : new URL(h, new URL(p.file, location.href)).href);
+  link('間違いを知らせる（公開の Issue）', issue(`${p.id}: `));
+  const flow = v.flow.match(/```mermaid\n([^]*?)```/), figure = el('figure');
+  more.replaceChildren(el('p', '', el('b', '', v.title ?? '')), ...text(v.about));
+  if (flow) more.append(figure);
+  if (v.flow) more.append(...text(v.flow.replace(/```[^]*?```/g, '')));
+  if (v.claims) more.append(el('h3', '', '独立請求項の要約'), ...text(v.claims));
+  more.append(el('h3', '', '書誌と重要度'), dl, links);
+  if (flow) diagram(figure, flow[1]);
+}
 function row(p) {
   const [a, b] = remain(p), d = el('details', `patent${p.live ? ' live' : ''}${p.pending ? ' pending' : p.end ? '' : ' guess'}${/未納/.test(p.state) ? ' unpaid' : ''}`);
   d.id = p.id;
   const s = el('summary', '', el('div', 'what', p.what, el('small', '', `${p.id}・${short(p.owner)}`)), track(p), el('div', 'rank', el('b', p.rank === 'A' ? 'top' : '', p.rank ?? '—'), el('small', '', p.rank ? `引用 ${p.m.cited}` : '')), el('div', 'left', el('b', '', a), el('small', '', b)));
-  const more = el('div', 'more'), dl = el('dl');
-  for (const k of ['分野', '楽器', '優先日', '出願日', '登録日', '満了・失効日', '状態', '根拠の種類', '権利者', '発明者']) if (p.cell[k]) dl.append(el('div', '', el('dt', '', k), el('dd', '', p.cell[k])));
-  if (p.rank) dl.append(el('div', '', el('dt', '', '重要度'), el('dd', '', `${p.rank}（${p.place}位、${p.score}点）`)), el('div', '', el('dt', '', '被引用'), el('dd', '', `${p.m.cited}件、年${p.perYear.toFixed(1)}件`)), el('div', '', el('dt', '', '出願した国・地域'), el('dd', '', `${p.m.countries}`)));
-  const links = el('p', 'row'), link = (t, h) => { const x = el('a', '', t); x.href = h; links.append(x); };
-  link('要約の全文', page(p)); for (const [t, h] of p.links) link(t, /\.md$/.test(h) ? page({ file: `patents/${h}` }) : new URL(h, new URL(p.file, location.href)).href);
-  const flow = p.flow.match(/```mermaid\n([^]*?)```/), figure = el('figure');
-  more.append(el('p', '', el('b', '', p.title ?? '')), ...text(p.about));
-  if (flow) more.append(figure);
-  if (p.flow) more.append(...text(p.flow.replace(/```[^]*?```/g, '')));
-  if (p.claims) more.append(el('h3', '', '独立請求項の要約'), ...text(p.claims));
-  more.append(el('h3', '', '書誌と重要度'), dl, links);
-  d.ontoggle = () => { if (d.open && flow && !figure.childNodes.length) diagram(figure, flow[1]); };
+  const more = el('div', 'more', el('p', 'dim', '読み込み中…'));
+  let asked = false;
+  d.ontoggle = async () => {
+    if (!d.open || asked) return; asked = true;
+    try { fill(p, more, await detail(p)); } catch (e) { asked = false; more.replaceChildren(el('p', '', `読み込めませんでした（${e.message}）。開き直すと、もう一度読みます。`)); }
+  };
   d.append(s, more);
   const tip = $('tip'), bar = s.querySelector('.track');
   bar.onpointermove = (e) => { if (e.pointerType === 'touch') return; tip.hidden = false; tip.textContent = `${p.id}\n出願 ${iso(p.start)}${p.grant ? `\n登録 ${iso(p.grant)}` : ''}\n${p.pending ? '審査中（未登録）' : `${p.live ? '満了見込み' : '終わり'} ${p.end ? `${iso(p.end)}（${p.basis}）` : '不明'}`}`; tip.style.left = `${Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8)}px`; tip.style.top = `${Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8)}px`; };
@@ -107,7 +118,7 @@ function draw() {
   for (const y of ticks) { const s = el('span', '', String(y)); s.style.left = `${at(Date.UTC(y))}%`; axis.children[1].append(s); }
   const n = el('span', 'now', '今日'); n.style.left = `${at(now)}%`; axis.children[1].append(n);
   const group = (name, note, rows) => rows.length ? [el('h2', '', `${name} `, el('small', '', note)), ...rows.map(row)] : [];
-  root.replaceChildren(axis, ...group('存続中の可能性がある', $('sort').value === 'rank' ? '重要度の順' : '失効が近い順', live), ...group('審査中', 'まだ権利はない。登録されると注意が要る', wait), ...group('終わりの日付が不明', '', odd), ...group('満了・失効した', $('sort').value === 'rank' ? '重要度の順' : '新しい順', past), ...(shown.length ? [] : [el('p', '', '当てはまる特許はありません。')]), ...(bad.length ? [el('p', 'dim', `読めなかったファイル: ${bad.join('、')}`)] : []));
+  root.replaceChildren(axis, ...group('存続中の可能性がある', $('sort').value === 'rank' ? '重要度の順' : '失効が近い順', live), ...group('審査中', 'まだ権利はない。登録されると注意が要る', wait), ...group('終わりの日付が不明', '', odd), ...group('満了・失効した', $('sort').value === 'rank' ? '重要度の順' : '新しい順', past), ...(shown.length ? [] : [el('p', '', '当てはまる特許はありません。')]));
   const head = el('tr'); for (const h of ['重要度', '番号', '権利者', '分野', '楽器', '方式', '被引用', '国・地域', '出願', '登録', '満了・失効', '状態', '根拠']) head.append(el('th', '', h));
   $('table').replaceChildren(head, ...[...live, ...wait, ...odd, ...past].map((p) => { const a = el('a', '', p.id); a.href = page(p); return el('tr', '', ...[p.rank ? `${p.rank}（${p.score}点）` : '—', a, short(p.owner), p.field, p.kinds.join('、'), p.what, String(p.m?.cited ?? '—'), String(p.m?.countries ?? '—'), iso(p.start), p.grant ? iso(p.grant) : '記録なし', p.end ? iso(p.end) : p.pending ? '未定' : '不明', p.state, p.basis].map((v) => el('td', '', v))); }));
 }
