@@ -10,7 +10,7 @@ from urllib.parse import unquote
 root = Path(__file__).resolve().parent.parent
 dist, base, errors = root / 'dist', '/instrument-patents/', []
 want = [p['summary'][:-3] + '/index.html' for p in json.loads((root / 'patents.json').read_text())]
-want += [f'guides/{p.stem}/index.html' for p in (root / 'guides').glob('*.md')] + ['timeline/index.html', 'compare/index.html', 'guide.html']
+want += [f'guides/{p.stem}/index.html' for p in (root / 'guides').glob('*.md')] + ['index.html', 'guides/index.html', 'timeline/index.html', 'compare/index.html', 'guide.html']
 # AI 向けの手順や、外からのリンクが使う URL
 want += ['AGENTS.md', 'README.md', 'checklist.md', 'timeline.md', 'llms.txt', 'patents.json', 'metrics.json']
 want += [str(p.relative_to(root)) for d in ('patents', 'guides', 'claims', 'pdf') for p in (root / d).iterdir() if not p.name.startswith('.')]

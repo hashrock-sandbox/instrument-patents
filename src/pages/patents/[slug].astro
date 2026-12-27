@@ -6,6 +6,9 @@ export const getStaticPaths = () => list.map((p) => ({ params: { slug: p.slug },
 const { p } = Astro.props;
 const facts = [...['優先日', '出願日', '登録日', '満了・失効日', '根拠の種類', '権利者', '発明者', '分野', '楽器'].map((k) => [k, p.cell[k]]),
   ...(p.rank ? [['重要度', `${p.rank}（${p.place}位、${p.score}点）`], ['被引用', `${p.m.cited}件、年${p.perYear.toFixed(1)}件`], ['出願した国・地域', String(p.m.countries)]] : [])].filter(([, v]) => v);
+// #summary は、年表の行を開いたときにも読み込んで見せる
+const cut = p.body.indexOf('## 読んだ範囲'), summary = p.body.slice(0, cut), rest = p.body.slice(cut);
+if (cut < 0) throw Error(`${p.id}: 「読んだ範囲」の章がない`);
 const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 ---
 <Base title={`${p.id} ${p.what} — 物理モデル音源の特許`} description={lead(p.about)} issueTitle={`${p.id}: `}>
@@ -13,11 +16,11 @@ const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 <h1>{p.what}</h1>
 <p class="dim">{p.title}</p>
 <p class:list={['state', { watch: p.watch }]}><b>{stateText(p)}</b></p>
-<article class="text" set:html={render(p.body, 'patents/')} />
+<article class="text"><div id="summary" set:html={render(summary, 'patents/')} /><Fragment set:html={render(rest, 'patents/')} /></article>
 <h2>書誌と重要度</h2>
 <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{plain(v)}</dd></div>)}</dl>
-<p class="dim">重要度は、ほかの特許から引用された数だけで計算した目安です。決め方は<a href={url('timeline/')}>年表</a>にあります。</p>
+<p class="dim">重要度は、ほかの特許から引用された数だけで計算した目安です。決め方は<a href={url()}>年表</a>にあります。</p>
 {p.guides.length > 0 && <p>この特許が出てくるガイド: {p.guides.map(([g, name], i) => <>{i ? '、' : ''}<a href={url(`guides/${g}/`)}>{name}</a></>)}</p>}
 <p><a href={issue(`${p.id}: `)}>この特許の間違いを知らせる（公開の Issue）</a></p>
 </Base>
-<script>import '../../lib/flow.js';</script>
+<script>import { drawFlows } from '../../lib/flow.js'; drawFlows(document);</script>

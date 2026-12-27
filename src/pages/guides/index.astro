@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url, list, GUIDES } from '../../lib/site.js';
+const guides = GUIDES.map(([id, name]) => { const at = list.filter((p) => p.guides.some(([g]) => g === id)); return { id, name, watch: at.filter((p) => p.watch).length, free: at.filter((p) => !p.watch).length }; });
+---
+<Base title="楽器別ガイド — 物理モデル音源の特許" description="ピアノ、ギター、バイオリン、管楽器、打楽器、歌声の、音の仕組みと特許のガイド。" current="guides/">
+<h1>楽器別ガイド</h1>
+<p>楽器ごとの音の仕組みと、使える失効済みの特許、注意が要る特許をまとめています。</p>
+<ul class="entries">{guides.map((g) => <li><a href={url(`guides/${g.id}/`)}><b>{g.name}</b><small>存続中・審査中 {g.watch}件<br>満了・失効など {g.free}件</small></a></li>)}</ul>
+</Base>

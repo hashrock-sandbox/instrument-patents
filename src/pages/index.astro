@@ -1,22 +1,100 @@
 ---
 import Base from '../layouts/Base.astro';
-import { url, list, GUIDES } from '../lib/site.js';
-const count = (f) => list.filter(f).length;
-const guides = GUIDES.map(([id, name]) => { const at = list.filter((p) => p.guides.some(([g]) => g === id)); return { id, name, watch: at.filter((p) => p.watch).length, free: at.filter((p) => !p.watch).length }; });
+import { url, list, short, GUIDES } from '../lib/site.js';
+const year = (d) => +d.slice(0, 4);
+const y0 = Math.min(...list.map((p) => year(p.start))) - 1, y1 = Math.max(new Date().getUTCFullYear(), ...list.map((p) => p.end_date ? year(p.end_date) : 0)) + 1;
+const from = Date.UTC(y0), to = Date.UTC(y1), at = (d) => +((new Date(d) - from) / (to - from) * 100).toFixed(3);
+const ticks = []; for (let y = Math.ceil(y0 / 5) * 5; y < y1; y += 5) ticks.push(y);
+const step = (at(Date.UTC(ticks.at(-1))) - at(Date.UTC(ticks[0]))) / (ticks.length - 1);
+const byEnd = (a, b) => a.end_date.localeCompare(b.end_date);
+const groups = [['存続中の可能性がある', '失効が近い順', list.filter((p) => p.may_be_in_force).sort(byEnd)], ['審査中', 'まだ権利はない。登録されると注意が要る', list.filter((p) => p.pending)], ['満了・失効した', '新しい順', list.filter((p) => !p.watch).sort((a, b) => byEnd(b, a))]].filter(([, , rows]) => rows.length);
+const all = groups.flatMap(([, , rows]) => rows);
+const ORDER = ['擦弦', '撥弦', '鍵盤', '金管', '木管', '打楽器', 'シンバル', '声', '共通'], LABEL = { 擦弦: '擦弦（バイオリンなど）', 撥弦: '撥弦（ギター・ベースなど）', 鍵盤: '鍵盤（ピアノなど）', 共通: '楽器を問わない' };
+const kinds = [...new Set(list.flatMap((p) => p.instruments))].sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
+const n = (f) => list.filter(f).length;
+const data = (p) => ({ 'data-kind': p.instruments.join(' '), 'data-field': p.field, 'data-land': p.country, 'data-place': p.place ?? 999 });
+const bars = (p) => { const g = p.granted ?? p.start, bar = (cls, a, b) => ({ cls, style: `left:${at(a)}%;width:calc(${(at(b) - at(a)).toFixed(3)}% - ${cls === 'wait' ? 2 : 0}px)` });
+  if (p.pending) return [{ cls: 'wait', style: `left:${at(p.start)}%;right:calc(100% - var(--today))` }];
+  return g > p.start && g < p.end_date ? [bar('wait', p.start, g), bar('bar', g, p.end_date)] : [bar('bar', p.start, p.end_date)]; };
+const tip = (p) => `出願 ${p.start}${p.granted ? `、登録 ${p.granted}` : ''}、${p.pending ? '審査中（未登録）' : `${p.may_be_in_force ? '満了見込み' : '終わり'} ${p.end_date}（${p.basis}）`}`;
 ---
-<Base title="物理モデル音源の特許" description={`楽器の音を計算で作る方式の特許など${list.length}件を、仕組みの図と日本語の要約でまとめた資料。楽器別ガイドと、失効までの年表。`} current="">
-<script is:inline slot="head">
-// 前の URL(/#US7915515B2)を、特許のページへ送る
-{ const m = /^#((?:US|JP|EP)\d+)[AB]\d?$/.exec(location.hash); if (m) location.replace(`patents/${m[1]}/`); }
-</script>
-<h1>物理モデル音源の特許</h1>
-<p>楽器の音を計算で作る方式の特許など {list.length} 件を、仕組みの図と日本語の要約でまとめた資料です。音源を作る人が、先人の方法を学び、注意すべき特許に早めに気づくために使います。</p>
-<p class="dim">存続中の可能性がある {count((p) => p.may_be_in_force)} 件、審査中 {count((p) => p.pending)} 件、満了・失効など {count((p) => !p.watch)} 件。法的助言ではありません。</p>
-<h2 id="guides">楽器から調べる</h2>
-<p>楽器ごとの音の仕組みと、使える失効済みの特許、注意が要る特許をまとめています。</p>
-<ul class="entries">{guides.map((g) => <li><a href={url(`guides/${g.id}/`)}><b>{g.name}</b><small>存続中・審査中 {g.watch}件<br>満了・失効など {g.free}件</small></a></li>)}</ul>
-<h2>年表から調べる</h2>
-<p><a href={url('timeline/')}>失効までの年表</a>で、出願から終わりまでを並べて見られます。楽器、分野、国で絞り込めます。</p>
-<h2>手元の音源を AI に見比べさせる</h2>
-<p><a href={url('compare/')}>AI で見比べる方法</a>に、頼み方と手順があります。</p>
+<Base title="物理モデル音源の特許 — 失効までの年表" description={`物理モデル音源などの特許${list.length}件の、出願から失効までの年表。楽器、分野、国で絞り込める。`} wide current="">
+<h1>物理モデル音源の特許 — 失効までの年表</h1>
+<p>楽器の音を計算で作る方式の特許など {list.length} 件を、仕組みの図と日本語の要約でまとめた資料です。</p>
+<p>楽器から調べる: {GUIDES.map(([g, name], i) => <>{i ? '、' : ''}<a href={url(`guides/${g}/`)}>{name}</a></>)}</p>
+<p class="dim">行を押すと概要が開きます。法的助言ではありません。日付には推定もあり、年金未納で早く終わることも、延びることもあります。</p>
+<form class="row" id="filter">
+<span class="pick"><label for="kind">楽器</label><select id="kind" name="kind"><option value="">すべて</option>{kinds.map((k) => <option value={k}>{LABEL[k] ?? k} {n((p) => p.instruments.includes(k))}件</option>)}</select></span>
+<span class="pick"><label for="field">分野</label><select id="field" name="field"><option value="">すべて</option>{['物理モデル', '録音・DSP・操作', 'ニューラル'].map((f) => <option value={f}>{f} {n((p) => p.field === f)}件</option>)}</select></span>
+<span class="pick"><label for="land">国・地域</label><select id="land" name="land"><option value="">すべて</option><option value="US">米国</option><option value="JP">日本</option><option value="EP">欧州</option></select></span>
+<span class="pick"><label for="sort">並び</label><select id="sort" name="sort"><option value="">失効の順</option><option value="rank">重要度の順</option></select></span>
+<span class="dim" id="count" role="status">{list.length}件</span>
+</form>
+<div class="legend">
+<span class="live"><i><i class="wait" style="inset-inline:0"></i></i>出願から登録まで（審査中は今日まで）</span>
+<span class="live"><i><i class="bar" style="inset-inline:0"></i></i>存続中の可能性</span>
+<span><i><i class="bar" style="inset-inline:0"></i></i>満了</span>
+<span class="unpaid"><i><i class="bar" style="inset-inline:0"></i></i>年金未納で失効</span>
+</div>
+<details class="dim"><summary>重要度の決め方</summary><p>あとの特許から引用された数（被引用数）だけで計算しています。合計の数と、登録からの年あたりの数について、この一覧の中で何%の特許を上回るかを出し、平均して100点満点にしました。上位20%がA、次の30%がB、残りがCです。引用が多いほど、後の技術への影響が大きいという見方です。合計は古い特許に、年あたりは新しい特許に有利なので、両方を使います。請求項の広さや、避けるべき度合いは表しません。出願した国・地域の数は参考の表示で、順位には使っていません。日米の対応特許は、同じ引用数になることがあります。数字は Google Patents から取りました。</p></details>
+<div id="chart" data-from={from} data-to={to} style={`--today:${at(Date.now())}%;--g0:${at(Date.UTC(ticks[0]))}%;--g:${step}%`}>
+<div class="axis" aria-hidden="true"><div></div><div class="track">{ticks.map((y) => <span style={`left:${at(Date.UTC(y))}%`}>{y}</span>)}<span class="now">今日</span></div><div class="dim">重要度</div><div></div></div>
+{groups.map(([name, note, rows]) => <section><h2>{name} <small data-note={note}>{note}</small></h2>{rows.map((p) => <details id={p.id} class:list={['patent', { live: p.may_be_in_force, pending: p.pending, unpaid: p.status.includes('未納') }]} {...data(p)}><summary><div class="what">{p.what}<small>{p.id}・{short(p.owner)}</small></div><div class="track" aria-hidden="true" title={tip(p)}>{bars(p).map((b) => <i class={b.cls} style={b.style}></i>)}</div><div class="rank"><b class:list={{ top: p.rank === 'A' }}>{p.rank ?? '—'}</b>{p.rank && <small>引用 {p.m.cited}</small>}</div><div class="left">{p.pending ? <><b>審査中</b><small>未登録・期限は未定</small></> : p.may_be_in_force ? <><b data-end={p.end_date}>{p.end_date.slice(0, 7)}まで</b><small>{p.end_date.slice(0, 7)}・{p.basis}</small></> : <><b>{p.end_date.slice(0, 7)}</b><small>{p.status}</small></>}</div></summary><div class="more"><div class="inner"><div class="text"></div><p><a href={p.href}>{p.id} のページを開く</a>（書誌、状態の根拠、公報へのリンク）</p></div></div></details>)}</section>)}
+<p id="none" hidden>当てはまる特許はありません。</p>
+</div>
+<details class="list"><summary>表で見る</summary><div class="scroll"><table><thead><tr>{['重要度', '番号', '権利者', '分野', '楽器', '方式', '被引用', '国・地域', '出願', '登録', '満了・失効', '状態', '根拠'].map((h) => <th>{h}</th>)}</tr></thead><tbody>{all.map((p) => <tr {...data(p)}><td>{p.rank ? `${p.rank}（${p.score}点）` : '—'}</td><td><a href={p.href}>{p.id}</a></td>{[short(p.owner), p.field, p.instruments.join('、'), p.what, p.m?.cited ?? '—', p.m?.countries ?? '—', p.start, p.granted ?? '記録なし', p.end_date ?? '未定', p.status, p.basis].map((v) => <td>{v}</td>)}</tr>)}</tbody></table></div></details>
 </Base>
+<script>
+import { drawFlows } from '../lib/flow.js';
+// 行は HTML に入っている。ここでは、今日の位置、残りの年数、絞り込み、並べ替えと、開いた行の概要を受け持つ
+const $ = (id) => document.getElementById(id), chart = $('chart'), form = $('filter'), KEYS = ['kind', 'field', 'land', 'sort'];
+chart.style.setProperty('--today', `${(Date.now() - chart.dataset.from) / (chart.dataset.to - chart.dataset.from) * 100}%`);
+for (const b of chart.querySelectorAll('[data-end]')) { const y = (new Date(b.dataset.end) - Date.now()) / (365.2425 * 864e5); b.textContent = y < 0 ? '期限を過ぎた' : y < 1 ? `あと${Math.ceil(y * 12)}か月` : `あと${y.toFixed(1)}年`; }
+const lists = [...chart.querySelectorAll('section'), document.querySelector('tbody')].map((box) => ({ box, rows: [...box.querySelectorAll('[data-kind]')] }));
+function draw() {
+  const v = Object.fromEntries(KEYS.map((k) => [k, $(k).value])), rank = v.sort === 'rank'; let count = 0;
+  for (const { box, rows } of lists) {
+    let shown = 0;
+    for (const r of rows) { const d = r.dataset; r.hidden = !((!v.kind || d.kind.split(' ').includes(v.kind)) && (!v.field || d.field === v.field) && (!v.land || d.land === v.land)); shown += !r.hidden; }
+    box.append(...(rank ? [...rows].sort((a, b) => a.dataset.place - b.dataset.place) : rows));
+    if (box.localName !== 'section') continue;
+    count += shown; box.hidden = !shown;
+    const note = box.querySelector('[data-note]'); if (rows.length > 1) note.textContent = rank ? '重要度の順' : note.dataset.note;
+  }
+  $('count').textContent = `${count}件`; $('none').hidden = count > 0;
+}
+const q = new URLSearchParams(location.search);
+for (const k of KEYS) if ([...$(k).options].some((o) => o.value === q.get(k))) $(k).value = q.get(k);
+// 絞り込みは URL に残し、特許のページから戻ったときや、共有したときも同じ表示にする
+form.onchange = () => { const s = new URLSearchParams(KEYS.map((k) => [k, $(k).value]).filter(([, x]) => x)).toString(); history.replaceState(null, '', (s ? `?${s}` : location.pathname) + location.hash); draw(); };
+form.onsubmit = (e) => e.preventDefault();
+addEventListener('pageshow', draw); draw();
+
+// 概要は、行を開いたときに特許のページから読む
+for (const d of chart.querySelectorAll('details.patent')) {
+  const box = d.querySelector('.text'), more = d.querySelector('.more'), inner = more.firstElementChild; let asked = false, closing = false;
+  // 高さを中身に合わせ続け、変化は CSS の transition で動かす。概要や図があとから入ったときも、なめらかに伸びる
+  const fit = () => { more.style.height = d.open && !closing ? `${inner.offsetHeight}px` : '0px'; };
+  new ResizeObserver(fit).observe(inner);
+  // 閉じるときは、縮み終わってから details を閉じる
+  d.querySelector('summary').onclick = async (e) => {
+    if (!d.open) return; e.preventDefault();
+    closing = !closing; fit(); if (!closing) return;
+    await Promise.allSettled(more.getAnimations().map((a) => a.finished));
+    if (closing) d.open = false;
+  };
+  d.ontoggle = async () => {
+    closing = false; fit();
+    if (d.open) history.replaceState(null, '', `#${d.id}`); else if (location.hash === `#${d.id}`) history.replaceState(null, '', location.pathname + location.search);
+    if (!d.open || asked) return; asked = true; box.textContent = '読み込み中…';
+    try {
+      const r = await fetch(d.querySelector('.more a').href); if (!r.ok) throw Error(r.status);
+      box.replaceChildren(...new DOMParser().parseFromString(await r.text(), 'text/html').getElementById('summary').childNodes);
+      drawFlows(box);
+    } catch (e) { asked = false; box.textContent = `読み込めませんでした（${e.message}）。開き直すと、もう一度読みます。`; }
+  };
+  if (d.open) d.ontoggle(); // この準備より先に開かれた行
+}
+const show = () => { const d = document.getElementById(location.hash.slice(1)); if (d?.matches('details.patent')) { d.open = true; d.scrollIntoView(); } };
+addEventListener('hashchange', show); show();
+</script>
