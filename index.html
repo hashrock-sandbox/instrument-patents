@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>物理モデル音源の特許 — 失効までの年表</title><link rel="stylesheet" href="style.css">
+<style>
+:root { --live: light-dark(#1f6f78, #5cc4cf); --past: light-dark(#8a8981, #7d838b); --now: light-dark(#b8431f, #ff8a5c); --name: 300px; --end: 128px; }
+main { max-width: 1160px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .85rem; color: var(--dim); margin: 14px 0; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; } .legend span > i { position: relative; width: 30px; height: 10px; }
+.axis, summary { display: grid; grid-template-columns: var(--name) minmax(0, 1fr) 62px var(--end); gap: 0 12px; align-items: center; }
+.axis { position: sticky; top: 0; z-index: 3; background: var(--bg); border-bottom: 1px solid var(--line); height: 46px; }
+.track { position: relative; height: 100%; min-height: 30px; }
+.axis .track span { position: absolute; bottom: 4px; transform: translateX(-50%); font-size: .78rem; color: var(--dim); }
+.axis .track .now { bottom: 22px; color: var(--ink); font-weight: 600; white-space: nowrap; }
+.grid { position: absolute; inset-block: 0; width: 1px; background: var(--line); }
+.track::after { content: ""; position: absolute; inset: 0 auto 0 var(--today); width: 2px; background: var(--now); }
+.axis .track::after { top: auto; height: 5px; }
+h2 { margin: 26px 0 4px; } h2 small { font-weight: 400; color: var(--dim); }
+details.patent { border-bottom: 1px solid var(--line); } summary { cursor: pointer; list-style: none; min-height: 44px; } summary::-webkit-details-marker { display: none; }
+summary:hover, details[open] > summary { background: var(--panel); }
+.what { padding: 5px 0 5px 6px; line-height: 1.35; min-width: 0; font-size: .92rem; } .what small { display: block; color: var(--dim); font-size: .78rem; }
+.bar, .wait { position: absolute; top: 50%; height: 12px; margin-top: -6px; background: var(--past); }
+.live .bar, .live .wait { background: var(--live); } .bar { border-radius: 0 4px 4px 0; } .wait { opacity: .35; }
+.guess .bar { background: none; border: 1.5px dashed var(--past); }
+.unpaid .bar { border-right: 4px solid var(--ink); border-radius: 0; }
+.left { font-size: .85rem; line-height: 1.3; } .left b { display: block; } .left small { color: var(--dim); }
+.rank { text-align: center; line-height: 1.25; } .rank b { display: inline-block; min-width: 1.7em; border: 1px solid var(--line); border-radius: 4px; } .rank b.top { border-color: var(--ink); background: var(--ink); color: var(--bg); } .rank small { display: block; color: var(--dim); font-size: .75rem; }
+figure { margin: 10px 0 14px; overflow-x: auto; } figure svg { display: block; height: auto; } .more h3 { font-size: .95rem; margin: 16px 0 4px; } .more h4 { font-size: .9rem; margin: 8px 0 2px; } .more ul, .more ol { margin: 0 0 12px; padding-left: 1.4em; max-width: 50em; }
+.more { padding: 6px 12px 14px; background: var(--panel); } .more p { max-width: 50em; } .more dl { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 10px; font-size: .88rem; } .more dl div { display: flex; gap: 6px; } dt { color: var(--dim); } dd { margin: 0; }
+#tip { position: fixed; z-index: 9; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font-size: .82rem; line-height: 1.5; box-shadow: 0 2px 10px #0003; white-space: pre-line; }
+@media (max-width: 760px) {
+  :root { --end: 88px; } .axis, summary { grid-template-columns: minmax(0, 1fr) 54px var(--end); } .axis > :first-child { display: none; }
+  .what { grid-column: 1 / -1; padding-bottom: 0; } .axis .track span:not(:nth-child(3n+1), .now) { display: none; } figure svg { min-width: 640px; }
+}
+</style>
+<main>
+<h1>物理モデル音源の特許 — 失効までの年表</h1>
+<p class="dim">行を押すと概要が開きます。法的助言ではありません。日付の多くは出願日などからの推定で、年金未納で早く終わることも、延びることもあります。調べ方は<a href="README.md">調査の README</a> にあります。</p>
+<p>楽器から調べる: <span id="guides"></span></p>
+<div class="row"><label for="kind">楽器</label><select id="kind"><option value="">すべて</option></select>
+<label for="land">国・地域</label><select id="land"><option value="">すべて</option><option value="US">米国</option><option value="JP">日本</option><option value="EP">欧州</option></select>
+<label for="sort">並び</label><select id="sort"><option value="end">失効の順</option><option value="rank">重要度の順</option></select><span class="dim" id="count" role="status"></span></div>
+<div class="legend">
+<span class="live"><i><i class="wait" style="inset-inline:0"></i></i>出願から登録まで</span>
+<span class="live"><i><i class="bar" style="inset-inline:0"></i></i>存続中の可能性</span>
+<span><i><i class="bar" style="inset-inline:0"></i></i>満了</span>
+<span class="unpaid"><i><i class="bar" style="inset-inline:0"></i></i>年金未納で失効</span>
+<span class="guess"><i><i class="bar" style="inset-inline:0"></i></i>終わりの日付が不明</span>
+</div>
+<details class="dim"><summary style="display:block;min-height:0;padding:4px 0">重要度の決め方</summary><p>あとの特許から引用された数（被引用数）だけで計算しています。合計の数と、登録からの年あたりの数について、この一覧の中で何%の特許を上回るかを出し、平均して100点満点にしました。上位20%がA、次の30%がB、残りがCです。引用が多いほど、後の技術への影響が大きいという見方です。合計は古い特許に、年あたりは新しい特許に有利なので、両方を使います。請求項の広さや、避けるべき度合いは表しません。出願した国・地域の数は参考の表示で、順位には使っていません。日米の対応特許は、同じ引用数になることがあります。数字は Google Patents から取りました。</p></details>
+<div id="chart"><p>読み込み中…</p></div>
+<details style="margin-top:24px"><summary style="display:block;padding:8px 0">表で見る</summary><div class="scroll"><table id="table"></table></div></details>
+<div id="tip" hidden></div>
+</main>
+<script type="module">
+// README.md の索引と patents/*.md を読んで描く。日付や要約を直すときは、そちらを直す。
+import { $, el, YEAR, short, iso, remain, load, text, diagram, GUIDES } from './lib.js';
+const now = new Date();
+// 公開ページでは .md が文字だけで出るので、GitHub の表示へ送る
+const page = (p) => location.hostname.endsWith('.github.io') ? `https://github.com/hashrock-sandbox/instrument-patents/blob/main/${p.file}` : p.file;
+const { list, bad } = await load().catch((e) => { $('chart').textContent = `読み込めませんでした（${e.message}）。python3 -m http.server などで配信して開いてください。`; throw e; });
+const guessEnd = (p) => p.end ?? new Date(Math.min(now, +p.start + 20 * YEAR));
+const y0 = Math.min(...list.map((p) => p.start.getFullYear())) - 1, y1 = Math.max(now.getFullYear(), ...list.map((p) => guessEnd(p).getFullYear())) + 1;
+const at = (d) => (d - Date.UTC(y0)) / (Date.UTC(y1) - Date.UTC(y0)) * 100;
+const ticks = []; for (let y = Math.ceil(y0 / 5) * 5; y <= y1; y += 5) ticks.push(y);
+const root = $('chart'); root.style.setProperty('--today', `${at(now)}%`);
+
+function track(p) {
+  const t = el('div', 'track'); t.setAttribute('aria-hidden', 'true');
+  for (const y of ticks) { const g = el('i', 'grid'); g.style.left = `${at(Date.UTC(y))}%`; t.append(g); }
+  const seg = (cls, a, b) => { const s = el('i', cls); s.style.left = `${at(a)}%`; s.style.width = `calc(${Math.max(0, at(b) - at(a))}% - ${cls === 'wait' ? 2 : 0}px)`; t.append(s); };
+  const from = p.grant && p.grant > p.start && p.grant < guessEnd(p) ? p.grant : p.start;
+  if (from > p.start) seg('wait', p.start, from);
+  seg('bar', from, guessEnd(p));
+  return t;
+}
+function row(p) {
+  const [a, b] = remain(p), d = el('details', `patent${p.live ? ' live' : ''}${p.end ? '' : ' guess'}${/未納/.test(p.state) ? ' unpaid' : ''}`);
+  d.id = p.id;
+  const s = el('summary', '', el('div', 'what', p.what, el('small', '', `${p.id}・${short(p.owner)}`)), track(p), el('div', 'rank', el('b', p.rank === 'A' ? 'top' : '', p.rank ?? '—'), el('small', '', p.rank ? `引用 ${p.m.cited}` : '')), el('div', 'left', el('b', '', a), el('small', '', b)));
+  const more = el('div', 'more'), dl = el('dl');
+  for (const k of ['楽器', '優先日', '出願日', '登録日', '満了・失効日', '状態', '根拠の種類', '権利者', '発明者']) if (p.cell[k]) dl.append(el('div', '', el('dt', '', k), el('dd', '', p.cell[k])));
+  if (p.rank) dl.append(el('div', '', el('dt', '', '重要度'), el('dd', '', `${p.rank}（${p.place}位、${p.score}点）`)), el('div', '', el('dt', '', '被引用'), el('dd', '', `${p.m.cited}件、年${p.perYear.toFixed(1)}件`)), el('div', '', el('dt', '', '出願した国・地域'), el('dd', '', `${p.m.countries}`)));
+  const links = el('p', 'row'), link = (t, h) => { const x = el('a', '', t); x.href = h; links.append(x); };
+  link('要約の全文', page(p)); for (const [t, h] of p.links) link(t, /\.md$/.test(h) ? page({ file: `patents/${h}` }) : new URL(h, new URL(p.file, location.href)).href);
+  const flow = p.flow.match(/```mermaid\n([^]*?)```/), figure = el('figure');
+  more.append(el('p', '', el('b', '', p.title ?? '')), ...text(p.about));
+  if (flow) more.append(figure);
+  if (p.flow) more.append(...text(p.flow.replace(/```[^]*?```/g, '')));
+  if (p.claims) more.append(el('h3', '', '独立請求項の要約'), ...text(p.claims));
+  more.append(el('h3', '', '書誌と重要度'), dl, links);
+  d.ontoggle = () => { if (d.open && flow && !figure.childNodes.length) diagram(figure, flow[1]); };
+  d.append(s, more);
+  const tip = $('tip'), bar = s.querySelector('.track');
+  bar.onpointermove = (e) => { if (e.pointerType === 'touch') return; tip.hidden = false; tip.textContent = `${p.id}\n出願 ${iso(p.start)}${p.grant ? `\n登録 ${iso(p.grant)}` : ''}\n${p.live ? '満了見込み' : '終わり'} ${p.end ? `${iso(p.end)}（${p.basis}）` : '不明'}`; tip.style.left = `${Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8)}px`; tip.style.top = `${Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8)}px`; };
+  bar.onpointerleave = () => { tip.hidden = true; };
+  return d;
+}
+function draw() {
+  const shown = list.filter((p) => (!$('kind').value || p.kinds.includes($('kind').value)) && (!$('land').value || p.id.startsWith($('land').value)));
+  const by = (f) => $('sort').value === 'rank' ? (a, b) => (a.place ?? 1e9) - (b.place ?? 1e9) : f;
+  const live = shown.filter((p) => p.live).sort(by((a, b) => (a.end ?? 9e15) - (b.end ?? 9e15))), odd = shown.filter((p) => !p.live && !p.end).sort(by(() => 0)), past = shown.filter((p) => !p.live && p.end).sort(by((a, b) => b.end - a.end));
+  $('count').textContent = `${shown.length}件`;
+  const axis = el('div', 'axis', el('div'), el('div', 'track'), el('div', 'dim', '重要度'), el('div'));
+  for (const y of ticks) { const s = el('span', '', String(y)); s.style.left = `${at(Date.UTC(y))}%`; axis.children[1].append(s); }
+  const n = el('span', 'now', '今日'); n.style.left = `${at(now)}%`; axis.children[1].append(n);
+  const group = (name, note, rows) => rows.length ? [el('h2', '', `${name} `, el('small', '', note)), ...rows.map(row)] : [];
+  root.replaceChildren(axis, ...group('存続中の可能性がある', $('sort').value === 'rank' ? '重要度の順' : '失効が近い順', live), ...group('終わりの日付が不明', '', odd), ...group('満了・失効した', $('sort').value === 'rank' ? '重要度の順' : '新しい順', past), ...(shown.length ? [] : [el('p', '', '当てはまる特許はありません。')]), ...(bad.length ? [el('p', 'dim', `読めなかったファイル: ${bad.join('、')}`)] : []));
+  const head = el('tr'); for (const h of ['重要度', '番号', '権利者', '楽器', '方式', '被引用', '国・地域', '出願', '登録', '満了・失効', '状態', '根拠']) head.append(el('th', '', h));
+  $('table').replaceChildren(head, ...[...live, ...odd, ...past].map((p) => { const a = el('a', '', p.id); a.href = page(p); return el('tr', '', ...[p.rank ? `${p.rank}（${p.score}点）` : '—', a, short(p.owner), p.kinds.join('、'), p.what, String(p.m?.cited ?? '—'), String(p.m?.countries ?? '—'), iso(p.start), p.grant ? iso(p.grant) : '不明', p.end ? iso(p.end) : '不明', p.state, p.basis].map((v) => el('td', '', v))); }));
+}
+const ORDER = ['擦弦', '撥弦', '鍵盤', '金管', '木管', '打楽器', 'シンバル', '声', '共通'];
+const LABEL = { 擦弦: '擦弦（バイオリンなど）', 撥弦: '撥弦（ギター・ベースなど）', 鍵盤: '鍵盤（ピアノなど）', 共通: '楽器を問わない' };
+const rankKind = (k) => (ORDER.indexOf(k) + 1) || 99;
+for (const k of [...new Set(list.flatMap((p) => p.kinds))].sort((a, b) => rankKind(a) - rankKind(b))) $('kind').append(new Option(`${LABEL[k] ?? k} ${list.filter((p) => p.kinds.includes(k)).length}件`, k));
+for (const [i, [id, name]] of GUIDES.entries()) { const a = el('a', '', name); a.href = `guide.html?g=${id}`; $('guides').append(i ? '・' : '', a); }
+for (const id of ['kind', 'land', 'sort']) $(id).onchange = draw;
+draw();
+const open = document.getElementById(location.hash.slice(1)); if (open) { open.open = true; open.scrollIntoView({ block: 'center' }); }
+</script></html>

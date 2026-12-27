@@ -1,0 +1,462 @@
+{
+ "EP1043710B1": {
+  "cited": 1,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "EP1493144B1": {
+  "cited": 6,
+  "countries": 7,
+  "fetched": "2026-12-27"
+ },
+ "EP3012832B1": {
+  "cited": 1,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "JP2008139651A": {
+  "cited": 1,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "JP2023140426A": {
+  "cited": 0,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "JP2782836B2": {
+  "cited": 5,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "JP5605192B2": {
+  "cited": 12,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "JP5664185B2": {
+  "cited": 4,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "JP5821230B2": {
+  "cited": 18,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "JP6806120B2": {
+  "cited": 12,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP6819309B2": {
+  "cited": 6,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP6930112B2": {
+  "cited": 8,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP7167892B2": {
+  "cited": 3,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP7230870B2": {
+  "cited": 2,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP7331746B2": {
+  "cited": 6,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US10170094B2": {
+  "cited": 10,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "US10347222B2": {
+  "cited": 15,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "US10482855B2": {
+  "cited": 4,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US10818278B2": {
+  "cited": 6,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US10978034B2": {
+  "cited": 5,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "US11049482B1": {
+  "cited": 11,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US11087733B1": {
+  "cited": 1,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US11094307B2": {
+  "cited": 12,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US11127387B2": {
+  "cited": 5,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US11295715B2": {
+  "cited": 5,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US11488574B2": {
+  "cited": 2,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US11562723B2": {
+  "cited": 3,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US11615774B2": {
+  "cited": 3,
+  "countries": 7,
+  "fetched": "2026-12-27"
+ },
+ "US11749239B2": {
+  "cited": 4,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US11881196B2": {
+  "cited": 6,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US11893968B2": {
+  "cited": 2,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US12087267B2": {
+  "cited": 2,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US12175956B2": {
+  "cited": 1,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US12755723B2": {
+  "cited": 1,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US4622877A": {
+  "cited": 44,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US4649783A": {
+  "cited": 44,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US4984276A": {
+  "cited": 86,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5029509A": {
+  "cited": 38,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "US5157218A": {
+  "cited": 10,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "US5167179A": {
+  "cited": 9,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5212334A": {
+  "cited": 21,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5223657A": {
+  "cited": 8,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US5272275A": {
+  "cited": 12,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US5315058A": {
+  "cited": 3,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US5331111A": {
+  "cited": 73,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5352849A": {
+  "cited": 14,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "US5367120A": {
+  "cited": 14,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US5371317A": {
+  "cited": 10,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US5401897A": {
+  "cited": 21,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US5438156A": {
+  "cited": 11,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US5448008A": {
+  "cited": 12,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "US5448010A": {
+  "cited": 21,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5459280A": {
+  "cited": 15,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US5466884A": {
+  "cited": 5,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5468906A": {
+  "cited": 6,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "US5471007A": {
+  "cited": 12,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US5500486A": {
+  "cited": 14,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5508473A": {
+  "cited": 16,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5521328A": {
+  "cited": 9,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US5528726A": {
+  "cited": 26,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5543580A": {
+  "cited": 17,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5587548A": {
+  "cited": 27,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5703313A": {
+  "cited": 4,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5748513A": {
+  "cited": 24,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "US5777255A": {
+  "cited": 18,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "US5886276A": {
+  "cited": 104,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US6011213A": {
+  "cited": 6,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US6111181A": {
+  "cited": 13,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US6175073B1": {
+  "cited": 4,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US6284965B1": {
+  "cited": 15,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US6787690B1": {
+  "cited": 36,
+  "countries": 6,
+  "fetched": "2026-12-27"
+ },
+ "US6881892B2": {
+  "cited": 10,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US6946595B2": {
+  "cited": 14,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US7420113B2": {
+  "cited": 7,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US7470852B2": {
+  "cited": 17,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "US7557288B2": {
+  "cited": 8,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "US7750229B2": {
+  "cited": 14,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US7872190B2": {
+  "cited": 2,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US7902450B2": {
+  "cited": 6,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US7915515B2": {
+  "cited": 24,
+  "countries": 8,
+  "fetched": "2026-12-27"
+ },
+ "US7935881B2": {
+  "cited": 32,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US8115092B2": {
+  "cited": 18,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US8530736B2": {
+  "cited": 12,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US8688438B2": {
+  "cited": 1,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US8729376B2": {
+  "cited": 9,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US8754316B2": {
+  "cited": 18,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US8895831B2": {
+  "cited": 18,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US9047853B2": {
+  "cited": 5,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "US9214145B2": {
+  "cited": 3,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US9293126B2": {
+  "cited": 6,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "US9401684B2": {
+  "cited": 12,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US9805704B1": {
+  "cited": 11,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ }
+}
