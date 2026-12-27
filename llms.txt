@@ -1,6 +1,6 @@
 # 物理モデル音源の特許
 
-> 楽器の音を計算で作る方式の特許など110件の要約、状態、楽器別ガイド(日本語)。手元の音源のコードを見比べるときは AGENTS.md の手順に従う。法的助言ではない。HTML のページは JavaScript が必要なので、下の文章ファイルを読む。
+> 楽器の音を計算で作る方式の特許など110件の要約、状態、楽器別ガイド(日本語)。手元の音源のコードを見比べるときは AGENTS.md の手順に従う。法的助言ではない。HTML のページは人が見るためのもの。AI は下の文章ファイルを読む。
 
 - [AGENTS.md](https://hashrock-sandbox.github.io/instrument-patents/AGENTS.md): 見比べる手順と報告の書式。最初に読む
 - [checklist.md](https://hashrock-sandbox.github.io/instrument-patents/checklist.md): コードの特徴から、存続中と審査中の特許を引く表

@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { url, list, GUIDES } from '../lib/site.js';
+const count = (f) => list.filter(f).length;
+const guides = GUIDES.map(([id, name]) => { const at = list.filter((p) => p.guides.some(([g]) => g === id)); return { id, name, watch: at.filter((p) => p.watch).length, free: at.filter((p) => !p.watch).length }; });
+---
+<Base title="物理モデル音源の特許" description={`楽器の音を計算で作る方式の特許など${list.length}件を、仕組みの図と日本語の要約でまとめた資料。楽器別ガイドと、失効までの年表。`} current="">
+<script is:inline slot="head">
+// 前の URL(/#US7915515B2)を、特許のページへ送る
+{ const m = /^#((?:US|JP|EP)\d+)[AB]\d?$/.exec(location.hash); if (m) location.replace(`patents/${m[1]}/`); }
+</script>
+<h1>物理モデル音源の特許</h1>
+<p>楽器の音を計算で作る方式の特許など {list.length} 件を、仕組みの図と日本語の要約でまとめた資料です。音源を作る人が、先人の方法を学び、注意すべき特許に早めに気づくために使います。</p>
+<p class="dim">存続中の可能性がある {count((p) => p.may_be_in_force)} 件、審査中 {count((p) => p.pending)} 件、満了・失効など {count((p) => !p.watch)} 件。法的助言ではありません。</p>
+<h2 id="guides">楽器から調べる</h2>
+<p>楽器ごとの音の仕組みと、使える失効済みの特許、注意が要る特許をまとめています。</p>
+<ul class="entries">{guides.map((g) => <li><a href={url(`guides/${g.id}/`)}><b>{g.name}</b><small>存続中・審査中 {g.watch}件<br>満了・失効など {g.free}件</small></a></li>)}</ul>
+<h2>年表から調べる</h2>
+<p><a href={url('timeline/')}>失効までの年表</a>で、出願から終わりまでを並べて見られます。楽器、分野、国で絞り込めます。</p>
+<h2>手元の音源を AI に見比べさせる</h2>
+<p><a href={url('compare/')}>AI で見比べる方法</a>に、頼み方と手順があります。</p>
+</Base>

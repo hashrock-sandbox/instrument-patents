@@ -2,7 +2,7 @@
 
 楽器の音を計算で作る方式の特許など(110件)を、日本語でまとめた資料。ここでは、**手元の音源のコードを、この資料と見比べる**手順を書く。
 
-公開ページの HTML は、ブラウザの JavaScript で中身を組み立てるので、取得しても空に見える。**下の文章ファイルを直接読むこと。** 相対パスの前に `https://hashrock-sandbox.github.io/instrument-patents/` を付ければ取得できる。
+公開ページの HTML は人が見るためのもの。**下の文章ファイルを直接読むこと。** 相対パスの前に `https://hashrock-sandbox.github.io/instrument-patents/` を付ければ取得できる。
 
 | ファイル | 中身 | 大きさ |
 |---|---|---|
@@ -63,8 +63,9 @@ git checkout main
 
 ## この資料を直すとき
 
-- 日付や状態は `patents/*.md` の表だけを直し、`python3 tools/build.py` を実行する。`patents.json` とガイドの中の状態が作り直され(公開ページの一覧は `patents.json` から描く)、食い違いと切れたリンクも検査される。
+- 日付や状態は `patents/*.md` の表だけを直し、`python3 tools/build.py` を実行する。`patents.json` とガイドの中の状態が作り直され、食い違いと切れたリンクも検査される。
 - 表の「分野」は、物理モデル、録音・DSP・操作、ニューラルのどれか。「状態」は、存続中の可能性、審査中、満了、年金未納で失効、放棄、拒絶査定(登録の記録なし)などの言葉で始める。登録されていないものの「登録日」は「登録の記録なし(公開 YYYY-MM-DD)」と書く。
+- 公開ページは Astro で作る(Node.js 24)。`npm ci` のあと、手元で見るときは `npm run dev`、公開と同じものを作って検査するときは `npm run build`。`main` に push すると GitHub Actions が同じことをして公開する。画面は `src/`。`public/` には、文章ファイルをそのままの URL で公開するためのシンボリックリンクがある。
 - 新しいページは `README.md` の索引と `timeline.md` にも足す。索引に抜けていると `tools/build.py` が失敗する。
 - 存続中か審査中の特許を足したら、`checklist.md` にも行を足す。抜けていると `tools/build.py` が失敗する。
 - 特定の音源との比較は、このリポジトリに書かない。

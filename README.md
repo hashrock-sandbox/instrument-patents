@@ -7,7 +7,7 @@
 - 年表: 出願から失効までの棒、重要度、楽器での絞り込み、仕組みの図
 - 楽器別ガイド([guides/](guides/)): 素直に物理モデルで作るときの仕組み、使える失効済みの特許、注意が要る特許
 - コードから引く表([checklist.md](checklist.md)): 音源の作りから、見るべき存続中の特許を探す
-- 手元で見るとき: このフォルダで `python3 -m http.server` を動かし、`http://localhost:8000/` を開く
+- 手元で見るとき: Node.js 24 で `npm ci`、`npm run dev` を順に動かし、`http://localhost:4321/instrument-patents/` を開く
 
 要約、図、分類は AI(Claude)が公報や Google Patents の本文を読んで作った。人の専門家は確かめていない。
 

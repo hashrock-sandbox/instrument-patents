@@ -1,0 +1,14 @@
+{
+  "name": "instrument-patents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "python3 tools/build.py && astro build && python3 tools/check_site.py",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "7.5.3",
+    "marked": "18.4.4"
+  }
+}

@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="robots" content="noindex"><title>楽器別ガイドへ移動</title>
+<script>
+// 前の URL(guide.html?g=piano)を、今のページへ送る
+const g = new URLSearchParams(location.search).get('g');
+location.replace(/^(plucked|bowed|woodwind|brass|drums|cymbals|voice)$/.test(g) ? `guides/${g}/` : 'guides/piano/');
+</script>
+<p><a href="./">楽器別ガイドは、トップページから開けます。</a></p></html>

@@ -65,7 +65,7 @@ listed = set(re.findall(r'\[((?:US|JP|EP)\d+[AB]\d?)\]\(', check.read_text()))
 live = {k for k, p in items.items() if watch(p)}
 errors += [f'checklist.md に {k} がない' for k in sorted(live - listed)] + [f'checklist.md の {k} は存続中でも審査中でもない' for k in sorted(listed - live)]
 errors += [f'claims/{k} がない' for k in sorted(live) if k.startswith('US') and not items[k]['claims']]
-for path in root.rglob('*.md'):
+for path in [*root.glob('*.md'), *(root / 'patents').glob('*.md'), *(root / 'guides').glob('*.md')]:
     for href in re.findall(r'\]\(([^)#\s]+)', path.read_text()):
         if not href.startswith('http') and not (path.parent / href).exists():
             errors.append(f'{path.relative_to(root)}: リンク切れ {href}')

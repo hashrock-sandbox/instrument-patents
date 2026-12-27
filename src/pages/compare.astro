@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/site.js';
+---
+<Base title="AI で手元の音源と見比べる — 物理モデル音源の特許" description="手元の音源のコードを、AI エージェントにこの資料の特許と見比べさせる方法。" current="compare/">
+<h1>AI で手元の音源と見比べる</h1>
+<p>音源のフォルダで、AI エージェントに次のように頼みます。</p>
+<blockquote><p>https://hashrock-sandbox.github.io/instrument-patents/AGENTS.md を読んで、その手順でこの音源を見比べて。コードは変えないで。</p></blockquote>
+<p>AI は、コードの作りを書き出し、似た特許を選び、請求項の条件を1つずつ見比べて報告します。侵害しているかどうかは判定しません。判断は専門家に頼んでください。</p>
+<p><b>結果には音源の弱みが載るので、公開の場所に置かないでください。</b></p>
+<h2>AI が読むファイル</h2>
+<ul>
+<li><a href={url('AGENTS.md')}>AGENTS.md</a>: 見比べる手順と、報告の書式</li>
+<li><a href={url('checklist.md')}>checklist.md</a>: コードの特徴から、存続中と審査中の特許を引く表</li>
+<li><a href={url('patents.json')}>patents.json</a>: 全件の状態、満了日、分野、楽器、方式</li>
+</ul>
+</Base>

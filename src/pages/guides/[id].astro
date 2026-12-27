@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url, GUIDES, guideText } from '../../lib/site.js';
+import { renderGuide, lead } from '../../lib/md.js';
+export const getStaticPaths = () => GUIDES.map(([id, name]) => ({ params: { id }, props: { name } }));
+const { id } = Astro.params, { name } = Astro.props, md = guideText.get(id);
+---
+<Base title={`${name}の仕組みと特許 — 物理モデル音源の特許`} description={lead(md.replace(/^# .*\n+/, ''))} issueTitle={`${name}のガイド: `} current="#guides">
+<nav class="sub" aria-label="楽器">{GUIDES.map(([g, n]) => <a href={url(`guides/${g}/`)} aria-current={g === id ? 'page' : undefined}>{n}</a>)}</nav>
+<article class="text" set:html={renderGuide(md)} />
+<p class="dim">「使える」は、その特許自体の権利が満了・失効しているか、登録されなかったという意味です。組み合わせ方によっては、別の特許に当たることがあります。「注意」は、素直な作り方が条件に近づきうるという意味で、侵害するという判断ではありません。審査中の出願も「注意」に置きます。まだ権利はなく、登録されるか、どんな請求項になるかは決まっていません。</p>
+</Base>
+<script>import '../../lib/flow.js';</script>
