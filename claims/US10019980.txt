@@ -1,0 +1,64 @@
+US10019980B1 — claims
+Source: https://patents.google.com/patent/US10019980B1/en (machine-readable text; it may contain recognition errors. The official publication is authoritative.)
+
+1. A method comprising: receiving a source signal; applying, by a processor, artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters; summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal, wherein each of the mode filters is implemented as a cascade of separate heterodyning, smoothing and modulation functions and wherein the method further includes performing gated reverberation by adjusting the smoothing function, and wherein the heterodyning function comprises forming a baseband version of the source signal centered at the respective mode frequency of the each mode filter, and wherein the smoothing function comprises convolving the baseband version of the source signal with an exponential to form a smoothed version of the source signal; and causing the artificially reverberated version of the source signal to be rendered as an audio signal through a speaker.
+
+2. A method according to claim 1, wherein the smoothing function is an exponential decay, and adjusting includes subtracting from its input a scaled and delayed version of the input.
+
+3. A method according to claim 2, further comprising grouping a first plurality of modes together, grouping a second plurality of modes together, and using different delays for the first and second plurality of modes.
+
+4. A method according to claim 1, wherein adjusting includes performing a truncated IIR technique.
+
+5. A method according to claim 1, wherein adjusting includes cascading the smoothing function with itself a plurality of times.
+
+6. A method according to claim 1, wherein applying artificial reverberation to the source signal is performed by the processing of the source signal using the plurality of mode filters.
+
+7. A method according to claim 1, wherein none of the plurality of mode filters used to apply artificial reverberation to the source signal has an input coupled to the output of any other the other plurality of mode filters.
+
+8. A method according to claim 1, wherein each of the plurality of mode filters processes a corresponding mode of the source signal, and wherein each of the plurality of mode filters implements a reverberation of the corresponding each mode independently of the other plurality of mode filters.
+
+9. A method according to claim 1, wherein the gated reverberation is controlled so as to vary over time.
+
+10. A method according to claim 1, wherein the gated reverberation performed by a first one of the plurality of mode filters is different from the gated reverberation performed by a second one of the mode filters.
+
+11. A method comprising: receiving a source signal; applying, by a processor, artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters; summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal, wherein each of the mode filters is implemented as a cascade of separate heterodyning, smoothing and modulation functions and wherein the method further includes performing time stretching by performing a resampling of the smoothing function output, and wherein the heterodyning function comprises forming a baseband version of the source signal centered at the respective mode frequency of the each mode filter, and wherein the smoothing function comprises convolving the baseband version of the source signal with an exponential to form a smoothed version of the source signal; and causing the artificially reverberated version of the source signal to be rendered as an audio signal through a speaker.
+
+12. A method according to claim 11, wherein the smoothing function output is sampled at an original system sampling frequency, and wherein the resampling includes sampling the smoothing function output at a sampling frequency that is different than the original system sampling frequency.
+
+13. A method according to claim 11, wherein the time stretching is controlled so as to vary over time.
+
+14. A method according to claim 11, wherein the time stretching performed by a first one of the plurality of mode filters is different from the time stretching performed by a second one of the mode filters.
+
+15. A method comprising: receiving a source signal; applying, by a processor, artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters; summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal, wherein each of the mode filters is implemented as a cascade of separate heterodyning, smoothing and modulation functions and wherein the method further includes performing pitch shifting by using different frequencies for the heterodyning and modulation functions, and wherein the heterodyning function comprises forming a baseband version of the source signal centered at the respective mode frequency of the each mode filter, and wherein the smoothing function comprises convolving the baseband version of the source signal with an exponential to form a smoothed version of the source signal; and causing the artificially reverberated version of the source signal to be rendered as an audio signal through a speaker.
+
+16. A method according to claim 15, wherein a modulation frequency is shifted by an integer multiple of 1/12 of an octave from a heterodyning frequency.
+
+17. A method according to claim 15, wherein the pitch distortion is controlled so as to vary over time.
+
+18. A method according to claim 15, wherein the pitch shifting performed by a first one of the plurality of mode filters is different from the pitch shifting performed by a second one of the mode filters.
+
+19. A method comprising: receiving a source signal; applying, by a processor, artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters for a corresponding plurality of different modes; applying at least two different distortion processes in addition to the artificial reverberation, wherein the at least two different distortion processes are respectively performed on at least two different ones of the plurality of modes; summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal, wherein each of the mode filters is implemented as a cascade of separate heterodyning, smoothing and modulation functions, and wherein the heterodyning function comprises forming a baseband version of the source signal centered at the respective mode frequency of the each mode filter, and wherein the smoothing function comprises convolving the baseband version of the source signal with an exponential to form a smoothed version of the source signal; and causing the artificially reverberated version of the source signal to be rendered as an audio signal through a speaker.
+
+20. A method according to claim 19, wherein applying the distortion process includes further performing a distortion function on each mode.
+
+21. A method according to claim 20, wherein the distortion function is mode dependent.
+
+22. A method according to claim 19, wherein applying the distortion process further includes combining outputs of a group of the plurality of mode filters, and performing a distortion function on the combined outputs.
+
+23. A method according to claim 19, wherein the distortion process is non-linear.
+
+24. A method according to claim 19, wherein the distortion is controlled so as to vary over time.
+
+25. A method according to claim 19, wherein the modulation function comprises modulating the smoothed version of the source signal back to the respective mode frequency of the each mode filter.
+
+26. A method comprising: receiving a source signal; applying, by a processor, artificial reverberation to the source signal by processing the source signal in parallel using a plurality of mode filters respectively corresponding to a plurality of modes; summing outputs of the plurality of mode filters to produce an artificially reverberated version of the source signal, wherein each of the mode filters implements a reverberation effect on the corresponding mode independently of the other modes, and wherein each of the mode filters is implemented as a cascade of separate heterodyning, smoothing and modulation functions, and wherein the heterodyning function comprises forming a baseband version of the source signal centered at the respective mode frequency of the each mode filter, and wherein the smoothing function comprises convolving the baseband version of the source signal with an exponential to form a smoothed version of the source signal; and causing the artificially reverberated version of the source signal to be rendered as an audio signal through a speaker.
+
+27. A method according to claim 26, wherein the reverberation effect is a gated reverberation.
+
+28. A method according to claim 26, wherein the reverberation effect is a two-stage decay.
+
+29. A method according to claim 26, wherein the mode filter comprises a phasor filter.
+
+30. A method according to claim 26, wherein the mode filter comprises a first-order complex filter.
+
+31. A method according to claim 26, wherein the reverberation effect is an iterated reverberation.

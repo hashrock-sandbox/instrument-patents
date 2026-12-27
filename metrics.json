@@ -1,4 +1,14 @@
 {
+ "CN107195289B": {
+  "cited": 10,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "CN122867601A": {
+  "cited": 0,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
  "EP1043710B1": {
   "cited": 1,
   "countries": 4,
@@ -29,14 +39,29 @@
   "countries": 1,
   "fetched": "2026-12-27"
  },
+ "JP2023143837A": {
+  "cited": 0,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
  "JP2782836B2": {
   "cited": 5,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "JP3760653B2": {
+  "cited": 1,
   "countries": 1,
   "fetched": "2026-12-27"
  },
  "JP4155292B2": {
   "cited": 0,
   "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "JP4905284B2": {
+  "cited": 20,
+  "countries": 3,
   "fetched": "2026-12-27"
  },
  "JP5605192B2": {
@@ -54,9 +79,29 @@
   "countries": 2,
   "fetched": "2026-12-27"
  },
+ "JP5912268B2": {
+  "cited": 3,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "JP5912269B2": {
+  "cited": 3,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
  "JP6540681B2": {
   "cited": 8,
   "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP6622781B2": {
+  "cited": 4,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "JP6622783B2": {
+  "cited": 4,
+  "countries": 2,
   "fetched": "2026-12-27"
  },
  "JP6801443B2": {
@@ -79,6 +124,21 @@
   "countries": 4,
   "fetched": "2026-12-27"
  },
+ "JP6941303B2": {
+  "cited": 5,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "JP7107427B2": {
+  "cited": 2,
+  "countries": 5,
+  "fetched": "2026-12-27"
+ },
+ "JP7140083B2": {
+  "cited": 4,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
  "JP7167892B2": {
   "cited": 3,
   "countries": 4,
@@ -92,6 +152,26 @@
  "JP7331746B2": {
   "cited": 6,
   "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP7359164B2": {
+  "cited": 3,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
+ "JP7424411B2": {
+  "cited": 1,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "JP7790122B2": {
+  "cited": 1,
+  "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US10019980B1": {
+  "cited": 4,
+  "countries": 1,
   "fetched": "2026-12-27"
  },
  "US10068557B1": {
@@ -114,6 +194,11 @@
   "countries": 3,
   "fetched": "2026-12-27"
  },
+ "US10475430B2": {
+  "cited": 4,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
  "US10482855B2": {
   "cited": 4,
   "countries": 2,
@@ -122,6 +207,11 @@
  "US10818278B2": {
   "cited": 6,
   "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US10825443B2": {
+  "cited": 1,
+  "countries": 1,
   "fetched": "2026-12-27"
  },
  "US10978034B2": {
@@ -204,6 +294,11 @@
   "countries": 4,
   "fetched": "2026-12-27"
  },
+ "US12198673B2": {
+  "cited": 2,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
  "US12283284B2": {
   "cited": 7,
   "countries": 3,
@@ -244,8 +339,18 @@
   "countries": 3,
   "fetched": "2026-12-27"
  },
+ "US5136917A": {
+  "cited": 15,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
  "US5144096A": {
   "cited": 9,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
+ "US5157216A": {
+  "cited": 12,
   "countries": 1,
   "fetched": "2026-12-27"
  },
@@ -364,6 +469,11 @@
   "countries": 1,
   "fetched": "2026-12-27"
  },
+ "US5521325A": {
+  "cited": 6,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
  "US5521328A": {
   "cited": 9,
   "countries": 2,
@@ -429,6 +539,11 @@
   "countries": 1,
   "fetched": "2026-12-27"
  },
+ "US6292791B1": {
+  "cited": 11,
+  "countries": 1,
+  "fetched": "2026-12-27"
+ },
  "US6647359B1": {
   "cited": 47,
   "countries": 1,
@@ -447,6 +562,11 @@
  "US6946595B2": {
   "cited": 14,
   "countries": 4,
+  "fetched": "2026-12-27"
+ },
+ "US7381881B1": {
+  "cited": 5,
+  "countries": 1,
   "fetched": "2026-12-27"
  },
  "US7420113B2": {
@@ -499,6 +619,11 @@
   "countries": 4,
   "fetched": "2026-12-27"
  },
+ "US8178772B2": {
+  "cited": 20,
+  "countries": 3,
+  "fetched": "2026-12-27"
+ },
  "US8530736B2": {
   "cited": 12,
   "countries": 2,
@@ -516,6 +641,11 @@
  },
  "US8754316B2": {
   "cited": 18,
+  "countries": 2,
+  "fetched": "2026-12-27"
+ },
+ "US8759660B2": {
+  "cited": 3,
   "countries": 2,
   "fetched": "2026-12-27"
  },

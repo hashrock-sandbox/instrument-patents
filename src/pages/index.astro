@@ -26,7 +26,7 @@ const tip = (p) => `出願 ${p.start}${p.granted ? `、登録 ${p.granted}` : ''
 <form class="row" id="filter">
 <span class="pick"><label for="kind">楽器</label><select id="kind" name="kind"><option value="">すべて</option>{kinds.map((k) => <option value={k}>{LABEL[k] ?? k} {n((p) => p.instruments.includes(k))}件</option>)}</select></span>
 <span class="pick"><label for="field">分野</label><select id="field" name="field"><option value="">すべて</option>{['物理モデル', '録音・DSP・操作', 'ニューラル'].map((f) => <option value={f}>{f} {n((p) => p.field === f)}件</option>)}</select></span>
-<span class="pick"><label for="land">国・地域</label><select id="land" name="land"><option value="">すべて</option><option value="US">米国</option><option value="JP">日本</option><option value="EP">欧州</option></select></span>
+<span class="pick"><label for="land">国・地域</label><select id="land" name="land"><option value="">すべて</option><option value="US">米国</option><option value="JP">日本</option><option value="EP">欧州</option><option value="CN">中国</option></select></span>
 <span class="pick"><label for="sort">並び</label><select id="sort" name="sort"><option value="">失効の順</option><option value="rank">重要度の順</option></select></span>
 <span class="dim" id="count" role="status">{list.length}件</span>
 </form>

@@ -25,7 +25,7 @@ for path in sorted((root / 'patents').glob('*.md')):
         'field': plain('分野'), 'instruments': split(plain('楽器')), 'methods': split(plain('関係する方式')),
         'summary': f'patents/{path.name}', 'claims': f'claims/{path.stem}.txt' if (root / 'claims' / f'{path.stem}.txt').exists() else None,
         'pdf': f'pdf/{pdf.name}' if pdf.exists() else None,
-        'source': f'https://patents.google.com/patent/{title[1]}/' + ('ja' if title[1].startswith('JP') else 'en'),
+        'source': f'https://patents.google.com/patent/{title[1]}/' + {'JP': 'ja', 'CN': 'zh'}.get(title[1][:2], 'en'),
         'checked': (re.search(r'確認日: (\S+?)。', s) or [None, None])[1],
     }
 (root / 'patents.json').write_text(json.dumps(list(items.values()), ensure_ascii=False, indent=1) + '\n')
@@ -58,10 +58,10 @@ for path in (root / 'guides').glob('*.md'):
     path.write_text(re.sub(r'^- (使える|注意) \[(\w+)\]\(([^)]+)\)(?: 〔[^〕]*〕)?: ', line, path.read_text(), flags=re.M))
 
 check = root / 'checklist.md'
-flag = {'US': '米', 'JP': '日', 'EP': '欧'}
+flag = {'US': '米', 'JP': '日', 'EP': '欧', 'CN': '中'}
 until = lambda p: '審査中' if p['pending'] else p['end_date'][:7]
 check.write_text(re.sub(r'\[(\w+)\]\((patents/\w+\.md)\)(?:〔[^〕]*〕)?', lambda m: f"[{m[1]}]({m[2]})〔{flag[m[1][:2]]} {until(items[m[1]])}〕" if m[1] in items else m[0], check.read_text()))
-listed = set(re.findall(r'\[((?:US|JP|EP)\d+[AB]\d?)\]\(', check.read_text()))
+listed = set(re.findall(r'\[((?:US|JP|EP|CN)\d+[AB]\d?)\]\(', check.read_text()))
 live = {k for k, p in items.items() if watch(p)}
 errors += [f'checklist.md に {k} がない' for k in sorted(live - listed)] + [f'checklist.md の {k} は存続中でも審査中でもない' for k in sorted(listed - live)]
 errors += [f'claims/{k} がない' for k in sorted(live) if k.startswith('US') and not items[k]['claims']]
