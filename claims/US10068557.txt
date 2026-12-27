@@ -1,0 +1,42 @@
+US10068557B1 — claims
+Source: https://patents.google.com/patent/US10068557B1/en (machine-readable text; it may contain recognition errors. The PDF in pdf/ is authoritative.)
+
+1. A computer system to generate music, the computer system comprising: a machine-learned neural synthesizer model comprising an autoencoder model, the autoencoder model comprising an encoder neural network and a decoder neural network; wherein the encoder neural network is configured to receive an input audio waveform and, in response, provide an embedding descriptive of the input audio waveform; and wherein the decoder neural network is configured to receive the embedding and at least a portion of the input audio waveform and, in response, predict a next sequential audio sample for the input audio waveform; one or more processors; and one or more non-transitory computer readable media that collectively store instructions that, when executed by the one or more processors cause the computer system to perform operations, the operations comprising: evaluating a loss function that compares the next sequential audio sample predicted by the decoder neural network to a ground-truth audio sample associated with the input audio waveform; and adjusting one or more parameters of the autoencoder model to improve the loss function.
+
+2. The computer system of claim 1 , wherein the input audio waveform corresponds to audio of a single musical note.
+
+3. The computer system of claim 1 , wherein the decoder neural network comprises an autoregressive network that predicts the next sequential audio sample based on a plurality of previous audio samples included in the input audio waveform.
+
+4. The computer system of claim 1 , wherein: the encoder neural network comprises one or more first convolutional layers; and the decoder neural network comprises one or more second convolutional layers.
+
+5. The computer system of claim 3 , wherein the one or more second convolutional layers of the decoder neural network comprise one or more dilated convolutional layers.
+
+6. The computer system of claim 3 , wherein the one or more second convolutional layers of the decoder neural network comprise one or more causal convolutional layers.
+
+7. The computer system of claim 3 , wherein the one or more first convolutional layers of the encoder neural network comprise one or more dilated convolutional layers.
+
+8. The computer system of claim 1 , wherein the decoder neural network is configured to receive the embedding and a causally shifted version of the input audio waveform and, in response, predict the next sequential audio sample for the input audio waveform.
+
+9. The computer system of claim 1 , wherein the encoder neural network comprises a temporal encoder neural network configured to provide a temporal embedding that comprises a sequence of hidden codes with separate dimensions for time and channel.
+
+10. The computer system of claim 1 , wherein the decoder neural network is conditioned on the embedding.
+
+11. The computer system of claim 9 , wherein the decoder neural network is further configured to be conditioned on a pitch embedding.
+
+12. The computer system of claim 1 , wherein the operations further comprise: upsampling, by the one or more computing devices, the embedding to an original resolution of the input audio waveform; and wherein each of one or more layers of the decoder neural network is biased with a different linear projection of the upsampled embedding.
+
+13. A computer-implemented method to generate music, the method comprising: obtaining, by one or more computing devices, a first embedding descriptive of one or more desired audio characteristics; inputting, by the one or more computing devices, the first embedding into a decoder neural network configured to receive the first embedding and autoregressively generate a first audio waveform based at least in part on the first embedding, the decoder neural network having been jointly trained as part on an autoencoder model that further comprises an encoder neural network configured to receive input audio waveforms and to provide embeddings descriptive of the input audio waveforms; receiving, by the one or more computing devices, the first audio waveform as an output of the decoder neural network.
+
+14. The computer-implemented method of claim 13 , wherein the first embedding is descriptive of one or more of a desired timbre and a desired pitch.
+
+15. The computer-implemented method of claim 13 , wherein the decoder neural network comprises a strictly autoregressive network that iteratively builds the first audio waveform by predicting one audio sample at each of a plurality of iterations.
+
+16. The computer-implemented method of claim 13 , wherein the decoder neural network comprises one or more convolutional layers.
+
+17. The computer-implemented method of claim 16 , wherein the one or more convolutional layers of the decoder neural network comprise one or more dilated convolutional layers.
+
+18. The computer-implemented method of claim 16 , wherein the one or more convolutional layers of the decoder neural network comprise one or more causal convolutional layers.
+
+19. The computer-implemented method of claim 13 , wherein obtaining, by one or more computing devices, the first embedding descriptive of the one or more desired audio characteristics comprises: inferring, by the one or more computing devices, the first embedding from a second audio waveform; or generating, by the one or more computing devices, the first embedding by interpolating two or more second embeddings respectively associated with different musical instruments.
+
+20. One or more non-transitory computer-readable media that collectively store: a generative neural network configured to receive embeddings and autoregressively generate audio waveforms based at least in part on the embeddings, the generative neural network having been jointly trained as part of an autoencoder model that further comprises an embedding neural network configured to receive example audio waveforms and to provide embeddings descriptive of the example audio waveforms; and instructions that, when executed by one or more processors, cause the one or more processors to perform operations, the operations comprising: obtaining, by one or more computing devices, a first embedding descriptive of one or more desired audio characteristics; inputting, by the one or more computing devices, the first embedding into the generative neural network; and receiving, by the one or more computing devices, the first audio waveform as an output of the generative neural network.

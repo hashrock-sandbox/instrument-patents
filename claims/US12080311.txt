@@ -1,0 +1,42 @@
+US12080311B2 — claims
+Source: https://patents.google.com/patent/US12080311B2/en (machine-readable text; it may contain recognition errors. The PDF in pdf/ is authoritative.)
+
+1. A computing system that combines machine learning with digital signal processors, the computing system comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store: one or more differentiable digital signal processors configured to receive one or more control inputs and to process the one or more control inputs to generate a digital signal output, wherein each of the one or more differentiable digital signal processors is differentiable from the digital signal output to the one or more control inputs; a machine-learned model configured to receive a model input and to process the model input to generate the one or more control inputs for the one or more differentiable digital signal processors, wherein the machine-learned model has been trained by backpropagating a loss through the one or more differentiable digital signal processors; and instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: receiving the model input; using the machine-learned model to generate the one or more control inputs based on the model input; and using the one or more differentiable digital signal processors to generate the digital signal output based on the one or more control inputs.
+
+2. The computing system of claim 1 , wherein the one or more differentiable digital signal processors comprises one or more of a linear time-varying filter, a linear time-invariant filter, a finite impulse response filter, an infinite impulse response filter, an oscillator, a short-time Fourier transform, a parametric equalization processor, an effects processor, an additive synthesizer, a subtractive synthesizer, and a wavetable synthesizer.
+
+3. The computing system of claim 2 , wherein the one or more differentiable digital signal processors comprises an additive synthesizer and a subtractive synthesizer for generating a synthesized signal.
+
+4. The computing system of claim 3 , wherein the additive synthesizer comprises an oscillator and the subtractive synthesizer comprises a linear time-varying filter applied to a noise source.
+
+5. The computing system of claim 3 , wherein using the one or more differentiable digital signal processors to generate the digital signal output comprises: transforming the synthesized signal with an effects processor of the one or more differentiable digital signal processors to generate a transformed synthesized signal.
+
+6. The computing system of claim 5 , wherein the digital signal output comprises an output musical waveform.
+
+7. The computing system of claim 6 , wherein transforming the synthesized signal comprises simulating a reverberation effect based on one or more parameters of the effects processor, and wherein the synthesized signal corresponds to a de-reverberated version of the transformed synthesized signal.
+
+8. The computing system of claim 7 , wherein the one or more parameters of the effects processor were learned using a first loss based on a first training source, and one or more parameters of the machine-learned model were learned using a second loss based on a second training source.
+
+9. The computing system of claim 2 , wherein the machine-learned model comprises an encoder for processing the model input and a decoder for outputting the one or more control inputs.
+
+10. The computing system of claim 2 , wherein the loss comprises a spectral loss based at least in part on the digital signal output.
+
+11. The computing system of claim 10 , wherein the spectral loss is a multi-scale spectral loss determined between the digital signal output and the model input.
+
+12. A computer-implemented method for training a machine-learned model to generate control inputs for differentiable digital signal processors, the method comprising: inputting, by a computing system comprising one or more computing devices, a reference signal into a machine-learned model; generating, by the computing system, and with the machine-learned model, one or more control inputs for one or more differentiable digital signal processors; generating, by the computing system, a digital signal output by inputting the one or more control inputs into the one or more differentiable digital signal processors; and updating, by the computing system, one or more parameter values of the machine-learned model based on a backpropagation of a loss through the one or more differentiable digital signal processors and the machine-learned model, wherein the loss is determined at least in part based on the digital signal output and the reference signal.
+
+13. The computer-implemented method of claim 12 , wherein the method further comprises updating, by the computing system, one or more parameter values of at least one of the one or more differentiable digital signal processors based on the backpropagation of the loss.
+
+14. The computer-implemented method of claim 12 , wherein the one or more differentiable digital signal processors comprises one or more of a linear time-varying filter, a linear time-invariant filter, a finite impulse response filter, an infinite impulse response filter, an oscillator, a short-time Fourier transform, a parametric equalization processor, an effects processor, an additive synthesizer, a subtractive synthesizer, and a wavetable synthesizer.
+
+15. The computer-implemented method of claim 14 , wherein the one or more differentiable digital signal processors comprise a harmonic oscillator and a filtered noise generator.
+
+16. The computer-implemented method of claim 15 , wherein the filtered noise generator comprises a linear time-varying filter.
+
+17. The computer-implemented method of claim 13 , wherein: the at least one of the one or more differentiable digital signal processors is an effects processor; and the effects processor is configured to simulate a reverberation associated with the reference signal based at least in part on the one or more parameter values of the effects processor.
+
+18. The computer-implemented method of claim 12 , wherein the loss is a multi-scale spectral loss.
+
+19. A computing system, comprising: one or more processors; and one or more non-transitory computer-readable media that collectively store instructions that, when executed by the one or more processors, cause the computing system to perform operations, the operations comprising: inputting a reference signal into a machine-learned model; generating, with the machine-learned model, one or more control inputs for one or more differentiable digital signal processors; generating a digital signal output by inputting the one or more control inputs into the one or more differentiable digital signal processors; and updating one or more parameter values of the machine-learned model based on a backpropagation of a loss through the one or more differentiable digital signal processors and the machine-learned model, wherein the loss is determined at least in part based on the digital signal output and the reference signal.
+
+20. The computing system of claim 19 , wherein the one or more differentiable digital signal processors comprises one or more of a linear time-varying filter, a linear time-invariant filter, a finite impulse response filter, an infinite impulse response filter, an oscillator, a short-time Fourier transform, a parametric equalization processor, an effects processor, an additive synthesizer, a subtractive synthesizer, and a wavetable synthesizer.

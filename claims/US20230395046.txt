@@ -1,0 +1,42 @@
+US20230395046A1 — claims (as published; the application is pending and the claims may change)
+Source: https://patents.google.com/patent/US20230395046A1/en (machine-readable text; it may contain recognition errors. The published application is authoritative.)
+
+1. A sound generation method realized by a computer, the sound generation method comprising: receiving a representative value of a musical feature amount for each of a plurality of sections of a musical note; and using a trained model to process a first feature amount sequence in accordance with the representative value for each section, thereby generating a sound data sequence corresponding to a second feature amount sequence in which the musical feature amount changes continuously.
+
+2. The sound generation method according to claim 1 , wherein the plurality of sections include at least an attack section.
+
+3. The sound generation method according to claim 2 , wherein the plurality of sections further includes either a body section or a release section.
+
+4. The sound generation method according to claim 1 , wherein the trained model has already learned, by machine learning, an input-output relationship between an input feature amount sequence corresponding to a representative value of a musical feature amount for each section of reference data representing a sound waveform and an output feature amount sequence representing the musical feature amount of the reference data that changes continuously.
+
+5. The sound generation method according to claim 4 , wherein the input feature amount sequence includes a plurality of independent feature amount sequences for each section.
+
+6. The sound generation method according to claim 4 , wherein the input feature amount sequence is a smoothed feature amount sequence such that a value thereof does not change abruptly.
+
+7. The sound generation method according to claim 4 , wherein the representative value for each section indicates a statistical value of the musical feature amount in each section in the output feature amount sequence.
+
+8. The sound generation method according to claim 1 , further comprising presenting a reception screen in which the musical feature amount of each section of the musical note in a sequence of notes is displayed, wherein the receiving of the representative value is performed by input of a user via the reception screen.
+
+9. The sound generation method according to claim 1 , further comprising converting the sound data sequence representing a frequency-domain waveform into a time-domain waveform.
+
+10. A training method realized by a computer, the training method comprising: extracting, from reference data representing a sound waveform, a reference sound data sequence in which a musical feature amount changes continuously and an output feature amount sequence which is a time series of the musical feature amount; generating, from the output feature amount sequence, an input feature amount sequence in which the musical feature amount changes for each section of a musical note; and constructing a trained model that has learned an input-output relationship between the input feature amount sequence and the reference sound data sequence by machine learning that uses the input feature amount sequence and the reference sound data sequence.
+
+11. The training method according to claim 10 , wherein the input feature amount sequence is generated based on a representative value determined from each musical feature amount for each section of a plurality of sections in the output feature amount sequence.
+
+12. The sound generation method according to claim 10 , wherein the input feature amount sequence includes a plurality of independent feature amount sequences for each section.
+
+13. A sound generation device comprising: at least one processor configured to receive a representative value of a musical feature amount for each of a plurality of sections of a music note, and use a trained model to process a first feature amount sequence in accordance with the representative value for each section, thereby generating a sound data sequence corresponding to a second feature amount sequence in which the musical feature amount changes continuously.
+
+14. The sound generation device according to claim 13 , wherein the plurality of sections include at least an attack section.
+
+15. The sound generation device according to claim 14 , wherein the plurality of sections further includes either a body section or a release section.
+
+16. The sound generation device according to claim 13 , wherein the trained model has already learned, by machine learning, an input-output relationship between an input feature amount sequence corresponding to a representative value of a musical feature amount for each section of reference data representing a sound waveform and an output feature amount sequence representing the musical feature amount of the reference data that changes continuously.
+
+17. The sound generation device according to claim 16 , wherein the input feature amount sequence includes a plurality of independent feature amount sequences for each section.
+
+18. A training device comprising: at least one processor configured to extract, from reference data representing a sound waveform, a reference sound data sequence in which a musical feature amount changes continuously and an output feature amount sequence that is a time series of the musical feature amount, generate, from the output feature amount sequence, an input feature amount sequence in which the musical feature amount changes for each section of a musical note, and construct a trained model that has learned an input-output relationship between the input feature amount sequence and the reference sound data sequence by machine learning that uses the input feature amount sequence and the reference sound data sequence.
+
+19. A non-transitory computer readable medium storing a sound generation program that causes one or a plurality of computers to perform operations comprising: receiving a representative value of a musical feature amount for each of a plurality of sections of a musical note; and using a trained model to process a first feature amount sequence in accordance with the representative value for each section, thereby generating a sound data sequence corresponding to a second feature amount sequence in which the musical feature amount changes continuously.
+
+20. A non-transitory computer readable medium storing a training program that causes one or a plurality of computers to perform operations comprising: extracting, from reference data representing a sound waveform, a reference sound data sequence in which a musical feature amount changes continuously and an output feature amount sequence that is a time series of the musical feature amount; generating, from the output feature amount sequence, an input feature amount sequence in which the musical feature amount changes for each section of a musical note; and constructing a trained model that has learned an input-output relationship between the input feature amount sequence and the reference sound data sequence by machine learning that uses the input feature amount sequence and the reference sound data sequence.

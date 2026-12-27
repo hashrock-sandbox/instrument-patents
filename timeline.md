@@ -12,6 +12,7 @@
 | 2004-03-17 | [US4649783A](patents/US4649783.md) | The Board of Trustees of the Leland Stanford Junior University | Karplus-Strong | 撥弦、打楽器 | 期間満了 | 推定 |
 | 2004-12-01 | [US5167179A](patents/US5167179.md) | Yamaha Corporation | 弦と指の位置の割り当て | 擦弦 | 年金未納 | 表示 |
 | 2005-06-11 | [US4622877A](patents/US4622877.md) | The Board of Trustees of the Leland Stanford Junior University | Karplus-Strong | 撥弦、打楽器 | 期間満了 | 推定 |
+| 2005-12-21 | [US5272276A](patents/US5272276.md) | Yamaha Corporation | 弓の操作の平滑化、非線形励振 | 擦弦 | 年金未納 | 表示 |
 | 2007-09-05 | [US5448008A](patents/US5448008.md) | Yamaha Corporation | 弓の操作、ウェーブガイド | 擦弦 | 年金未納 | 表示 |
 | 2007-11-14 | [US5466884A](patents/US5466884.md) | The Board of Trustees of the Leland Stanford Junior University | ハンマー、ウェーブガイド、膜 | 鍵盤、打楽器 | 年金未納 | 表示 |
 | 2007-11-28 | [US5471007A](patents/US5471007.md) | The Board of Trustees of the Leland Stanford Junior University | 2次元のウェーブガイドの網 | 打楽器、シンバル | 年金未納 | 表示 |
@@ -24,18 +25,22 @@
 | 2010-05-18 | [US5212334A](patents/US5212334.md) | Yamaha Corp | ウェーブガイド、非線形励振 | 擦弦、木管、金管 | 期間満了 | 表示 |
 | 2010-07-07 | [US5777255A](patents/US5777255.md) | Stanford University | commuted synthesis(ピアノ)、ハンマー | 鍵盤 | 年金未納 | 表示 |
 | 2010-07-26 | [US5157218A](patents/US5157218.md) | Yamaha Corporation | 擦弦、ウェーブガイド、非線形励振 | 擦弦 | 期間満了 | 表示 |
+| 2010-11-13 | [US5144096A](patents/US5144096.md) | Yamaha Corporation | 履歴のある非線形励振、摩擦 | 擦弦、木管 | 期間満了 | 表示 |
 | 2011-02-21 | [US5223657A](patents/US5223657.md) | Yamaha Corporation | ハーモニクス、閉ループ | 撥弦、擦弦 | 期間満了 | 表示 |
 | 2011-03-08 | [JP2008139651A](patents/JP2008139651.md) | ヤマハ株式会社 | 声帯モデル+流量に応じたノイズ | 声 | 拒絶査定（登録の記録なし） | 表示 |
 | 2011-10-04 | [US5352849A](patents/US5352849.md) | Yamaha Corporation | 複数弦の結合、ハンマー | 鍵盤 | 期間満了 | 推定 |
 | 2011-12-06 | [US5371317A](patents/US5371317.md) | Yamaha Corporation | 音孔、ウェーブガイド | 木管 | 期間満了 | 表示 |
 | 2012-01-04 | [US6011213A](patents/US6011213.md) | Sony Corporation、Sony Electronics Inc. | 弾く音と止める音、縦振動 | 撥弦 | 年金未納 | 表示 |
+| 2012-02-11 | [US5241129A](patents/US5241129.md) | Yamaha Corporation | ウェーブガイド、音高の補正、同じ音の連打 | 撥弦、共通 | 期間満了 | 表示 |
 | 2012-03-23 | [US5315058A](patents/US5315058.md) | Yamaha Corporation | 弓の動きの補間、物理モデルの制御 | 擦弦 | 期間満了 | 表示 |
+| 2012-03-24 | [US5266734A](patents/US5266734.md) | Yamaha Corporation | 非線形励振、部分的な高い標本化周波数 | 鍵盤、擦弦、木管 | 期間満了 | 表示 |
 | 2012-04-07 | [US5272275A](patents/US5272275.md) | Yamaha Corporation | 唇の共振回路、ウェーブガイド | 金管 | 期間満了 | 表示 |
 | 2012-07-24 | [US5401897A](patents/US5401897.md) | France Telecom | 逆FFT合成、正弦波+ノイズ | 共通 | 期間満了 | 推定 |
 | 2012-08-01 | [US5438156A](patents/US5438156.md) | Yamaha Corporation | 円すい管、ウェーブガイド | 木管 | 期間満了 | 表示 |
 | 2012-08-05 | [US5367120A](patents/US5367120.md) | Roland Corporation | ピックアップ位置 | 撥弦 | 期間満了 | 推定 |
 | 2012-09-05 | [US5448010A](patents/US5448010.md) | The Board of Trustees of the Leland Stanford Junior University | ウェーブガイド、非線形励振 | 共通、木管、擦弦 | 期間満了 | 表示 |
 | 2012-10-27 | [US5331111A](patents/US5331111.md) | Korg Inc. | 音源モデルの開発環境(導波路を含む) | 共通 | 期間満了 | 表示 |
+| 2013-02-25 | [US20100010786A1](patents/US20100010786.md) | Cynthia Maxwell(個人) | 有限要素とモーダル、形を変えたときの再計算 | 打楽器、共通 | 放棄 | 表示 |
 | 2013-05-27 | [US5459280A](patents/US5459280.md) | Yamaha Corporation | 口の中とタンギング、ウェーブガイド | 木管 | 期間満了 | 表示 |
 | 2013-07-13 | [US5500486A](patents/US5500486.md) | The Board of Trustees of the Leland Stanford Junior University | commuted synthesis、ウェーブガイド | 撥弦、鍵盤 | 期間満了 | 推定 |
 | 2013-08-06 | [US5543580A](patents/US5543580.md) | Yamaha Corporation | 唇の状態の検出、ウェーブガイド | 金管 | 期間満了 | 表示 |
@@ -44,12 +49,16 @@
 | 2013-12-24 | [US5587548A](patents/US5587548.md) | The Board of Trustees of the Leland Stanford Junior University | commuted synthesis、胴の共振 | 撥弦、擦弦 | 期間満了 | 推定 |
 | 2014-07-06 | [US7750229B2](patents/US7750229.md) | Eric Lindemann(個人) | ゆっくりした変化の計算+録音の断片 | 共通、擦弦、木管、金管 | 年金未納 | 表示 |
 | 2014-12-30 | [US5703313A](patents/US5703313.md) | The Board of Trustees of the Leland Stanford Junior University | シンバル・ゴング、非線形 | シンバル、打楽器 | 期間満了 | 推定 |
+| 2015-04-21 | [US5578780A](patents/US5578780.md) | Yamaha Corporation | 音高の検出と補正、ウェーブガイド | 共通、木管 | 期間満了 | 表示 |
+| 2016-07-18 | [JP4155292B2](patents/JP4155292.md) | ヤマハ株式会社 | 擦弦、のこぎり波の駆動信号、閉ループ | 擦弦 | 年金未納 | 表示 |
 | 2017-04-19 | [US6881892B2](patents/US6881892.md) | Yamaha Corporation | 胴の響きの補正フィルター | 擦弦 | 年金未納 | 表示 |
 | 2018-05-04 | [US6111181A](patents/US6111181.md) | Texas Instruments Inc. | モーダル、打楽器の分析合成 | 打楽器 | 期間満了 | 推定 |
 | 2019-05-19 | [US6284965B1](patents/US6284965.md) | Staccato Systems, Inc. | 朝顔と円すい管の反射、打ち切った再帰フィルター | 金管、木管 | 期間満了 | 表示 |
+| 2019-07-16 | [US6647359B1](patents/US6647359.md) | Interval Research Corporation | 走査合成(scanned synthesis) | 共通 | 期間満了 | 表示 |
 | 2019-07-19 | [US6175073B1](patents/US6175073.md) | Yamaha Corporation | 擦弦、非線形励振(ヤマハ物理モデル) | 擦弦 | 期間満了 | 推定 |
 | 2020-03-22 | [US9293126B2](patents/US9293126.md) | Viscount International S.p.A. | ピアノ、共振器の並列 | 鍵盤 | 年金未納 | 官報 |
 | 2020-04-04 | [EP1043710B1](patents/EP1043710.md) | France Telecom | 管の中の非線形な伝わり方 | 金管 | 期間満了 | 表示 |
+| 2020-04-14 | [EP1175668B1](patents/EP1175668.md) | FTMusicS GmbH | モーダル、偏微分方程式から係数を直接計算 | 共通、撥弦 | 期間満了 | 表示 |
 | 2020-09-05 | [JP5605192B2](patents/JP5605192.md) | ヤマハ株式会社 | ピアノ、閉ループの弦+モーダルな本体 | 鍵盤 | 年金未納 | 表示 |
 | 2020-12-30 | [US7470852B2](patents/US7470852.md) | Yamaha Corporation | 息による音域の切り替え | 木管 | 年金未納 | 表示 |
 | 2021-07-07 | [US7557288B2](patents/US7557288.md) | Yamaha Corporation | レガートのつなぎ | 共通、木管、金管、擦弦 | 年金未納 | 表示 |
@@ -61,10 +70,11 @@
 | 2023-05-03 | [US7935881B2](patents/US7935881.md) | Massachusetts Institute of Technology | 打楽器、畳み込み | 打楽器 | 年金未納 | 表示 |
 | 2024-04-01 | [US6946595B2](patents/US6946595.md) | Yamaha Corporation | 合奏のばらつき | 共通 | 期間満了 | 表示 |
 | 2024-07-26 | [US9401684B2](patents/US9401684.md) | The University of North Carolina at Chapel Hill | モーダル+残差 | 打楽器 | 年金未納 | 官報 |
+| 2025-07-18 | [US7534953B2](patents/US7534953.md) | Centre National de la Recherche Scientifique (CNRS) | 入力インピーダンスを直接使う管と弦、非線形励振 | 木管、金管、擦弦 | 期間満了 | 表示 |
 | 2026-01-20 | [JP2023140426A](patents/JP2023140426.md) | ヤマハ株式会社 | 空気と管の固有値解析、リードと唇 | 金管、木管 | 拒絶査定（登録の記録なし） | 表示 |
 | 2026-05-08 | [US7420113B2](patents/US7420113.md) | Yamaha Corporation | 奏法の自動判断 | 共通 | 期間満了 | 表示 |
 
-「拒絶査定」は、査定の時点で特許にならなかった出願。その後の審判は未確認。日付は査定の日。EP3012832B1 の日付は、国ごとの失効のうち、確認できた中で最も遅いドイツのもの。
+「拒絶査定」は、査定の時点で特許にならなかった出願。その後の審判は未確認。日付は査定の日。「放棄」の日付は、放棄が記録された日。EP3012832B1 の日付は、国ごとの失効のうち、確認できた中で最も遅いドイツのもの。EP1175668B1 は出願から20年の日付で、国ごとの権利は、確認できた中で最も遅い英国でも 2015-04-14 に終わっている。
 
 ## 存続中の可能性があるもの
 
@@ -88,10 +98,14 @@
 | 2034-12-02 | [US11488574B2](patents/US11488574.md) | Jonathan S. Abel(個人) | モーダル残響、畳み込みとの並列 | 共通 | 満了予定 | 表示 |
 | 2034-12-02 | [US12087267B2](patents/US12087267.md) | Jonathan S. Abel(個人) | モーダル残響、帯域分割 | 共通 | 満了予定 | 表示 |
 | 2034-12-02 | [US9805704B1](patents/US9805704.md) | Jonathan S. Abel(公報の出願人) | モーダル残響、共振器の並列 | 共通 | 満了予定 | 表示 |
+| 2036-12-26 | [JP6540681B2](patents/JP6540681.md) | カシオ計算機株式会社 | ピアノの共鳴、畳み込み、基音と倍音を減らす | 鍵盤 | 満了予定 | 表示 |
+| 2036-12-26 | [JP6801443B2](patents/JP6801443.md) | カシオ計算機株式会社 | ピアノの共鳴、2帯域の畳み込み、ペダル | 鍵盤 | 満了予定 | 表示 |
 | 2037-01-18 | [JP6819309B2](patents/JP6819309.md) | ヤマハ株式会社 | 弦の共鳴(発音部分以外の弦) | 鍵盤 | 満了予定 | 表示 |
 | 2037-01-18 | [JP6930112B2](patents/JP6930112.md) | ヤマハ株式会社 | 同じ音高の2つのループ、2段階の減衰 | 鍵盤 | 満了予定 | 表示 |
+| 2037-08-23 | [US10068557B1](patents/US10068557.md) | Google LLC | ニューラル音源、波形の自己符号化器 | 共通 | 満了予定 | 表示 |
 | 2037-09-06 | [US10170094B2](patents/US10170094.md) | Casio Computer Co., Ltd. | マウスピースの反射係数 | 木管 | 満了予定 | 表示 |
 | 2037-09-29 | [US10347222B2](patents/US10347222.md) | Casio Computer Co., Ltd. | 息の圧力の前処理 | 木管、金管 | 満了予定 | 表示 |
+| 2037-12-18 | [US10204610B2](patents/US10204610.md) | Casio Computer Co., Ltd. | ピアノの共鳴、畳み込み、基音と倍音を減らす | 鍵盤 | 満了予定 | 表示 |
 | 2038-01-12 | [US10818278B2](patents/US10818278.md) | Yamaha Corporation | 弦の共鳴(発音部分以外の弦) | 鍵盤 | 満了予定 | 表示 |
 | 2038-09-21 | [US11127387B2](patents/US11127387.md) | Roland Corporation | 正弦波+残差、叩き方による補間 | 打楽器 | 満了予定 | 表示 |
 | 2038-10-04 | [JP6806120B2](patents/JP6806120.md) | カシオ計算機株式会社 | 励振データ+閉ループ | 鍵盤 | 満了予定 | 表示 |
@@ -103,25 +117,36 @@
 | 2040-03-17 | [JP7331746B2](patents/JP7331746.md) | カシオ計算機株式会社 | 弦の共鳴(低音の開放弦)、発音の割り当て | 鍵盤 | 満了予定 | 表示 |
 | 2040-04-18 | [US11615774B2](patents/US11615774.md) | Viscount International S.p.A.、Università Politecnica delle Marche(公報の出願人) | 物理モデルのパラメーター推定 | 共通 | 満了予定 | 表示 |
 | 2040-05-12 | [US10978034B2](patents/US10978034.md) | Casio Computer Co., Ltd. | 息の音と楽音の始め方 | 木管、金管 | 満了予定 | 表示 |
+| 2040-07-07 | [US12080311B2](patents/US12080311.md) | Google LLC | DDSP、微分できる信号処理を通した学習 | 共通 | 満了予定 | 表示 |
+| 2041-01-14 | [US11735197B2](patents/US11735197.md) | Google LLC | DDSP、学習したモデルが信号処理の値を決める | 共通 | 満了予定 | 表示 |
 | 2041-04-08 | [US11562723B2](patents/US11562723.md) | Casio Computer Co., Ltd. | 弦どうしの共鳴、閉ループの結合 | 鍵盤 | 満了予定 | 表示 |
 | 2041-12-09 | [US11749239B2](patents/US11749239.md) | Casio Computer Co., Ltd. | タンギングの音量制御 | 木管 | 満了予定 | 表示 |
 | 2042-01-06 | [US11893968B2](patents/US11893968.md) | Casio Computer Co., Ltd. | 倍音+打撃音の分離合成 | 鍵盤、撥弦 | 満了予定 | 表示 |
 | 2042-04-08 | [US11881196B2](patents/US11881196.md) | Casio Computer Co., Ltd. | 弦の共鳴(低音の開放弦) | 鍵盤 | 満了予定 | 表示 |
+| 2042-05-19 | [US12283284B2](patents/US12283284.md) | Lemon Inc. | DDSP の実時間化、バッファと波形表 | 共通 | 満了予定 | 表示 |
 | 2043-07-07 | [US12175956B2](patents/US12175956.md) | Casio Computer Co., Ltd. | 端数の遅延の切り替え、音高の変化 | 共通、撥弦 | 満了予定 | 表示 |
 | 2045-07-24 | [US12755723B2](patents/US12755723.md) | Yamaha Corporation | 鍵の深さによる音のつなぎ | 共通 | 満了予定 | 表示 |
+
+## 審査中のもの
+
+- [US20230395046A1](patents/US20230395046.md)(Yamaha Corporation、歌声と楽器音の表情、音符の区間ごとの値): 2021-12-14 国際出願。2026-05-29 に最初の拒絶理由通知。登録されていないので、満了日はない。
 
 ## 近いうちに見直す日
 
 | 日付 | 見るもの |
 |---|---|
 | 2027年1月〜 | [US8895831B2](patents/US8895831.md) の12年目の年金。最終期限は 2026-11-25 に過ぎた。官報の失効一覧で確かめる |
+| 2027年1月〜 | [US20230395046A1](patents/US20230395046.md) の審査。最初の拒絶理由通知への応答の期限(延長しても 2026-11-29)は過ぎた。応答か放棄の記録を確かめる |
+| 2027-08-22 | [US11735197B2](patents/US11735197.md) の最初の年金の最終期限 |
 | 2027-09-05 | [US11749239B2](patents/US11749239.md) の最初の年金の最終期限 |
 | 2027-10-20 | [US7915515B2](patents/US7915515.md) の満了予定日 |
 | 2028-01-23 | [US11881196B2](patents/US11881196.md) の最初の年金の最終期限 |
 | 2028-02-06 | [US11893968B2](patents/US11893968.md) の最初の年金の最終期限 |
+| 2028-09-03 | [US12080311B2](patents/US12080311.md) の最初の年金の最終期限。続きの出願 US20240395277A1 の審査も見る |
 | 2028-09-10 | [US12087267B2](patents/US12087267.md) の最初の年金の最終期限 |
 | 2028-12-22 | [US7902450B2](patents/US7902450.md) の満了予定日 |
 | 2028-12-24 | [US12175956B2](patents/US12175956.md) の最初の年金の最終期限 |
+| 2029-04-22 | [US12283284B2](patents/US12283284.md) の最初の年金の最終期限 |
 
 米国の最初の年金は、登録から3年6か月で期限が来て、割増料金つきなら4年まで払える。[US11562723B2](patents/US11562723.md) と [US11615774B2](patents/US11615774.md) は、2026年に最初の年金の納付が記録された。
 

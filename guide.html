@@ -15,7 +15,7 @@ blockquote { margin: 12px 0; padding: 8px 14px; border: 1px solid var(--line); b
 @media (max-width: 640px) { .uses li { grid-template-columns: 5.2em minmax(0, 1fr); } .uses li > :last-child { grid-column: 1 / -1; } figure svg { min-width: 640px; } }
 </style>
 <main><nav id="nav"></nav><div id="body"><p>読み込み中…</p><p>文章だけで読むとき: <a href="guides/piano.md">ピアノ</a> <a href="guides/plucked.md">ギター・ベース</a> <a href="guides/bowed.md">バイオリン属</a> <a href="guides/woodwind.md">木管楽器</a> <a href="guides/brass.md">金管楽器</a> <a href="guides/drums.md">太鼓</a> <a href="guides/cymbals.md">シンバル</a> <a href="guides/voice.md">歌声</a>。AI エージェントは <a href="AGENTS.md">AGENTS.md</a> から。</p></div>
-<p class="dim" style="margin-top:32px">「使える」は、その特許自体の権利が満了・失効しているか、登録されなかったという意味です。組み合わせ方によっては、別の特許に当たることがあります。「注意」は、素直な作り方が条件に近づきうるという意味で、侵害するという判断ではありません。どちらも法的助言ではありません。製品に使う前に、請求項の原文と各国の状態を専門家と確かめてください。</p></main>
+<p class="dim" style="margin-top:32px">「使える」は、その特許自体の権利が満了・失効しているか、登録されなかったという意味です。組み合わせ方によっては、別の特許に当たることがあります。「注意」は、素直な作り方が条件に近づきうるという意味で、侵害するという判断ではありません。審査中の出願も「注意」に置きます。まだ権利はなく、登録されるか、どんな請求項になるかは決まっていません。どちらも法的助言ではありません。製品に使う前に、請求項の原文と各国の状態を専門家と確かめてください。</p></main>
 <script type="module">
 // guides/<楽器>.md を読んで描く。特許の状態と日付は patents/*.md から取る。
 import { $, el, short, remain, load, get, text, diagram, GUIDES } from './lib.js';
@@ -38,7 +38,7 @@ function use(kind, name, note, byId) {
   const p = byId.get(name), good = kind === '使える', [a, b] = p ? remain(p) : ['要約がありません', ''];
   const state = !p ? a : p.live ? `${a}（${b.slice(0, 7)}）` : `${a} ${b === a ? '' : b}`;
   const cell = el('div', 'id', patentLink(name, 'patents/x.md'), el('small', '', p ? `${short(p.owner)}・${state}` : state));
-  if (p && good === p.live) cell.append(el('small', 'wrong', `状態が「${p.state}」なので、分類を見直すこと`));
+  if (p && good === (p.live || p.pending)) cell.append(el('small', 'wrong', `状態が「${p.state}」なので、分類を見直すこと`));
   return el('li', good ? '' : 'watch', el('span', 'tag', kind), cell, el('div', '', ...inline(note)));
 }
 function render(md, byId) {

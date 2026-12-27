@@ -19,7 +19,7 @@ details.patent { border-bottom: 1px solid var(--line); } summary { cursor: point
 summary:hover, details[open] > summary { background: var(--panel); }
 .what { padding: 5px 0 5px 6px; line-height: 1.35; min-width: 0; font-size: .92rem; } .what small { display: block; color: var(--dim); font-size: .78rem; }
 .bar, .wait { position: absolute; top: 50%; height: 12px; margin-top: -6px; background: var(--past); }
-.live .bar, .live .wait { background: var(--live); } .bar { border-radius: 0 4px 4px 0; } .wait { opacity: .35; }
+.live .bar, .live .wait, .pending .wait { background: var(--live); } .bar { border-radius: 0 4px 4px 0; } .wait { opacity: .35; }
 .guess .bar { background: none; border: 1.5px dashed var(--past); }
 .unpaid .bar { border-right: 4px solid var(--ink); border-radius: 0; }
 .left { font-size: .85rem; line-height: 1.3; } .left b { display: block; } .left small { color: var(--dim); }
@@ -38,10 +38,11 @@ figure { margin: 10px 0 14px; overflow-x: auto; } figure svg { display: block; h
 <p>楽器から調べる: <span id="guides"></span></p>
 <p>手元の音源を AI に見比べさせる: <a href="AGENTS.md">AGENTS.md</a>（手順）・<a href="checklist.md">checklist.md</a>（コードの特徴から引く表）</p>
 <div class="row"><label for="kind">楽器</label><select id="kind"><option value="">すべて</option></select>
+<label for="field">分野</label><select id="field"><option value="">すべて</option></select>
 <label for="land">国・地域</label><select id="land"><option value="">すべて</option><option value="US">米国</option><option value="JP">日本</option><option value="EP">欧州</option></select>
 <label for="sort">並び</label><select id="sort"><option value="end">失効の順</option><option value="rank">重要度の順</option></select><span class="dim" id="count" role="status"></span></div>
 <div class="legend">
-<span class="live"><i><i class="wait" style="inset-inline:0"></i></i>出願から登録まで</span>
+<span class="live"><i><i class="wait" style="inset-inline:0"></i></i>出願から登録まで（審査中は今日まで）</span>
 <span class="live"><i><i class="bar" style="inset-inline:0"></i></i>存続中の可能性</span>
 <span><i><i class="bar" style="inset-inline:0"></i></i>満了</span>
 <span class="unpaid"><i><i class="bar" style="inset-inline:0"></i></i>年金未納で失効</span>
@@ -69,17 +70,18 @@ function track(p) {
   const t = el('div', 'track'); t.setAttribute('aria-hidden', 'true');
   for (const y of ticks) { const g = el('i', 'grid'); g.style.left = `${at(Date.UTC(y))}%`; t.append(g); }
   const seg = (cls, a, b) => { const s = el('i', cls); s.style.left = `${at(a)}%`; s.style.width = `calc(${Math.max(0, at(b) - at(a))}% - ${cls === 'wait' ? 2 : 0}px)`; t.append(s); };
+  if (p.pending) { seg('wait', p.start, now); return t; }
   const from = p.grant && p.grant > p.start && p.grant < guessEnd(p) ? p.grant : p.start;
   if (from > p.start) seg('wait', p.start, from);
   seg('bar', from, guessEnd(p));
   return t;
 }
 function row(p) {
-  const [a, b] = remain(p), d = el('details', `patent${p.live ? ' live' : ''}${p.end ? '' : ' guess'}${/未納/.test(p.state) ? ' unpaid' : ''}`);
+  const [a, b] = remain(p), d = el('details', `patent${p.live ? ' live' : ''}${p.pending ? ' pending' : p.end ? '' : ' guess'}${/未納/.test(p.state) ? ' unpaid' : ''}`);
   d.id = p.id;
   const s = el('summary', '', el('div', 'what', p.what, el('small', '', `${p.id}・${short(p.owner)}`)), track(p), el('div', 'rank', el('b', p.rank === 'A' ? 'top' : '', p.rank ?? '—'), el('small', '', p.rank ? `引用 ${p.m.cited}` : '')), el('div', 'left', el('b', '', a), el('small', '', b)));
   const more = el('div', 'more'), dl = el('dl');
-  for (const k of ['楽器', '優先日', '出願日', '登録日', '満了・失効日', '状態', '根拠の種類', '権利者', '発明者']) if (p.cell[k]) dl.append(el('div', '', el('dt', '', k), el('dd', '', p.cell[k])));
+  for (const k of ['分野', '楽器', '優先日', '出願日', '登録日', '満了・失効日', '状態', '根拠の種類', '権利者', '発明者']) if (p.cell[k]) dl.append(el('div', '', el('dt', '', k), el('dd', '', p.cell[k])));
   if (p.rank) dl.append(el('div', '', el('dt', '', '重要度'), el('dd', '', `${p.rank}（${p.place}位、${p.score}点）`)), el('div', '', el('dt', '', '被引用'), el('dd', '', `${p.m.cited}件、年${p.perYear.toFixed(1)}件`)), el('div', '', el('dt', '', '出願した国・地域'), el('dd', '', `${p.m.countries}`)));
   const links = el('p', 'row'), link = (t, h) => { const x = el('a', '', t); x.href = h; links.append(x); };
   link('要約の全文', page(p)); for (const [t, h] of p.links) link(t, /\.md$/.test(h) ? page({ file: `patents/${h}` }) : new URL(h, new URL(p.file, location.href)).href);
@@ -92,29 +94,30 @@ function row(p) {
   d.ontoggle = () => { if (d.open && flow && !figure.childNodes.length) diagram(figure, flow[1]); };
   d.append(s, more);
   const tip = $('tip'), bar = s.querySelector('.track');
-  bar.onpointermove = (e) => { if (e.pointerType === 'touch') return; tip.hidden = false; tip.textContent = `${p.id}\n出願 ${iso(p.start)}${p.grant ? `\n登録 ${iso(p.grant)}` : ''}\n${p.live ? '満了見込み' : '終わり'} ${p.end ? `${iso(p.end)}（${p.basis}）` : '不明'}`; tip.style.left = `${Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8)}px`; tip.style.top = `${Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8)}px`; };
+  bar.onpointermove = (e) => { if (e.pointerType === 'touch') return; tip.hidden = false; tip.textContent = `${p.id}\n出願 ${iso(p.start)}${p.grant ? `\n登録 ${iso(p.grant)}` : ''}\n${p.pending ? '審査中（未登録）' : `${p.live ? '満了見込み' : '終わり'} ${p.end ? `${iso(p.end)}（${p.basis}）` : '不明'}`}`; tip.style.left = `${Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8)}px`; tip.style.top = `${Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8)}px`; };
   bar.onpointerleave = () => { tip.hidden = true; };
   return d;
 }
 function draw() {
-  const shown = list.filter((p) => (!$('kind').value || p.kinds.includes($('kind').value)) && (!$('land').value || p.id.startsWith($('land').value)));
+  const shown = list.filter((p) => (!$('kind').value || p.kinds.includes($('kind').value)) && (!$('field').value || p.field === $('field').value) && (!$('land').value || p.id.startsWith($('land').value)));
   const by = (f) => $('sort').value === 'rank' ? (a, b) => (a.place ?? 1e9) - (b.place ?? 1e9) : f;
-  const live = shown.filter((p) => p.live).sort(by((a, b) => (a.end ?? 9e15) - (b.end ?? 9e15))), odd = shown.filter((p) => !p.live && !p.end).sort(by(() => 0)), past = shown.filter((p) => !p.live && p.end).sort(by((a, b) => b.end - a.end));
+  const live = shown.filter((p) => p.live).sort(by((a, b) => (a.end ?? 9e15) - (b.end ?? 9e15))), wait = shown.filter((p) => p.pending), odd = shown.filter((p) => !p.live && !p.pending && !p.end).sort(by(() => 0)), past = shown.filter((p) => !p.live && p.end).sort(by((a, b) => b.end - a.end));
   $('count').textContent = `${shown.length}件`;
   const axis = el('div', 'axis', el('div'), el('div', 'track'), el('div', 'dim', '重要度'), el('div'));
   for (const y of ticks) { const s = el('span', '', String(y)); s.style.left = `${at(Date.UTC(y))}%`; axis.children[1].append(s); }
   const n = el('span', 'now', '今日'); n.style.left = `${at(now)}%`; axis.children[1].append(n);
   const group = (name, note, rows) => rows.length ? [el('h2', '', `${name} `, el('small', '', note)), ...rows.map(row)] : [];
-  root.replaceChildren(axis, ...group('存続中の可能性がある', $('sort').value === 'rank' ? '重要度の順' : '失効が近い順', live), ...group('終わりの日付が不明', '', odd), ...group('満了・失効した', $('sort').value === 'rank' ? '重要度の順' : '新しい順', past), ...(shown.length ? [] : [el('p', '', '当てはまる特許はありません。')]), ...(bad.length ? [el('p', 'dim', `読めなかったファイル: ${bad.join('、')}`)] : []));
-  const head = el('tr'); for (const h of ['重要度', '番号', '権利者', '楽器', '方式', '被引用', '国・地域', '出願', '登録', '満了・失効', '状態', '根拠']) head.append(el('th', '', h));
-  $('table').replaceChildren(head, ...[...live, ...odd, ...past].map((p) => { const a = el('a', '', p.id); a.href = page(p); return el('tr', '', ...[p.rank ? `${p.rank}（${p.score}点）` : '—', a, short(p.owner), p.kinds.join('、'), p.what, String(p.m?.cited ?? '—'), String(p.m?.countries ?? '—'), iso(p.start), p.grant ? iso(p.grant) : '不明', p.end ? iso(p.end) : '不明', p.state, p.basis].map((v) => el('td', '', v))); }));
+  root.replaceChildren(axis, ...group('存続中の可能性がある', $('sort').value === 'rank' ? '重要度の順' : '失効が近い順', live), ...group('審査中', 'まだ権利はない。登録されると注意が要る', wait), ...group('終わりの日付が不明', '', odd), ...group('満了・失効した', $('sort').value === 'rank' ? '重要度の順' : '新しい順', past), ...(shown.length ? [] : [el('p', '', '当てはまる特許はありません。')]), ...(bad.length ? [el('p', 'dim', `読めなかったファイル: ${bad.join('、')}`)] : []));
+  const head = el('tr'); for (const h of ['重要度', '番号', '権利者', '分野', '楽器', '方式', '被引用', '国・地域', '出願', '登録', '満了・失効', '状態', '根拠']) head.append(el('th', '', h));
+  $('table').replaceChildren(head, ...[...live, ...wait, ...odd, ...past].map((p) => { const a = el('a', '', p.id); a.href = page(p); return el('tr', '', ...[p.rank ? `${p.rank}（${p.score}点）` : '—', a, short(p.owner), p.field, p.kinds.join('、'), p.what, String(p.m?.cited ?? '—'), String(p.m?.countries ?? '—'), iso(p.start), p.grant ? iso(p.grant) : '記録なし', p.end ? iso(p.end) : p.pending ? '未定' : '不明', p.state, p.basis].map((v) => el('td', '', v))); }));
 }
 const ORDER = ['擦弦', '撥弦', '鍵盤', '金管', '木管', '打楽器', 'シンバル', '声', '共通'];
 const LABEL = { 擦弦: '擦弦（バイオリンなど）', 撥弦: '撥弦（ギター・ベースなど）', 鍵盤: '鍵盤（ピアノなど）', 共通: '楽器を問わない' };
 const rankKind = (k) => (ORDER.indexOf(k) + 1) || 99;
 for (const k of [...new Set(list.flatMap((p) => p.kinds))].sort((a, b) => rankKind(a) - rankKind(b))) $('kind').append(new Option(`${LABEL[k] ?? k} ${list.filter((p) => p.kinds.includes(k)).length}件`, k));
+for (const f of ['物理モデル', '録音・DSP・操作', 'ニューラル']) $('field').append(new Option(`${f} ${list.filter((p) => p.field === f).length}件`, f));
 for (const [i, [id, name]] of GUIDES.entries()) { const a = el('a', '', name); a.href = `guide.html?g=${id}`; $('guides').append(i ? '・' : '', a); }
-for (const id of ['kind', 'land', 'sort']) $(id).onchange = draw;
+for (const id of ['kind', 'field', 'land', 'sort']) $(id).onchange = draw;
 draw();
 const open = document.getElementById(location.hash.slice(1)); if (open) { open.open = true; open.scrollIntoView({ block: 'center' }); }
 </script></html>

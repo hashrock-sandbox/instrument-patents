@@ -3,7 +3,7 @@ export const GUIDES = [['piano', 'ピアノ'], ['plucked', 'ギター・ベー�
 export const $ = (id) => document.getElementById(id);
 export const el = (tag, cls, ...kids) => { const e = document.createElement(tag); if (cls) e.className = cls; e.append(...kids.filter((k) => k != null)); return e; };
 export const YEAR = 365.2425 * 864e5, now = new Date();
-export const short = (s) => [[/Stanford/, 'スタンフォード大学'], [/Massachusetts Institute/, 'MIT'], [/Yamaha|ヤマハ/, 'ヤマハ'], [/Casio|カシオ/, 'カシオ'], [/Roland|ローランド/, 'ローランド'], [/Korg|コルグ/, 'コルグ'], [/North Carolina/, 'ノースカロライナ大学']].find(([r]) => r.test(s))?.[1] ?? s.replace(/\(.*?\)|, Inc\.| Inc\.| S\.p\.A\./g, '');
+export const short = (s) => [[/Stanford/, 'スタンフォード大学'], [/Massachusetts Institute/, 'MIT'], [/Yamaha|ヤマハ/, 'ヤマハ'], [/Casio|カシオ/, 'カシオ'], [/Roland|ローランド/, 'ローランド'], [/Korg|コルグ/, 'コルグ'], [/North Carolina/, 'ノースカロライナ大学'], [/Recherche Scientifique/, 'CNRS'], [/Google/, 'Google']].find(([r]) => r.test(s))?.[1] ?? s.replace(/\(.*?\)|, Inc\.| Inc\.| S\.p\.A\./g, '');
 const day = (s) => { const m = /\d{4}-\d{2}-\d{2}/.exec(s ?? ''); return m && new Date(m[0]); };
 export const iso = (d) => d.toISOString().slice(0, 10);
 export const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*|`/g, '').trim();
@@ -14,12 +14,13 @@ function parse(file, md, metrics) {
   const part = (name) => new RegExp(`^## ${name}[^\\n]*\\n+([^#][^]*?)(?=\\n## |$(?![^]))`, 'm').exec(md)?.[1].trim();
   const start = day(cell['出願日']) ?? day(cell['優先日']), state = cell['状態'] ?? '不明';
   let end = /^不明/.test(cell['満了・失効日'] ?? '不明') ? null : day(cell['満了・失効日']);
-  const live = state.startsWith('存続');
-  return { file, id: cell['番号'] ?? file, title: cell['名称'], owner: cell['権利者'] ?? '不明', what: cell['関係する方式'] ?? '', cell, state, kinds: (cell['楽器'] ?? '').split('、').filter(Boolean), start, grant: day(cell['登録日']), end, live, m: metrics[cell['番号']],
+  const live = state.startsWith('存続'), pending = state.startsWith('審査中'); // 審査中は、存続中でも失効でもない
+  return { file, id: cell['番号'] ?? file, title: cell['名称'], owner: cell['権利者'] ?? '不明', what: cell['関係する方式'] ?? '', cell, state, kinds: (cell['楽器'] ?? '').split('、').filter(Boolean), start, field: cell['分野'] ?? '', grant: /^登録の記録なし/.test(cell['登録日'] ?? '') ? null : day(cell['登録日']), end, live, pending, m: metrics[cell['番号']],
     basis: /推定/.test(cell['根拠の種類']) ? '推定' : /官報/.test(cell['根拠の種類']) ? '官報' : /表示/.test(cell['根拠の種類']) ? '表示' : '不明',
     about: part('何をどう解くか') ?? part('主要な独立請求項の要点')?.replace(/^これは要約で.*$/m, '') ?? '', flow: part('信号の流れ') ?? '', claims: part('独立請求項の要約') ?? '', links: [...(part('出典') ?? '').matchAll(/^- ([^:\n]+): <([^>]+)>/gm)].map((m) => [m[1], m[2]]) };
 }
 export const remain = (p) => {
+  if (p.pending) return ['審査中', '未登録・期限は未定'];
   if (!p.end) return [p.state === '不明' ? '不明' : p.state, '日付は不明'];
   const y = (p.end - now) / YEAR;
   if (!p.live) return [iso(p.end).slice(0, 7), p.state === '満了' ? '満了' : p.state];

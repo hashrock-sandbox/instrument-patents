@@ -26,18 +26,28 @@
 
 1. 下の「存続中の可能性があるもの」で、作りたい楽器と方式に近いものを探す。
 2. 各ページの「何をどう解くか」と図で仕組みをつかみ、「独立請求項の要約」で条件を見る。
-3. 気になるものは、公報の請求項の原文を読む。米国の公報は、ほぼ全部を `pdf/` に置いた。存続中の可能性がある米国の29件は、請求項の文字を `claims/` にも置いた。
+3. 気になるものは、公報の請求項の原文を読む。米国の公報は、ほぼ全部を `pdf/` に置いた。存続中の可能性がある米国の34件と、審査中の1件は、請求項の文字を `claims/` にも置いた。
 4. 満了した特許は、方式を学ぶ読み物として使える。年表は [timeline.md](timeline.md)。
 
 ## 結論
 
-- 集めた 92 件のうち、存続中の可能性があるのは 37 件(米国 29、日本 8)。残りは満了、失効、または特許にならなかったもの。
+- 集めた 110 件の内訳:
+
+  | | 件数 | うちニューラル |
+  |---|---|---|
+  | 登録された特許で、存続中の可能性がある | 44(米国 34、日本 10) | 4 |
+  | 登録された特許で、満了か失効 | 62 | 0 |
+  | 公開された出願だけで、審査中 | 1 | 1 |
+  | 公開された出願だけで、拒絶査定か放棄 | 3 | 0 |
+
+- 分野で分けると、物理モデル 74 件、録音・DSP・操作 31 件、ニューラル 5 件。
 - 基本特許は、満了したか失効している。Karplus-Strong、デジタルウェーブガイド、commuted synthesis、ハンマーと弦の接触、正弦波+ノイズの分解(SMS)、導波路の声道モデル、弓と弦の摩擦、唇の共振、音孔、円すい管、フルートの空気の流れ、膜や板を作る導波路の網の、ここに挙げた米国特許が当たる。
-- 存続中のものは、次の4つに集まっている。
-  - ピアノの弦どうしの共鳴、ペダルの響き、弦と響板のつなぎ方。
+- 存続中のものは、次の5つに集まっている。
+  - ピアノの弦どうしの共鳴、ペダルの響き、弦と響板のつなぎ方。共鳴を畳み込みで足す方法も含む。
   - 管楽器の息、タンギング、マウスピースの扱い。
   - 部屋や共鳴する物の応答を、共振器の並列で作る方法。
   - 打楽器の打ち方や、ハイハットの開き具合で音をつなぐ方法。
+  - ニューラルネットワークで音を作る方法と、信号処理を通した学習(DDSP)。
 - 弓と弦の摩擦そのものを解く、存続中の米国や日本の特許は見つからなかった。弦楽器では、奏法の自動判定に存続中のものがある。
 - 同じ発明でも、日本と米国で請求項の条件が違う。日本で使うなら、日本の請求項を読む。
 
@@ -63,10 +73,14 @@
 | [US11488574B2](patents/US11488574.md) | Jonathan S. Abel(個人) | モーダル残響、畳み込みとの並列 | 共通 | 2034-12-02 | 表示 |
 | [US12087267B2](patents/US12087267.md) | Jonathan S. Abel(個人) | モーダル残響、帯域分割 | 共通 | 2034-12-02 | 表示 |
 | [US9805704B1](patents/US9805704.md) | Jonathan S. Abel(公報の出願人) | モーダル残響、共振器の並列 | 共通 | 2034-12-02 | 表示 |
+| [JP6540681B2](patents/JP6540681.md) | カシオ計算機株式会社 | ピアノの共鳴、畳み込み、基音と倍音を減らす | 鍵盤 | 2036-12-26 | 表示 |
+| [JP6801443B2](patents/JP6801443.md) | カシオ計算機株式会社 | ピアノの共鳴、2帯域の畳み込み、ペダル | 鍵盤 | 2036-12-26 | 表示 |
 | [JP6819309B2](patents/JP6819309.md) | ヤマハ株式会社 | 弦の共鳴(発音部分以外の弦) | 鍵盤 | 2037-01-18 | 表示 |
 | [JP6930112B2](patents/JP6930112.md) | ヤマハ株式会社 | 同じ音高の2つのループ、2段階の減衰 | 鍵盤 | 2037-01-18 | 表示 |
+| [US10068557B1](patents/US10068557.md) | Google LLC | ニューラル音源、波形の自己符号化器 | 共通 | 2037-08-23 | 表示 |
 | [US10170094B2](patents/US10170094.md) | Casio Computer Co., Ltd. | マウスピースの反射係数 | 木管 | 2037-09-06 | 表示 |
 | [US10347222B2](patents/US10347222.md) | Casio Computer Co., Ltd. | 息の圧力の前処理 | 木管、金管 | 2037-09-29 | 表示 |
+| [US10204610B2](patents/US10204610.md) | Casio Computer Co., Ltd. | ピアノの共鳴、畳み込み、基音と倍音を減らす | 鍵盤 | 2037-12-18 | 表示 |
 | [US10818278B2](patents/US10818278.md) | Yamaha Corporation | 弦の共鳴(発音部分以外の弦) | 鍵盤 | 2038-01-12 | 表示 |
 | [US11127387B2](patents/US11127387.md) | Roland Corporation | 正弦波+残差、叩き方による補間 | 打楽器 | 2038-09-21 | 表示 |
 | [JP6806120B2](patents/JP6806120.md) | カシオ計算機株式会社 | 励振データ+閉ループ | 鍵盤 | 2038-10-04 | 表示 |
@@ -78,12 +92,25 @@
 | [JP7331746B2](patents/JP7331746.md) | カシオ計算機株式会社 | 弦の共鳴(低音の開放弦)、発音の割り当て | 鍵盤 | 2040-03-17 | 表示 |
 | [US11615774B2](patents/US11615774.md) | Viscount International S.p.A.、Università Politecnica delle Marche(公報の出願人) | 物理モデルのパラメーター推定 | 共通 | 2040-04-18 | 表示 |
 | [US10978034B2](patents/US10978034.md) | Casio Computer Co., Ltd. | 息の音と楽音の始め方 | 木管、金管 | 2040-05-12 | 表示 |
+| [US12080311B2](patents/US12080311.md) | Google LLC | DDSP、微分できる信号処理を通した学習 | 共通 | 2040-07-07 | 表示 |
+| [US11735197B2](patents/US11735197.md) | Google LLC | DDSP、学習したモデルが信号処理の値を決める | 共通 | 2041-01-14 | 表示 |
 | [US11562723B2](patents/US11562723.md) | Casio Computer Co., Ltd. | 弦どうしの共鳴、閉ループの結合 | 鍵盤 | 2041-04-08 | 表示 |
 | [US11749239B2](patents/US11749239.md) | Casio Computer Co., Ltd. | タンギングの音量制御 | 木管 | 2041-12-09 | 表示 |
 | [US11893968B2](patents/US11893968.md) | Casio Computer Co., Ltd. | 倍音+打撃音の分離合成 | 鍵盤、撥弦 | 2042-01-06 | 表示 |
 | [US11881196B2](patents/US11881196.md) | Casio Computer Co., Ltd. | 弦の共鳴(低音の開放弦) | 鍵盤 | 2042-04-08 | 表示 |
+| [US12283284B2](patents/US12283284.md) | Lemon Inc. | DDSP の実時間化、バッファと波形表 | 共通 | 2042-05-19 | 表示 |
 | [US12175956B2](patents/US12175956.md) | Casio Computer Co., Ltd. | 端数の遅延の切り替え、音高の変化 | 共通、撥弦 | 2043-07-07 | 表示 |
 | [US12755723B2](patents/US12755723.md) | Yamaha Corporation | 鍵の深さによる音のつなぎ | 共通 | 2045-07-24 | 表示 |
+
+### 審査中のもの
+
+まだ権利はない。登録されるか、どんな請求項になるかは決まっていない。
+
+| 番号 | 権利者 | 内容 | 楽器 | 状態 |
+|---|---|---|---|---|
+| [US20230395046A1](patents/US20230395046.md) | Yamaha Corporation | 歌声と楽器音の表情、音符の区間ごとの値 | 声、共通 | 2026-05-29 に最初の拒絶理由通知 |
+
+[US12080311B2](patents/US12080311.md) の続きの出願 US20240395277A1 も審査中と表示される(個別のページはない)。
 
 根拠の意味:
 
@@ -114,11 +141,13 @@
 | JP5332296B2(失効) | [US7872190B2](patents/US7872190.md)(失効) | — |
 | 登録番号は未確認(失効と表示) | [US10347222B2](patents/US10347222.md) | — |
 | 公開 JP2018054858A だけを確認 | [US10170094B2](patents/US10170094.md) | 登録は未確認 |
+| [JP6540681B2](patents/JP6540681.md) | [US10204610B2](patents/US10204610.md) | 米国は、くし形フィルターで基音と倍音を特定することを求める。日本の2と6には、くし形フィルターもペダルも条件にない |
+| [JP6801443B2](patents/JP6801443.md) | US10109268B2(失効) | 日本は、高音側と低音側の両方の倍率と応答、またはペダルの検出を求める。米国は、年金未納で失効の記録がある |
 | [JP7230870B2](patents/JP7230870.md) | [US11893968B2](patents/US11893968.md) | 日本は、ペダルで割合を変えることを求める。米国は、窓を掛けた波形を求める |
 
 ## 収録の方針
 
-- **米国**: 公報の PDF を、USPTO から取得したまま [pdf/](pdf/) に置く(76 件、約 118 MB)。加工も切り抜きもしていない。下に挙げる例外は、リンクだけにする。
+- **米国**: 公報の PDF を、USPTO から取得したまま [pdf/](pdf/) に置く(90 件、約 140 MB)。加工も切り抜きもしていない。下に挙げる例外は、リンクだけにする。
 - **日本と欧州**: 要約と、公報へのリンクだけを置く。本文と図は載せない。
 - 要約と図は、公報を読んで自分の言葉で書いた。公報の図の写しは使わない。
 
@@ -136,112 +165,171 @@
 
 ## 索引
 
-失効の一覧は [timeline.md](timeline.md)。
+失効の一覧は [timeline.md](timeline.md)。「分野」の分け方は目安。
 
-| 番号 | 権利者 | 方式 | 楽器 | 状態 | 満了・失効日 | 根拠 |
-|---|---|---|---|---|---|---|
-| [US7915515B2](patents/US7915515.md) | Modartt | ピアノ、部分音合成(前計算+実時間) | 鍵盤 | 存続中の可能性 | 2027-10-20 | 表示 |
-| [US7902450B2](patents/US7902450.md) | Lippold Haken ほか(個人) | 2本の指による音高の変化 | 共通 | 存続中の可能性 | 2028-12-22 | 表示 |
-| [US8115092B2](patents/US8115092.md) | Yamaha Corporation | ピアノ、モーダル弦+本体+放射 | 鍵盤 | 存続中の可能性 | 2030-06-06 | 表示 |
-| [US8895831B2](patents/US8895831.md) | Yamaha Corporation | ピアノ、ダンパーとソフトペダル | 鍵盤 | 存続中の可能性 | 2030-10-07 | 表示 |
-| [JP5664185B2](patents/JP5664185.md) | ヤマハ株式会社 | ピアノ、打鍵の雑音+モーダルな本体 | 鍵盤 | 存続中の可能性 | 2030-12-02 | 表示 |
-| [JP5821230B2](patents/JP5821230.md) | ヤマハ株式会社 | 弦の共鳴、ダンパーペダル | 鍵盤 | 存続中の可能性 | 2031-03-28 | 表示 |
-| [US8530736B2](patents/US8530736.md) | Yamaha Corporation | ピアノ、閉ループの弦+モーダルな本体 | 鍵盤 | 存続中の可能性 | 2031-12-02 | 表示 |
-| [US8754316B2](patents/US8754316.md) | Yamaha Corporation | 弦の共鳴、ダンパーペダル | 鍵盤 | 存続中の可能性 | 2032-04-17 | 表示 |
-| [US8729376B2](patents/US8729376.md) | Yamaha Corporation | commuted synthesis の発展 | 鍵盤、撥弦 | 存続中の可能性 | 2032-07-10 | 表示 |
-| [US9214145B2](patents/US9214145.md) | Roland Corporation | 同じ弦の判定、奏法の自動付与 | 撥弦、擦弦 | 存続中の可能性 | 2032-12-09 | 表示 |
-| [US9047853B2](patents/US9047853.md) | Casio Computer Co., Ltd. | 押さえ方による音の混合 | 撥弦 | 存続中の可能性 | 2034-01-22 | 表示 |
-| [US11049482B1](patents/US11049482.md) | Jonathan S. Abel(個人) | モーダル残響、共振器の並列 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
-| [US11087733B1](patents/US11087733.md) | Jonathan S. Abel(個人) | モードの推定 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
-| [US11488574B2](patents/US11488574.md) | Jonathan S. Abel(個人) | モーダル残響、畳み込みとの並列 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
-| [US12087267B2](patents/US12087267.md) | Jonathan S. Abel(個人) | モーダル残響、帯域分割 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
-| [US9805704B1](patents/US9805704.md) | Jonathan S. Abel(公報の出願人) | モーダル残響、共振器の並列 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
-| [JP6819309B2](patents/JP6819309.md) | ヤマハ株式会社 | 弦の共鳴(発音部分以外の弦) | 鍵盤 | 存続中の可能性 | 2037-01-18 | 表示 |
-| [JP6930112B2](patents/JP6930112.md) | ヤマハ株式会社 | 同じ音高の2つのループ、2段階の減衰 | 鍵盤 | 存続中の可能性 | 2037-01-18 | 表示 |
-| [US10170094B2](patents/US10170094.md) | Casio Computer Co., Ltd. | マウスピースの反射係数 | 木管 | 存続中の可能性 | 2037-09-06 | 表示 |
-| [US10347222B2](patents/US10347222.md) | Casio Computer Co., Ltd. | 息の圧力の前処理 | 木管、金管 | 存続中の可能性 | 2037-09-29 | 表示 |
-| [US10818278B2](patents/US10818278.md) | Yamaha Corporation | 弦の共鳴(発音部分以外の弦) | 鍵盤 | 存続中の可能性 | 2038-01-12 | 表示 |
-| [US11127387B2](patents/US11127387.md) | Roland Corporation | 正弦波+残差、叩き方による補間 | 打楽器 | 存続中の可能性 | 2038-09-21 | 表示 |
-| [JP6806120B2](patents/JP6806120.md) | カシオ計算機株式会社 | 励振データ+閉ループ | 鍵盤 | 存続中の可能性 | 2038-10-04 | 表示 |
-| [US10482855B2](patents/US10482855.md) | Korg Inc. | ハイハットの開閉 | シンバル | 存続中の可能性 | 2038-11-20 | 表示 |
-| [US11295715B2](patents/US11295715.md) | Symphonova, Ltd. | 録音からの表情の抽出 | 共通 | 存続中の可能性 | 2038-12-19 | 表示 |
-| [JP7167892B2](patents/JP7167892.md) | カシオ計算機株式会社 | 弦どうしの共鳴、閉ループの結合 | 鍵盤 | 存続中の可能性 | 2039-09-24 | 表示 |
-| [US11094307B2](patents/US11094307.md) | Casio Computer Co., Ltd. | 励振データ+閉ループ | 鍵盤、撥弦 | 存続中の可能性 | 2039-10-02 | 表示 |
-| [JP7230870B2](patents/JP7230870.md) | カシオ計算機株式会社 | 倍音+打撃音の分離合成、ペダル | 鍵盤 | 存続中の可能性 | 2040-03-17 | 表示 |
-| [JP7331746B2](patents/JP7331746.md) | カシオ計算機株式会社 | 弦の共鳴(低音の開放弦)、発音の割り当て | 鍵盤 | 存続中の可能性 | 2040-03-17 | 表示 |
-| [US11615774B2](patents/US11615774.md) | Viscount International S.p.A.、Università Politecnica delle Marche(公報の出願人) | 物理モデルのパラメーター推定 | 共通 | 存続中の可能性 | 2040-04-18 | 表示 |
-| [US10978034B2](patents/US10978034.md) | Casio Computer Co., Ltd. | 息の音と楽音の始め方 | 木管、金管 | 存続中の可能性 | 2040-05-12 | 表示 |
-| [US11562723B2](patents/US11562723.md) | Casio Computer Co., Ltd. | 弦どうしの共鳴、閉ループの結合 | 鍵盤 | 存続中の可能性 | 2041-04-08 | 表示 |
-| [US11749239B2](patents/US11749239.md) | Casio Computer Co., Ltd. | タンギングの音量制御 | 木管 | 存続中の可能性 | 2041-12-09 | 表示 |
-| [US11893968B2](patents/US11893968.md) | Casio Computer Co., Ltd. | 倍音+打撃音の分離合成 | 鍵盤、撥弦 | 存続中の可能性 | 2042-01-06 | 表示 |
-| [US11881196B2](patents/US11881196.md) | Casio Computer Co., Ltd. | 弦の共鳴(低音の開放弦) | 鍵盤 | 存続中の可能性 | 2042-04-08 | 表示 |
-| [US12175956B2](patents/US12175956.md) | Casio Computer Co., Ltd. | 端数の遅延の切り替え、音高の変化 | 共通、撥弦 | 存続中の可能性 | 2043-07-07 | 表示 |
-| [US12755723B2](patents/US12755723.md) | Yamaha Corporation | 鍵の深さによる音のつなぎ | 共通 | 存続中の可能性 | 2045-07-24 | 表示 |
-| [US5886276A](patents/US5886276.md) | The Board of Trustees of the Leland Stanford Junior University | 正弦波+過渡+ノイズ分解 | 共通 | 年金未納で失効 | 2003-03-23 | 表示 |
-| [US4649783A](patents/US4649783.md) | The Board of Trustees of the Leland Stanford Junior University | Karplus-Strong | 撥弦、打楽器 | 満了 | 2004-03-17 | 推定 |
-| [US5167179A](patents/US5167179.md) | Yamaha Corporation | 弦と指の位置の割り当て | 擦弦 | 年金未納で失効 | 2004-12-01 | 表示 |
-| [US4622877A](patents/US4622877.md) | The Board of Trustees of the Leland Stanford Junior University | Karplus-Strong | 撥弦、打楽器 | 満了 | 2005-06-11 | 推定 |
-| [US5448008A](patents/US5448008.md) | Yamaha Corporation | 弓の操作、ウェーブガイド | 擦弦 | 年金未納で失効 | 2007-09-05 | 表示 |
-| [US5466884A](patents/US5466884.md) | The Board of Trustees of the Leland Stanford Junior University | ハンマー、ウェーブガイド、膜 | 鍵盤、打楽器 | 年金未納で失効 | 2007-11-14 | 表示 |
-| [US5471007A](patents/US5471007.md) | The Board of Trustees of the Leland Stanford Junior University | 2次元のウェーブガイドの網 | 打楽器、シンバル | 年金未納で失効 | 2007-11-28 | 表示 |
-| [US4984276A](patents/US4984276.md) | The Board of Trustees of the Leland Stanford Junior University | ウェーブガイド | 共通、擦弦、木管 | 満了 | 2008-01-08 | 表示 |
-| [US5508473A](patents/US5508473.md) | The Board of Trustees of the Leland Stanford Junior University | 息の雑音、非線形励振 | 木管 | 年金未納で失効 | 2008-04-16 | 表示 |
-| [US5528726A](patents/US5528726.md) | The Board of Trustees of the Leland Stanford Junior University | 声道モデル | 声 | 年金未納で失効 | 2008-06-18 | 表示 |
-| [US5029509A](patents/US5029509.md) | The Board of Trustees of the Leland Stanford Junior University | 正弦波+ノイズ分解 | 共通 | 満了 | 2009-05-10 | 推定 |
-| [JP2782836B2](patents/JP2782836.md) | ヤマハ株式会社 | ピアノの弦と響板 | 鍵盤 | 満了 | 2009-09-21 | 表示 |
-| [US5748513A](patents/US5748513.md) | Stanford University | モーダル、打楽器 | 打楽器 | 年金未納で失効 | 2010-05-05 | 表示 |
-| [US5212334A](patents/US5212334.md) | Yamaha Corp | ウェーブガイド、非線形励振 | 擦弦、木管、金管 | 満了 | 2010-05-18 | 表示 |
-| [US5777255A](patents/US5777255.md) | Stanford University | commuted synthesis(ピアノ)、ハンマー | 鍵盤 | 年金未納で失効 | 2010-07-07 | 表示 |
-| [US5157218A](patents/US5157218.md) | Yamaha Corporation | 擦弦、ウェーブガイド、非線形励振 | 擦弦 | 満了 | 2010-07-26 | 表示 |
-| [US5223657A](patents/US5223657.md) | Yamaha Corporation | ハーモニクス、閉ループ | 撥弦、擦弦 | 満了 | 2011-02-21 | 表示 |
-| [JP2008139651A](patents/JP2008139651.md) | ヤマハ株式会社 | 声帯モデル+流量に応じたノイズ | 声 | 拒絶査定（登録の記録なし） | 2011-03-08 | 表示 |
-| [US5352849A](patents/US5352849.md) | Yamaha Corporation | 複数弦の結合、ハンマー | 鍵盤 | 満了 | 2011-10-04 | 推定 |
-| [US5371317A](patents/US5371317.md) | Yamaha Corporation | 音孔、ウェーブガイド | 木管 | 満了 | 2011-12-06 | 表示 |
-| [US6011213A](patents/US6011213.md) | Sony Corporation、Sony Electronics Inc. | 弾く音と止める音、縦振動 | 撥弦 | 年金未納で失効 | 2012-01-04 | 表示 |
-| [US5315058A](patents/US5315058.md) | Yamaha Corporation | 弓の動きの補間、物理モデルの制御 | 擦弦 | 満了 | 2012-03-23 | 表示 |
-| [US5272275A](patents/US5272275.md) | Yamaha Corporation | 唇の共振回路、ウェーブガイド | 金管 | 満了 | 2012-04-07 | 表示 |
-| [US5401897A](patents/US5401897.md) | France Telecom | 逆FFT合成、正弦波+ノイズ | 共通 | 満了 | 2012-07-24 | 推定 |
-| [US5438156A](patents/US5438156.md) | Yamaha Corporation | 円すい管、ウェーブガイド | 木管 | 満了 | 2012-08-01 | 表示 |
-| [US5367120A](patents/US5367120.md) | Roland Corporation | ピックアップ位置 | 撥弦 | 満了 | 2012-08-05 | 推定 |
-| [US5448010A](patents/US5448010.md) | The Board of Trustees of the Leland Stanford Junior University | ウェーブガイド、非線形励振 | 共通、木管、擦弦 | 満了 | 2012-09-05 | 表示 |
-| [US5331111A](patents/US5331111.md) | Korg Inc. | 音源モデルの開発環境(導波路を含む) | 共通 | 満了 | 2012-10-27 | 表示 |
-| [US5459280A](patents/US5459280.md) | Yamaha Corporation | 口の中とタンギング、ウェーブガイド | 木管 | 満了 | 2013-05-27 | 表示 |
-| [US5500486A](patents/US5500486.md) | The Board of Trustees of the Leland Stanford Junior University | commuted synthesis、ウェーブガイド | 撥弦、鍵盤 | 満了 | 2013-07-13 | 推定 |
-| [US5543580A](patents/US5543580.md) | Yamaha Corporation | 唇の状態の検出、ウェーブガイド | 金管 | 満了 | 2013-08-06 | 表示 |
-| [US5521328A](patents/US5521328.md) | Yamaha Corporation | 空気の流れの遅れ、ウェーブガイド | 木管 | 満了 | 2013-08-18 | 表示 |
-| [US5468906A](patents/US5468906.md) | Media Vision, Inc. | 弦の共鳴 | 鍵盤、撥弦 | 満了 | 2013-09-02 | 推定 |
-| [US5587548A](patents/US5587548.md) | The Board of Trustees of the Leland Stanford Junior University | commuted synthesis、胴の共振 | 撥弦、擦弦 | 満了 | 2013-12-24 | 推定 |
-| [US7750229B2](patents/US7750229.md) | Eric Lindemann(個人) | ゆっくりした変化の計算+録音の断片 | 共通、擦弦、木管、金管 | 年金未納で失効 | 2014-07-06 | 表示 |
-| [US5703313A](patents/US5703313.md) | The Board of Trustees of the Leland Stanford Junior University | シンバル・ゴング、非線形 | シンバル、打楽器 | 満了 | 2014-12-30 | 推定 |
-| [US6881892B2](patents/US6881892.md) | Yamaha Corporation | 胴の響きの補正フィルター | 擦弦 | 年金未納で失効 | 2017-04-19 | 表示 |
-| [US6111181A](patents/US6111181.md) | Texas Instruments Inc. | モーダル、打楽器の分析合成 | 打楽器 | 満了 | 2018-05-04 | 推定 |
-| [US6284965B1](patents/US6284965.md) | Staccato Systems, Inc. | 朝顔と円すい管の反射、打ち切った再帰フィルター | 金管、木管 | 満了 | 2019-05-19 | 表示 |
-| [US6175073B1](patents/US6175073.md) | Yamaha Corporation | 擦弦、非線形励振(ヤマハ物理モデル) | 擦弦 | 満了 | 2019-07-19 | 推定 |
-| [US9293126B2](patents/US9293126.md) | Viscount International S.p.A. | ピアノ、共振器の並列 | 鍵盤 | 年金未納で失効 | 2020-03-22 | 官報 |
-| [EP1043710B1](patents/EP1043710.md) | France Telecom | 管の中の非線形な伝わり方 | 金管 | 満了 | 2020-04-04 | 表示 |
-| [JP5605192B2](patents/JP5605192.md) | ヤマハ株式会社 | ピアノ、閉ループの弦+モーダルな本体 | 鍵盤 | 年金未納で失効 | 2020-09-05 | 表示 |
-| [US7470852B2](patents/US7470852.md) | Yamaha Corporation | 息による音域の切り替え | 木管 | 年金未納で失効 | 2020-12-30 | 表示 |
-| [US7557288B2](patents/US7557288.md) | Yamaha Corporation | レガートのつなぎ | 共通、木管、金管、擦弦 | 年金未納で失効 | 2021-07-07 | 表示 |
-| [US8688438B2](patents/US8688438.md) | Massachusetts Institute of Technology | 声道・声帯モデル | 声 | 年金未納で失効 | 2022-04-01 | 官報 |
-| [US6787690B1](patents/US6787690.md) | Line 6 | ピックアップのモデル | 撥弦 | 満了 | 2022-07-16 | 推定 |
-| [EP1493144B1](patents/EP1493144.md) | Motorola, Inc. | FM+雑音 | 打楽器、シンバル | 満了 | 2022-10-23 | 表示 |
-| [US7872190B2](patents/US7872190.md) | Yamaha Corporation | リードと唇の連成振動 | 木管 | 年金未納で失効 | 2023-01-18 | 表示 |
-| [EP3012832B1](patents/EP3012832.md) | Universität Potsdam | 非線形力学モデルの推定、シンバル | シンバル、打楽器 | 年金未納で失効 | 2023-05-03 | 表示 |
-| [US7935881B2](patents/US7935881.md) | Massachusetts Institute of Technology | 打楽器、畳み込み | 打楽器 | 年金未納で失効 | 2023-05-03 | 表示 |
-| [US6946595B2](patents/US6946595.md) | Yamaha Corporation | 合奏のばらつき | 共通 | 満了 | 2024-04-01 | 表示 |
-| [US9401684B2](patents/US9401684.md) | The University of North Carolina at Chapel Hill | モーダル+残差 | 打楽器 | 年金未納で失効 | 2024-07-26 | 官報 |
-| [JP2023140426A](patents/JP2023140426.md) | ヤマハ株式会社 | 空気と管の固有値解析、リードと唇 | 金管、木管 | 拒絶査定（登録の記録なし） | 2026-01-20 | 表示 |
-| [US7420113B2](patents/US7420113.md) | Yamaha Corporation | 奏法の自動判断 | 共通 | 満了 | 2026-05-08 | 表示 |
+- **物理モデル**: 弦、管、膜、声道などの振る舞いを計算する。
+- **録音・DSP・操作**: 録音の再生や分析と合成、残響などの信号処理、音源の方式を限らない演奏の操作。
+- **ニューラル**: ニューラルネットワークが音か、信号処理の値を作る。物理モデルの値を合わせ込む [US11615774B2](patents/US11615774.md) は、ニューラルネットワークを使うが、物理モデルに入れた。
+
+| 番号 | 権利者 | 方式 | 分野 | 楽器 | 状態 | 満了・失効日 | 根拠 |
+|---|---|---|---|---|---|---|---|
+| [US7915515B2](patents/US7915515.md) | Modartt | ピアノ、部分音合成(前計算+実時間) | 物理モデル | 鍵盤 | 存続中の可能性 | 2027-10-20 | 表示 |
+| [US7902450B2](patents/US7902450.md) | Lippold Haken ほか(個人) | 2本の指による音高の変化 | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2028-12-22 | 表示 |
+| [US8115092B2](patents/US8115092.md) | Yamaha Corporation | ピアノ、モーダル弦+本体+放射 | 物理モデル | 鍵盤 | 存続中の可能性 | 2030-06-06 | 表示 |
+| [US8895831B2](patents/US8895831.md) | Yamaha Corporation | ピアノ、ダンパーとソフトペダル | 物理モデル | 鍵盤 | 存続中の可能性 | 2030-10-07 | 表示 |
+| [JP5664185B2](patents/JP5664185.md) | ヤマハ株式会社 | ピアノ、打鍵の雑音+モーダルな本体 | 物理モデル | 鍵盤 | 存続中の可能性 | 2030-12-02 | 表示 |
+| [JP5821230B2](patents/JP5821230.md) | ヤマハ株式会社 | 弦の共鳴、ダンパーペダル | 物理モデル | 鍵盤 | 存続中の可能性 | 2031-03-28 | 表示 |
+| [US8530736B2](patents/US8530736.md) | Yamaha Corporation | ピアノ、閉ループの弦+モーダルな本体 | 物理モデル | 鍵盤 | 存続中の可能性 | 2031-12-02 | 表示 |
+| [US8754316B2](patents/US8754316.md) | Yamaha Corporation | 弦の共鳴、ダンパーペダル | 物理モデル | 鍵盤 | 存続中の可能性 | 2032-04-17 | 表示 |
+| [US8729376B2](patents/US8729376.md) | Yamaha Corporation | commuted synthesis の発展 | 物理モデル | 鍵盤、撥弦 | 存続中の可能性 | 2032-07-10 | 表示 |
+| [US9214145B2](patents/US9214145.md) | Roland Corporation | 同じ弦の判定、奏法の自動付与 | 録音・DSP・操作 | 撥弦、擦弦 | 存続中の可能性 | 2032-12-09 | 表示 |
+| [US9047853B2](patents/US9047853.md) | Casio Computer Co., Ltd. | 押さえ方による音の混合 | 録音・DSP・操作 | 撥弦 | 存続中の可能性 | 2034-01-22 | 表示 |
+| [US11049482B1](patents/US11049482.md) | Jonathan S. Abel(個人) | モーダル残響、共振器の並列 | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
+| [US11087733B1](patents/US11087733.md) | Jonathan S. Abel(個人) | モードの推定 | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
+| [US11488574B2](patents/US11488574.md) | Jonathan S. Abel(個人) | モーダル残響、畳み込みとの並列 | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
+| [US12087267B2](patents/US12087267.md) | Jonathan S. Abel(個人) | モーダル残響、帯域分割 | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
+| [US9805704B1](patents/US9805704.md) | Jonathan S. Abel(公報の出願人) | モーダル残響、共振器の並列 | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2034-12-02 | 表示 |
+| [JP6540681B2](patents/JP6540681.md) | カシオ計算機株式会社 | ピアノの共鳴、畳み込み、基音と倍音を減らす | 録音・DSP・操作 | 鍵盤 | 存続中の可能性 | 2036-12-26 | 表示 |
+| [JP6801443B2](patents/JP6801443.md) | カシオ計算機株式会社 | ピアノの共鳴、2帯域の畳み込み、ペダル | 録音・DSP・操作 | 鍵盤 | 存続中の可能性 | 2036-12-26 | 表示 |
+| [JP6819309B2](patents/JP6819309.md) | ヤマハ株式会社 | 弦の共鳴(発音部分以外の弦) | 物理モデル | 鍵盤 | 存続中の可能性 | 2037-01-18 | 表示 |
+| [JP6930112B2](patents/JP6930112.md) | ヤマハ株式会社 | 同じ音高の2つのループ、2段階の減衰 | 物理モデル | 鍵盤 | 存続中の可能性 | 2037-01-18 | 表示 |
+| [US10068557B1](patents/US10068557.md) | Google LLC | ニューラル音源、波形の自己符号化器 | ニューラル | 共通 | 存続中の可能性 | 2037-08-23 | 表示 |
+| [US10170094B2](patents/US10170094.md) | Casio Computer Co., Ltd. | マウスピースの反射係数 | 物理モデル | 木管 | 存続中の可能性 | 2037-09-06 | 表示 |
+| [US10347222B2](patents/US10347222.md) | Casio Computer Co., Ltd. | 息の圧力の前処理 | 物理モデル | 木管、金管 | 存続中の可能性 | 2037-09-29 | 表示 |
+| [US10204610B2](patents/US10204610.md) | Casio Computer Co., Ltd. | ピアノの共鳴、畳み込み、基音と倍音を減らす | 録音・DSP・操作 | 鍵盤 | 存続中の可能性 | 2037-12-18 | 表示 |
+| [US10818278B2](patents/US10818278.md) | Yamaha Corporation | 弦の共鳴(発音部分以外の弦) | 物理モデル | 鍵盤 | 存続中の可能性 | 2038-01-12 | 表示 |
+| [US11127387B2](patents/US11127387.md) | Roland Corporation | 正弦波+残差、叩き方による補間 | 録音・DSP・操作 | 打楽器 | 存続中の可能性 | 2038-09-21 | 表示 |
+| [JP6806120B2](patents/JP6806120.md) | カシオ計算機株式会社 | 励振データ+閉ループ | 物理モデル | 鍵盤 | 存続中の可能性 | 2038-10-04 | 表示 |
+| [US10482855B2](patents/US10482855.md) | Korg Inc. | ハイハットの開閉 | 録音・DSP・操作 | シンバル | 存続中の可能性 | 2038-11-20 | 表示 |
+| [US11295715B2](patents/US11295715.md) | Symphonova, Ltd. | 録音からの表情の抽出 | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2038-12-19 | 表示 |
+| [JP7167892B2](patents/JP7167892.md) | カシオ計算機株式会社 | 弦どうしの共鳴、閉ループの結合 | 物理モデル | 鍵盤 | 存続中の可能性 | 2039-09-24 | 表示 |
+| [US11094307B2](patents/US11094307.md) | Casio Computer Co., Ltd. | 励振データ+閉ループ | 物理モデル | 鍵盤、撥弦 | 存続中の可能性 | 2039-10-02 | 表示 |
+| [JP7230870B2](patents/JP7230870.md) | カシオ計算機株式会社 | 倍音+打撃音の分離合成、ペダル | 物理モデル | 鍵盤 | 存続中の可能性 | 2040-03-17 | 表示 |
+| [JP7331746B2](patents/JP7331746.md) | カシオ計算機株式会社 | 弦の共鳴(低音の開放弦)、発音の割り当て | 物理モデル | 鍵盤 | 存続中の可能性 | 2040-03-17 | 表示 |
+| [US11615774B2](patents/US11615774.md) | Viscount International S.p.A.、Università Politecnica delle Marche(公報の出願人) | 物理モデルのパラメーター推定 | 物理モデル | 共通 | 存続中の可能性 | 2040-04-18 | 表示 |
+| [US10978034B2](patents/US10978034.md) | Casio Computer Co., Ltd. | 息の音と楽音の始め方 | 録音・DSP・操作 | 木管、金管 | 存続中の可能性 | 2040-05-12 | 表示 |
+| [US12080311B2](patents/US12080311.md) | Google LLC | DDSP、微分できる信号処理を通した学習 | ニューラル | 共通 | 存続中の可能性 | 2040-07-07 | 表示 |
+| [US11735197B2](patents/US11735197.md) | Google LLC | DDSP、学習したモデルが信号処理の値を決める | ニューラル | 共通 | 存続中の可能性 | 2041-01-14 | 表示 |
+| [US11562723B2](patents/US11562723.md) | Casio Computer Co., Ltd. | 弦どうしの共鳴、閉ループの結合 | 物理モデル | 鍵盤 | 存続中の可能性 | 2041-04-08 | 表示 |
+| [US11749239B2](patents/US11749239.md) | Casio Computer Co., Ltd. | タンギングの音量制御 | 録音・DSP・操作 | 木管 | 存続中の可能性 | 2041-12-09 | 表示 |
+| [US11893968B2](patents/US11893968.md) | Casio Computer Co., Ltd. | 倍音+打撃音の分離合成 | 物理モデル | 鍵盤、撥弦 | 存続中の可能性 | 2042-01-06 | 表示 |
+| [US11881196B2](patents/US11881196.md) | Casio Computer Co., Ltd. | 弦の共鳴(低音の開放弦) | 物理モデル | 鍵盤 | 存続中の可能性 | 2042-04-08 | 表示 |
+| [US12283284B2](patents/US12283284.md) | Lemon Inc. | DDSP の実時間化、バッファと波形表 | ニューラル | 共通 | 存続中の可能性 | 2042-05-19 | 表示 |
+| [US12175956B2](patents/US12175956.md) | Casio Computer Co., Ltd. | 端数の遅延の切り替え、音高の変化 | 物理モデル | 共通、撥弦 | 存続中の可能性 | 2043-07-07 | 表示 |
+| [US12755723B2](patents/US12755723.md) | Yamaha Corporation | 鍵の深さによる音のつなぎ | 録音・DSP・操作 | 共通 | 存続中の可能性 | 2045-07-24 | 表示 |
+| [US20230395046A1](patents/US20230395046.md) | Yamaha Corporation | 歌声と楽器音の表情、音符の区間ごとの値 | ニューラル | 声、共通 | 審査中 | 未定 | 表示 |
+| [US5886276A](patents/US5886276.md) | The Board of Trustees of the Leland Stanford Junior University | 正弦波+過渡+ノイズ分解 | 録音・DSP・操作 | 共通 | 年金未納で失効 | 2003-03-23 | 表示 |
+| [US4649783A](patents/US4649783.md) | The Board of Trustees of the Leland Stanford Junior University | Karplus-Strong | 物理モデル | 撥弦、打楽器 | 満了 | 2004-03-17 | 推定 |
+| [US5167179A](patents/US5167179.md) | Yamaha Corporation | 弦と指の位置の割り当て | 録音・DSP・操作 | 擦弦 | 年金未納で失効 | 2004-12-01 | 表示 |
+| [US4622877A](patents/US4622877.md) | The Board of Trustees of the Leland Stanford Junior University | Karplus-Strong | 物理モデル | 撥弦、打楽器 | 満了 | 2005-06-11 | 推定 |
+| [US5272276A](patents/US5272276.md) | Yamaha Corporation | 弓の操作の平滑化、非線形励振 | 物理モデル | 擦弦 | 年金未納で失効 | 2005-12-21 | 表示 |
+| [US5448008A](patents/US5448008.md) | Yamaha Corporation | 弓の操作、ウェーブガイド | 物理モデル | 擦弦 | 年金未納で失効 | 2007-09-05 | 表示 |
+| [US5466884A](patents/US5466884.md) | The Board of Trustees of the Leland Stanford Junior University | ハンマー、ウェーブガイド、膜 | 物理モデル | 鍵盤、打楽器 | 年金未納で失効 | 2007-11-14 | 表示 |
+| [US5471007A](patents/US5471007.md) | The Board of Trustees of the Leland Stanford Junior University | 2次元のウェーブガイドの網 | 物理モデル | 打楽器、シンバル | 年金未納で失効 | 2007-11-28 | 表示 |
+| [US4984276A](patents/US4984276.md) | The Board of Trustees of the Leland Stanford Junior University | ウェーブガイド | 物理モデル | 共通、擦弦、木管 | 満了 | 2008-01-08 | 表示 |
+| [US5508473A](patents/US5508473.md) | The Board of Trustees of the Leland Stanford Junior University | 息の雑音、非線形励振 | 物理モデル | 木管 | 年金未納で失効 | 2008-04-16 | 表示 |
+| [US5528726A](patents/US5528726.md) | The Board of Trustees of the Leland Stanford Junior University | 声道モデル | 物理モデル | 声 | 年金未納で失効 | 2008-06-18 | 表示 |
+| [US5029509A](patents/US5029509.md) | The Board of Trustees of the Leland Stanford Junior University | 正弦波+ノイズ分解 | 録音・DSP・操作 | 共通 | 満了 | 2009-05-10 | 推定 |
+| [JP2782836B2](patents/JP2782836.md) | ヤマハ株式会社 | ピアノの弦と響板 | 物理モデル | 鍵盤 | 満了 | 2009-09-21 | 表示 |
+| [US5748513A](patents/US5748513.md) | Stanford University | モーダル、打楽器 | 物理モデル | 打楽器 | 年金未納で失効 | 2010-05-05 | 表示 |
+| [US5212334A](patents/US5212334.md) | Yamaha Corp | ウェーブガイド、非線形励振 | 物理モデル | 擦弦、木管、金管 | 満了 | 2010-05-18 | 表示 |
+| [US5777255A](patents/US5777255.md) | Stanford University | commuted synthesis(ピアノ)、ハンマー | 物理モデル | 鍵盤 | 年金未納で失効 | 2010-07-07 | 表示 |
+| [US5157218A](patents/US5157218.md) | Yamaha Corporation | 擦弦、ウェーブガイド、非線形励振 | 物理モデル | 擦弦 | 満了 | 2010-07-26 | 表示 |
+| [US5144096A](patents/US5144096.md) | Yamaha Corporation | 履歴のある非線形励振、摩擦 | 物理モデル | 擦弦、木管 | 満了 | 2010-11-13 | 表示 |
+| [US5223657A](patents/US5223657.md) | Yamaha Corporation | ハーモニクス、閉ループ | 物理モデル | 撥弦、擦弦 | 満了 | 2011-02-21 | 表示 |
+| [JP2008139651A](patents/JP2008139651.md) | ヤマハ株式会社 | 声帯モデル+流量に応じたノイズ | 物理モデル | 声 | 拒絶査定（登録の記録なし） | 2011-03-08 | 表示 |
+| [US5352849A](patents/US5352849.md) | Yamaha Corporation | 複数弦の結合、ハンマー | 物理モデル | 鍵盤 | 満了 | 2011-10-04 | 推定 |
+| [US5371317A](patents/US5371317.md) | Yamaha Corporation | 音孔、ウェーブガイド | 物理モデル | 木管 | 満了 | 2011-12-06 | 表示 |
+| [US6011213A](patents/US6011213.md) | Sony Corporation、Sony Electronics Inc. | 弾く音と止める音、縦振動 | 物理モデル | 撥弦 | 年金未納で失効 | 2012-01-04 | 表示 |
+| [US5241129A](patents/US5241129.md) | Yamaha Corporation | ウェーブガイド、音高の補正、同じ音の連打 | 物理モデル | 撥弦、共通 | 満了 | 2012-02-11 | 表示 |
+| [US5315058A](patents/US5315058.md) | Yamaha Corporation | 弓の動きの補間、物理モデルの制御 | 物理モデル | 擦弦 | 満了 | 2012-03-23 | 表示 |
+| [US5266734A](patents/US5266734.md) | Yamaha Corporation | 非線形励振、部分的な高い標本化周波数 | 物理モデル | 鍵盤、擦弦、木管 | 満了 | 2012-03-24 | 表示 |
+| [US5272275A](patents/US5272275.md) | Yamaha Corporation | 唇の共振回路、ウェーブガイド | 物理モデル | 金管 | 満了 | 2012-04-07 | 表示 |
+| [US5401897A](patents/US5401897.md) | France Telecom | 逆FFT合成、正弦波+ノイズ | 録音・DSP・操作 | 共通 | 満了 | 2012-07-24 | 推定 |
+| [US5438156A](patents/US5438156.md) | Yamaha Corporation | 円すい管、ウェーブガイド | 物理モデル | 木管 | 満了 | 2012-08-01 | 表示 |
+| [US5367120A](patents/US5367120.md) | Roland Corporation | ピックアップ位置 | 録音・DSP・操作 | 撥弦 | 満了 | 2012-08-05 | 推定 |
+| [US5448010A](patents/US5448010.md) | The Board of Trustees of the Leland Stanford Junior University | ウェーブガイド、非線形励振 | 物理モデル | 共通、木管、擦弦 | 満了 | 2012-09-05 | 表示 |
+| [US5331111A](patents/US5331111.md) | Korg Inc. | 音源モデルの開発環境(導波路を含む) | 物理モデル | 共通 | 満了 | 2012-10-27 | 表示 |
+| [US20100010786A1](patents/US20100010786.md) | Cynthia Maxwell(個人) | 有限要素とモーダル、形を変えたときの再計算 | 物理モデル | 打楽器、共通 | 放棄 | 2013-02-25 | 表示 |
+| [US5459280A](patents/US5459280.md) | Yamaha Corporation | 口の中とタンギング、ウェーブガイド | 物理モデル | 木管 | 満了 | 2013-05-27 | 表示 |
+| [US5500486A](patents/US5500486.md) | The Board of Trustees of the Leland Stanford Junior University | commuted synthesis、ウェーブガイド | 物理モデル | 撥弦、鍵盤 | 満了 | 2013-07-13 | 推定 |
+| [US5543580A](patents/US5543580.md) | Yamaha Corporation | 唇の状態の検出、ウェーブガイド | 物理モデル | 金管 | 満了 | 2013-08-06 | 表示 |
+| [US5521328A](patents/US5521328.md) | Yamaha Corporation | 空気の流れの遅れ、ウェーブガイド | 物理モデル | 木管 | 満了 | 2013-08-18 | 表示 |
+| [US5468906A](patents/US5468906.md) | Media Vision, Inc. | 弦の共鳴 | 物理モデル | 鍵盤、撥弦 | 満了 | 2013-09-02 | 推定 |
+| [US5587548A](patents/US5587548.md) | The Board of Trustees of the Leland Stanford Junior University | commuted synthesis、胴の共振 | 物理モデル | 撥弦、擦弦 | 満了 | 2013-12-24 | 推定 |
+| [US7750229B2](patents/US7750229.md) | Eric Lindemann(個人) | ゆっくりした変化の計算+録音の断片 | 録音・DSP・操作 | 共通、擦弦、木管、金管 | 年金未納で失効 | 2014-07-06 | 表示 |
+| [US5703313A](patents/US5703313.md) | The Board of Trustees of the Leland Stanford Junior University | シンバル・ゴング、非線形 | 物理モデル | シンバル、打楽器 | 満了 | 2014-12-30 | 推定 |
+| [US5578780A](patents/US5578780.md) | Yamaha Corporation | 音高の検出と補正、ウェーブガイド | 物理モデル | 共通、木管 | 満了 | 2015-04-21 | 表示 |
+| [JP4155292B2](patents/JP4155292.md) | ヤマハ株式会社 | 擦弦、のこぎり波の駆動信号、閉ループ | 物理モデル | 擦弦 | 年金未納で失効 | 2016-07-18 | 表示 |
+| [US6881892B2](patents/US6881892.md) | Yamaha Corporation | 胴の響きの補正フィルター | 録音・DSP・操作 | 擦弦 | 年金未納で失効 | 2017-04-19 | 表示 |
+| [US6111181A](patents/US6111181.md) | Texas Instruments Inc. | モーダル、打楽器の分析合成 | 録音・DSP・操作 | 打楽器 | 満了 | 2018-05-04 | 推定 |
+| [US6284965B1](patents/US6284965.md) | Staccato Systems, Inc. | 朝顔と円すい管の反射、打ち切った再帰フィルター | 物理モデル | 金管、木管 | 満了 | 2019-05-19 | 表示 |
+| [US6647359B1](patents/US6647359.md) | Interval Research Corporation | 走査合成(scanned synthesis) | 物理モデル | 共通 | 満了 | 2019-07-16 | 表示 |
+| [US6175073B1](patents/US6175073.md) | Yamaha Corporation | 擦弦、非線形励振(ヤマハ物理モデル) | 物理モデル | 擦弦 | 満了 | 2019-07-19 | 推定 |
+| [US9293126B2](patents/US9293126.md) | Viscount International S.p.A. | ピアノ、共振器の並列 | 物理モデル | 鍵盤 | 年金未納で失効 | 2020-03-22 | 官報 |
+| [EP1043710B1](patents/EP1043710.md) | France Telecom | 管の中の非線形な伝わり方 | 物理モデル | 金管 | 満了 | 2020-04-04 | 表示 |
+| [EP1175668B1](patents/EP1175668.md) | FTMusicS GmbH | モーダル、偏微分方程式から係数を直接計算 | 物理モデル | 共通、撥弦 | 満了 | 2020-04-14 | 表示 |
+| [JP5605192B2](patents/JP5605192.md) | ヤマハ株式会社 | ピアノ、閉ループの弦+モーダルな本体 | 物理モデル | 鍵盤 | 年金未納で失効 | 2020-09-05 | 表示 |
+| [US7470852B2](patents/US7470852.md) | Yamaha Corporation | 息による音域の切り替え | 物理モデル | 木管 | 年金未納で失効 | 2020-12-30 | 表示 |
+| [US7557288B2](patents/US7557288.md) | Yamaha Corporation | レガートのつなぎ | 録音・DSP・操作 | 共通、木管、金管、擦弦 | 年金未納で失効 | 2021-07-07 | 表示 |
+| [US8688438B2](patents/US8688438.md) | Massachusetts Institute of Technology | 声道・声帯モデル | 物理モデル | 声 | 年金未納で失効 | 2022-04-01 | 官報 |
+| [US6787690B1](patents/US6787690.md) | Line 6 | ピックアップのモデル | 録音・DSP・操作 | 撥弦 | 満了 | 2022-07-16 | 推定 |
+| [EP1493144B1](patents/EP1493144.md) | Motorola, Inc. | FM+雑音 | 録音・DSP・操作 | 打楽器、シンバル | 満了 | 2022-10-23 | 表示 |
+| [US7872190B2](patents/US7872190.md) | Yamaha Corporation | リードと唇の連成振動 | 物理モデル | 木管 | 年金未納で失効 | 2023-01-18 | 表示 |
+| [EP3012832B1](patents/EP3012832.md) | Universität Potsdam | 非線形力学モデルの推定、シンバル | 物理モデル | シンバル、打楽器 | 年金未納で失効 | 2023-05-03 | 表示 |
+| [US7935881B2](patents/US7935881.md) | Massachusetts Institute of Technology | 打楽器、畳み込み | 録音・DSP・操作 | 打楽器 | 年金未納で失効 | 2023-05-03 | 表示 |
+| [US6946595B2](patents/US6946595.md) | Yamaha Corporation | 合奏のばらつき | 録音・DSP・操作 | 共通 | 満了 | 2024-04-01 | 表示 |
+| [US9401684B2](patents/US9401684.md) | The University of North Carolina at Chapel Hill | モーダル+残差 | 物理モデル | 打楽器 | 年金未納で失効 | 2024-07-26 | 官報 |
+| [US7534953B2](patents/US7534953.md) | Centre National de la Recherche Scientifique (CNRS) | 入力インピーダンスを直接使う管と弦、非線形励振 | 物理モデル | 木管、金管、擦弦 | 満了 | 2025-07-18 | 表示 |
+| [JP2023140426A](patents/JP2023140426.md) | ヤマハ株式会社 | 空気と管の固有値解析、リードと唇 | 物理モデル | 金管、木管 | 拒絶査定（登録の記録なし） | 2026-01-20 | 表示 |
+| [US7420113B2](patents/US7420113.md) | Yamaha Corporation | 奏法の自動判断 | 録音・DSP・操作 | 共通 | 満了 | 2026-05-08 | 表示 |
 
 ## 調べきれなかった範囲
 
-- **弓と弦**: 2012年より後に登録された、弓の摩擦を計算する米国の特許は見つからなかった。中国には、弓と弦のくっつきと滑りを扱う 2026年公開の出願がある。機械翻訳しか読めないので、収録していない。
+- **弓と弦**: 2012年より後に登録された、弓の摩擦を計算する米国の特許は見つからなかった。中国には、弓と弦のくっつきと滑りを扱う出願 [CN122867601A](https://patents.google.com/patent/CN122867601A/en)(2026-09-01 出願、2026-10-02 公開)がある。Google Patents の英訳で読んだ、公開された請求項1の要旨は次のとおり(暫定)。弓の速さ・圧力・位置を細かい時刻の値にし、弦のモードの状態から、接触点の自由な速さとアドミタンスを求める。くっつきか滑りの条件から摩擦の力を逆に求め、エネルギーの収支が合うように力とモードを直す。胴から戻る速さは、次の時刻の計算に入れる。中国語の原文、対応する外国の出願は確かめていない。2026-10-23 に実体審査に入った記録があり、登録の記録はない。原文を読めていないので、個別のページは作っていない。
 - **膜・板・シンバル**: 膜や板を差分法などで直接解く方式の特許は見つからなかった。見つかったのは、導波路の網、非線形モデルの推定、FM、録音の切り替え。
 - **市販の音源の会社**: SWAM、Wallander、Vienna の名義の特許は、検索では見つからなかった。名義が違う可能性は残る。
 - **収録しなかったもの**: 弓や息のセンサーそのもの、練習の補助、画面の表示、風で鳴る弦、オルガン管、ギターアンプの測定。方式の中心が楽器の音の合成でないもの、または、収録したものと内容が近いもの。
-- **分類からの検索**: 物理モデル(G10H 2250/511)と励振(同 515)だけ終わり、導波路、打楽器、弦(同 521、435、441、451)は終わっていない。
+- **分類からの検索**: 物理モデル(G10H 2250/511)と励振(同 515)は終わった。導波路、打楽器、弦(同 521、435、441、451)は、言葉での検索で見た程度で、終わっていない。擦弦(同 445)、ニューラルネットワーク(同 311)、シンバル(G10H 2230/321)、楽器音の計算の古い分類(G10H 5/007)は、これから。
 - **日本**: J-PlatPat は使っていない。年金の納付と、拒絶査定不服審判の有無は未確認。日本だけの出願は、とくに探し足りない。
 - **年金**: USPTO の納付記録は直接見ていない。Google Patents の記録による。推定の満了日は、納付が続いた場合の上限になる。失効後の回復も調べていない。
+- **ニューラル音源**: 目についた5件だけを入れた。この分野は出願が多く、網羅していない。
 - **欧州・中国など**: ほとんど見ていない。EPO 登録簿は自動アクセスを断られた。
 - **公報の本文**: 明細書を通読したものは少ない。読んだ範囲は、各ページに書いた。
-- **出願中のもの**: 対象にしていない。例外は、請求項が参考になる公開公報の2件(JP2008139651A と JP2023140426A)で、どちらも拒絶査定を受けている。
+- **出願中のもの**: 網羅していない。入れたのは、請求項が参考になる公開公報の4件。審査中の US20230395046A1、放棄の US20100010786A1、拒絶査定の JP2008139651A と JP2023140426A。
+
+### 次に調べる候補
+
+状態は Google Patents の表示(2026-12-27)。請求項は、冒頭だけを見たか、読んでいない。
+
+| 番号 | 権利者 | 内容 | 表示 |
+|---|---|---|---|
+| [JP2023143837A](https://patents.google.com/patent/JP2023143837A/ja) | ヤマハ | 打つ物・弦・本体・空気の連成を、複素モードで解く | 審査中(2026-01-21 に審査請求) |
+| [CN107195289B](https://patents.google.com/patent/CN107195289B/en) | 浙江大学 | 段階を分けて編集できる音色の合成 | 存続中、2037-05-27 まで |
+| [JP7107427B2](https://patents.google.com/patent/JP7107427B2/ja) | ヤマハ | ニューラル音源への音高の渡し方。米国の US20210366453A1 は未確認 | 年金未納で失効 |
+| [JP3760653B2](https://patents.google.com/patent/JP3760653B2/ja) | ヤマハ | 音高の揺れと音量の揺れの位相を変えるビブラート | 年金未納で失効 |
+| [US5136917A](https://patents.google.com/patent/US5136917A/en) | ヤマハ | ループの中のオールパスフィルター | 満了 |
+| [US5747714A](https://patents.google.com/patent/US5747714A/en) | 個人 | 複雑な楽器のデジタル合成の回路 | 年金未納で失効 |
+| [US5157216A](https://patents.google.com/patent/US5157216A/en) | スタンフォード大学 | 音の周期で開閉する雑音 | 満了 |
+
+### 同じ発明なので数えていないもの
+
+| 番号 | 収録したもの |
+|---|---|
+| WO2014042718A2 | [US9401684B2](patents/US9401684.md) |
+| EP3837680B1、JP7344276B2 | [US11615774B2](patents/US11615774.md) |
+| WO2013135627A1、US20150068390A1 | [US9293126B2](patents/US9293126.md) |
+| EP2079080B1 | [US7872190B2](patents/US7872190.md) |
+| JP2000516352A | [US5748513A](patents/US5748513.md) |
+| US5614686A | [US5471007A](patents/US5471007.md) の一部継続。請求項は比べていない |
+
+JP2011013675A と JP5614108B2 は、[US8115092B2](patents/US8115092.md) に近い系列に見えるが、家族の記録では確かめられなかった。
+
+## 参考文献
+
+特許ではない技術の資料。リンク先の題名と著者だけを確かめた。
+
+- Toshiya Samejima, [Nonlinear physical modeling sound synthesis of cymbals involving dynamics of washers and sticks/mallets](https://doi.org/10.1250/ast.42.314), 2021
+- Charlotte Desvages, [Physical modelling of the bowed string and applications to sound synthesis](https://era.ed.ac.uk/items/60cf4338-33b4-4943-8d25-43e574ff5a2e), 2018
+- Jesse Engel ほか, [DDSP: Differentiable Digital Signal Processing](https://arxiv.org/abs/2001.04643), 2020
+- Jordie Shier ほか, [Differentiable Modelling of Percussive Audio with Transient and Spectral Synthesis](https://jordieshier.com/assets/pdf/shier2023differentiable_paper.pdf), 2023
