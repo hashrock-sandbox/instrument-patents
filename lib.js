@@ -29,7 +29,9 @@ export const remain = (p) => {
 export async function load() {
   const readme = await get('README.md'), metrics = JSON.parse(await get('metrics.json').catch(() => '{}'));
   const files = [...new Set([...readme.matchAll(/\]\((patents\/[^)]+\.md)\)/g)].map((m) => m[1]))];
-  const got = await Promise.allSettled(files.map(async (f) => parse(f, await get(f), metrics)));
+  // 一度に全部頼むと簡易サーバーが接続を断るので、8件ずつ
+  const got = [];
+  for (let i = 0; i < files.length; i += 8) got.push(...await Promise.allSettled(files.slice(i, i + 8).map(async (f) => parse(f, await get(f), metrics))));
   const bad = files.filter((_, i) => got[i].status === 'rejected' || !got[i].value.start);
   const list = got.filter((g) => g.value?.start).map((g) => g.value);
   rate(list);
