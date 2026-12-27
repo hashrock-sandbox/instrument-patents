@@ -1,0 +1,36 @@
+US7977562B2 — claims
+Source: https://patents.google.com/patent/US7977562B2/en (machine-readable text; it may contain recognition errors. The official publication is authoritative.)
+
+1. A method for creating a synthesized singing voice waveform, comprising: receiving a request to create the synthesized singing voice waveform; receiving lyrics of a song and a digital melody file for the lyrics; determining a sequence of contextual parametric models that corresponds to sub-phonemic units of the received lyrics; determining a sequence of notes from the received digital melody; determining a duration time for each of the notes from the received digital melody; generating a sequence of line spectral pair coefficients from the sequence of contextual parametric models and from the duration times; and synthesizing the synthesized singing voice waveform based on linear predictive coding of the sequence of line spectral pair coefficients and the sequence of notes.
+
+2. The method of claim 1, wherein the lyrics are provided in a text file.
+
+3. The method of claim 1, wherein the digital melody is provided in a file.
+
+4. The method of claim 1, wherein the melody file is in a Musical Instrument Digital Interface (MIDI) format.
+
+5. The method of claim 1, wherein synthesizing the lyrics with the melody comprises: breaking down words in the lyrics into sub-phonemic units; converting the sub-phonemic units into a sequence of contextual labels; and determining a matching contextual parametric model for each contextual label, wherein the sequence of contextual parametric models is comprised of the matching contextual model for each contextual label.
+
+6. The method of claim 5, wherein the matching contextual parametric model for each contextual label is determined using a predictive model.
+
+7. The method of claim 5, wherein the matching contextual parametric model for each contextual label is a Hidden Markov Model (HMM).
+
+8. The method of claim 1, further comprising: adding vibrato features and natural jittering in pitch to the synthesized singing voice waveform.
+
+9. A computer system, comprising: a processor; and a memory comprising instructions that, when executed by the processor, cause the processor to perform a method comprising: receiving a request to create the synthesized singing voice waveform; receiving lyrics of a song and a digital melody file for the lyrics; determining a sequence of contextual parametric models that corresponds to sub-phonemic units of the received lyrics; determining a sequence of notes from the received digital melody; determining a duration time for each of the notes from the received digital melody; generating a sequence of line spectral pair coefficients from the sequence of contextual parametric models and from the duration times; and synthesizing the synthesized singing voice waveform based on linear predictive coding of the sequence of line spectral pair coefficients and the sequence of notes.
+
+10. The computer system of claim 9, wherein the contextual parametric models are each a Hidden Markov Model (HMM).
+
+11. At least one computer storage medium storing computer-executable instructions that, when executed by a computing device, cause the computing device to perform a method comprising: receiving a request to create the synthesized singing voice waveform; receiving lyrics of a song and a digital melody file for the lyrics; determining a sequence of contextual parametric models that corresponds to sub-phonemic units of the received lyrics; determining a sequence of notes from the received digital melody; determining a duration time for each of the notes from the received digital melody; generating a sequence of line spectral pair coefficients from the sequence of contextual parametric models and from the duration times; and synthesizing the synthesized singing voice waveform based on linear predictive coding of the sequence of line spectral pair coefficients and the sequence of notes.
+
+12. The at least one computer storage medium of claim 11, wherein the lyrics are provided in a text file.
+
+13. The at least one computer storage medium of claim 12, wherein the digital melody is provided in a file.
+
+14. The at least one computer storage medium of claim 12, wherein the melody file is in a Musical Instrument Digital Interface (MIDI) format.
+
+15. The at least one computer storage medium of claim 12, wherein synthesizing the lyrics with the melody comprises: breaking down words in the lyrics into sub-phonemic units; converting the sub-phonemic units into a sequence of contextual labels; and determining a matching contextual parametric model for each contextual label, wherein the sequence of contextual parametric models is comprised of the matching contextual model for each contextual label.
+
+16. The at least one computer storage medium of claim 15, wherein the matching contextual parametric model for each contextual label is determined using a predictive model.
+
+17. The at least one computer storage medium of claim 15, wherein the matching contextual parametric model for each contextual label is a Hidden Markov Model (HMM).

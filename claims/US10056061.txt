@@ -1,0 +1,44 @@
+US10056061B1 — claims
+Source: https://patents.google.com/patent/US10056061B1/en (machine-readable text; it may contain recognition errors. The official publication is authoritative.)
+
+1. A system for simulating acoustic feedback comprising: a frequency-domain peak detector configured to detect harmonic content of a digital input signal; an equalizer-based feedback synthesizer configured to generate simulated acoustic feedback at a specified frequency by filtering existing content of the digital input signal at the specified frequency; a tone-based feedback synthesizer configured to generate simulated acoustic feedback at the specified frequency by generating a tone at the specified frequency; and feedback selection logic configured to determine the specified frequency at which to generate simulated acoustic feedback based on the harmonic content, and whether to utilize the equalizer-based feedback synthesizer or the tone-based feedback synthesizer to generate simulated acoustic feedback at the specified frequency.
+
+2. The system of claim 1, wherein the feedback selection logic is further configured to determine whether to utilize the equalizer-based feedback synthesizer or the tone-based feedback synthesizer to generate simulated acoustic feedback at the specified frequency based on the harmonic content.
+
+3. The system of claim 1, wherein the feedback selection logic is further configured to: identify a multiple of a fundamental frequency of a note responsive to user selection of a specific harmonic to use; select the specified frequency according to the multiple; and determine whether to utilize the equalizer-based feedback synthesizer or the tone-based feedback synthesizer to generate simulated acoustic feedback at the specified frequency based on the multiple.
+
+4. The system of claim 1, wherein the feedback selection logic is further configured to track a note in the digital input signal as identified in the harmonic content for which to generate simulated acoustic feedback, and select the specified frequency as a multiple of a frequency of the note.
+
+5. The system of claim 4, wherein the feedback selection logic is further configured to identify the multiple responsive to user selection of a specific integer harmonic or subharmonic to use.
+
+6. The system of claim 4, wherein the feedback selection logic is further configured to identify the multiple as a harmonic of the digital input signal at which the harmonic content shows a greatest amount of harmonic energy.
+
+7. The system of claim 4, wherein the feedback selection logic is further configured to identify the multiple according to random selection from a set of possible harmonics.
+
+8. The system of claim 1, further comprising an output mixer configured to the simulated acoustic feedback with the digital input signal to produce a combined digital output signal.
+
+9. The system of claim 8, further comprising: an analog-to-digital converter configured to convert an analog input signal into the digital input signal; and a digital-to-analog converter configured to convert the digital output signal into an analog output signal.
+
+10. The system of claim 8, further comprising an amplitude limiter configured to utilize an onset level to determine a speed at which the simulated acoustic feedback increases to a specified gain level, and ramp up the simulated acoustic feedback from a zero level to the specified gain level according to the determined speed.
+
+11. The system of claim 1, wherein the equalizer-based feedback synthesizer is further configured to perform the filtering by boosting the existing content at the specified frequency to generate a raw feedback signal, limiting the raw feedback signal using an amplitude limiter to generate equalizer-based simulated acoustic feedback, and providing the resultant equalizer-based simulated acoustic feedback to be mixed back into the digital input signal to produce a combined digital output signal.
+
+12. A method for simulating acoustic feedback comprising: tracking one or more notes in an input signal for which to generate simulated acoustic feedback; for each of the notes, selecting a specified frequency for generating simulated acoustic feedback as a multiple of a frequency of the respective note; and for each of the specified frequencies, based on a combination of whether harmonic content at the specified frequency meets a predefined threshold level and the multiple of the frequency of the respective note being used, generating the simulated acoustic feedback by filtering existing content of the input signal at the respective specified frequency or by generating a tone at the respective specified frequency.
+
+13. The method of claim 12, further comprising identifying the multiple for each of the notes responsive to a selection of a specific integer harmonic or subharmonic to use.
+
+14. The method of claim 12, further comprising identifying the multiple for each of the notes as a harmonic of the input signal at which the harmonic content for the respective note shows a greatest amount of harmonic energy.
+
+15. The method of claim 12, further comprising utilizing configuration rules for identifying, for the multiple, whether filtering, tone generation, or both are enabled for use in generating the simulated acoustic feedback.
+
+16. The method of claim 12, further comprising combining the simulated acoustic feedback with the input signal to produce a combined signal output.
+
+17. The method of claim 12, further comprising: identifying the harmonic content of the input signal using a Fourier transform; and identifying the note based on an analysis of the harmonic content.
+
+18. The method of claim 12, further comprising: utilizing an onset level to determine a speed at which the simulated acoustic feedback increases to a specified gain level; and ramping up the simulated acoustic feedback from a zero level to the specified gain level according to the determined speed.
+
+19. A non-transitory computer readable medium comprising instructions for simulating acoustic feedback that, when executed by an audio processor, cause the audio processor to: track a note in an input signal for which to generate simulated acoustic feedback; select a specified frequency for generating simulated acoustic feedback as a multiple of a frequency of the note; responsive to determining that harmonic content at the specified frequency is at least meeting a predefined threshold level and that configuration rules of the audio processor allow for use of equalizer-based feedback for the multiple, generate simulated acoustic feedback at the specified frequency by filtering existing content of the input signal at the specified frequency; and responsive to determining that harmonic content at the specified frequency is not meeting the predefined threshold level and that configuration rules of the audio processor allow for use of tone-based feedback for the multiple, generate simulated acoustic feedback at the specified frequency by generating a tone at the specified frequency.
+
+20. The medium of claim 19, further comprising instructions to cause the audio processor to identify the multiple of the frequency of the note in response to receiving selection of a specific integer harmonic or subharmonic to use.
+
+21. The medium of claim 19, further comprising instructions to cause the audio processor to identify the multiple of the frequency of the note as a harmonic of the input signal at which the harmonic content shows a greatest amount of harmonic energy.
